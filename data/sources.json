@@ -364,7 +364,7 @@
       "county": "Franklin",
       "zone_type": "zoned",
       "zones_file": "data/zones/3904701.geojson",
-      "note": "<b>Check these zones with the district.</b> They come from a September 2023 test copy of the district's boundaries hosted by a mapping consultant. Hilliard grade bands: elementary K-5, <b>6th grade has its own schools</b> (shown as Intermediate), middle school is 7-8, then high school. The K-2 campus zones (Alton Darby Creek and Britton-Norwich) also appear to be the zones for the 3-5 buildings Darby Creek and Norwich; the layer has no separate 3-5 zones.",
+      "note": "<b>Check these zones with the district.</b> They come from a September 2023 test copy of the district's boundaries hosted by a mapping consultant. How Hilliard splits its grades: <b>elementary</b> is K-5, <b>6th grade</b> has its own schools (listed here under Intermediate), <b>7th and 8th grade</b> go to a middle school (listed here under Middle schools), and <b>high school</b> is 9-12. Two campuses split elementary: Alton Darby Creek and Britton-Norwich teach K-2 in one building (listed here under Primary) and 3-5 in another (Darby Creek and Norwich). The layer has no separate 3-5 zones, so those campus zones appear to cover both buildings.",
       "source": {
         "name": "Hilliard City Schools school points and attendance boundaries (ArcGIS Online, \"HCS_EB_Test\", hosted by a mapping consultant)",
         "url": "https://services6.arcgis.com/PMWrutZbguUxJYz7/arcgis/rest/services/HCS_EB_Test/FeatureServer",
