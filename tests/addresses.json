@@ -849,6 +849,182 @@
       "source": "Pickerington locator layers (PLSD_UpdatedBoundaryLocator_WFL1 layers 5, 3, 4: 2025-26 elementary, middle, junior high and high school) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
       "note": "About 55 m from 180 W Columbus St, across the Toll Gate/Diley middle school (6th grade) boundary."
+    },
+    {
+      "id": "hilliard-interior-avery",
+      "district_id": "3904701",
+      "address": "4388 Avery Rd, Hilliard, OH 43026",
+      "lat": 40.041561,
+      "lng": -83.156939,
+      "schools": {
+        "ES": [
+          "Avery Elementary School"
+        ],
+        "IN": [
+          "Hilliard Tharp Sixth Grade School"
+        ],
+        "MS": [
+          "Hilliard Weaver Middle School"
+        ],
+        "HS": [
+          "Hilliard Davidson High School"
+        ]
+      },
+      "verified": false,
+      "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "hilliard-interior-walker",
+      "district_id": "3904701",
+      "address": "2800 Walker Rd, Hilliard, OH 43026",
+      "lat": 40.004981,
+      "lng": -83.20326,
+      "schools": {
+        "ES": [
+          "Brown Elementary School"
+        ],
+        "IN": [
+          "Hilliard Station Sixth Grade School"
+        ],
+        "MS": [
+          "Hilliard Memorial Middle School"
+        ],
+        "HS": [
+          "Hilliard Bradley High School"
+        ]
+      },
+      "verified": false,
+      "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "hilliard-campus-alton-darby",
+      "district_id": "3904701",
+      "address": "2730 Alton Darby Creek Rd, Hilliard, OH 43026",
+      "lat": 40.006743,
+      "lng": -83.182566,
+      "schools": {
+        "PR": [
+          "Alton Darby Creek Campus, Alton Darby Building"
+        ],
+        "IN": [
+          "Hilliard Station Sixth Grade School"
+        ],
+        "MS": [
+          "Hilliard Memorial Middle School"
+        ],
+        "HS": [
+          "Hilliard Bradley High School"
+        ]
+      },
+      "verified": false,
+      "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Inside the Alton Darby Creek campus zone, which replaces a K-5 elementary zone (K-2 here)."
+    },
+    {
+      "id": "hilliard-campus-britton",
+      "district_id": "3904701",
+      "address": "4501 Britton Rd, Hilliard, OH 43026",
+      "lat": 40.05129,
+      "lng": -83.134338,
+      "schools": {
+        "PR": [
+          "Britton-Norwich Learning Center, Britton Building"
+        ],
+        "IN": [
+          "Hilliard Tharp Sixth Grade School"
+        ],
+        "MS": [
+          "Hilliard Weaver Middle School"
+        ],
+        "HS": [
+          "Hilliard Davidson High School"
+        ]
+      },
+      "verified": false,
+      "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Inside the Britton-Norwich campus zone, which replaces a K-5 elementary zone (K-2 here)."
+    },
+    {
+      "id": "hilliard-edge-leppert-4300",
+      "district_id": "3904701",
+      "address": "4300 Leppert Rd, Hilliard, OH 43026",
+      "lat": 40.039954,
+      "lng": -83.170852,
+      "schools": {
+        "ES": [
+          "Avery Elementary School"
+        ],
+        "IN": [
+          "Hilliard Station Sixth Grade School"
+        ],
+        "MS": [
+          "Hilliard Heritage Middle School"
+        ],
+        "HS": [
+          "Hilliard Darby High School"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 170 m from 4350 Leppert Rd, across the Station/Tharp, Heritage/Weaver and Darby/Davidson boundary."
+    },
+    {
+      "id": "hilliard-edge-leppert-4350",
+      "district_id": "3904701",
+      "address": "4350 Leppert Rd, Hilliard, OH 43026",
+      "lat": 40.041498,
+      "lng": -83.171073,
+      "schools": {
+        "ES": [
+          "Avery Elementary School"
+        ],
+        "IN": [
+          "Hilliard Tharp Sixth Grade School"
+        ],
+        "MS": [
+          "Hilliard Weaver Middle School"
+        ],
+        "HS": [
+          "Hilliard Davidson High School"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 170 m from 4300 Leppert Rd and 110 m from 4370 Leppert Rd (Avery/Hoffman Trails ES boundary)."
+    },
+    {
+      "id": "hilliard-edge-leppert-4370",
+      "district_id": "3904701",
+      "address": "4370 Leppert Rd, Hilliard, OH 43026",
+      "lat": 40.042508,
+      "lng": -83.171227,
+      "schools": {
+        "ES": [
+          "Hoffman Trails Elementary School"
+        ],
+        "IN": [
+          "Hilliard Tharp Sixth Grade School"
+        ],
+        "MS": [
+          "Hilliard Weaver Middle School"
+        ],
+        "HS": [
+          "Hilliard Davidson High School"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 110 m from 4350 Leppert Rd, across the Avery/Hoffman Trails ES boundary."
     }
   ]
 }
