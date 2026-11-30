@@ -51,7 +51,7 @@ export async function buildOutlineFile(manifest) {
   const o = manifest.outlines;
   const q = o.query;
   if (!q) throw new ValidationError('outlines: manifest needs "query"');
-  const ids = [...new Set(manifest.districts.flatMap(d => [d.id, ...(d.neighbors || [])]))].sort();
+  const ids = [...new Set(o.district_ids ?? manifest.districts.flatMap(d => [d.id, ...(d.neighbors || [])]))].sort();
   const info = await fetchLayerInfo(q.service_url);
   checkSchema(info.fields, { id: q.id_field, name: q.name_field }, 'outlines');
   const where = `${q.id_field} IN (${ids.map(i => `'${i}'`).join(',')})`;

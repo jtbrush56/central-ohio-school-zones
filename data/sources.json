@@ -61,6 +61,11 @@
   ],
   "outlines": {
     "file": "data/outlines.geojson",
+    "count": 49,
+    "district_ids": ["3904362", "3904376", "3904380", "3904387", "3904407", "3904411", "3904420", "3904425", "3904445", "3904480", "3904493", "3904504", "3904507", "3904513", "3904539", "3904547", "3904674", "3904675", "3904676", "3904684", "3904685", "3904686", "3904687", "3904688", "3904689", "3904690", "3904694", "3904695", "3904696", "3904697", "3904699", "3904700", "3904701", "3904702", "3904798", "3904799", "3904800", "3904801", "3904802", "3904803", "3904804", "3904825", "3904826", "3904827", "3904908", "3904909", "3904910", "3905032", "3905033"],
+    "counties": ["Franklin", "Delaware", "Licking", "Fairfield", "Pickaway", "Madison", "Union"],
+    "selection": "Ohio unified districts with at least half their area inside the seven counties",
+    "script": "scripts/fetch_outlines.mjs (selection only; ids frozen in district_ids)",
     "source": {
       "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
       "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
@@ -69,7 +74,7 @@
     },
     "pulled": "2026-11-30",
     "last_checked": "2026-11-30",
-    "tolerance_m": 2,
+    "tolerance_m": 3,
     "query": {
       "service_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer/0",
       "id_field": "GEOID",

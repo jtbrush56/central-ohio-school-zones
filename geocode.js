@@ -33,7 +33,7 @@
     const ctl = new AbortController();
     const timer = setTimeout(() => ctl.abort(), TIMEOUT_MS);
     try{
-      const url = 'https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&viewbox=-83.1,40.25,-82.6,39.9&q=' + encodeURIComponent(q);
+      const url = 'https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&viewbox=-83.9,40.6,-82.1,39.4&q=' + encodeURIComponent(q);
       const r = await fetch(url, {headers: {'Accept': 'application/json'}, signal: ctl.signal});
       if(!r.ok) throw new Error('Nominatim HTTP ' + r.status);
       const j = await r.json();
