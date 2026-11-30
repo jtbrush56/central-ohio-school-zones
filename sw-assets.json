@@ -1,5 +1,5 @@
 {
- "version": "c647c6e08377",
+ "version": "0f861b66f1a1",
  "files": [
   "./",
   "index.html",
@@ -17,6 +17,7 @@
   "icons/icon-maskable-512.png",
   "data/sources.json",
   "data/outlines.geojson",
-  "data/zones/3904504.geojson"
+  "data/zones/3904504.geojson",
+  "data/zones/3904702.geojson"
  ]
 }

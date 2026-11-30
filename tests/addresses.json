@@ -250,6 +250,115 @@
       "verified": false,
       "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "dublin-interior-emerald",
+      "district_id": "3904702",
+      "address": "5200 Emerald Pkwy, Dublin, OH 43017",
+      "lat": 40.087142,
+      "lng": -83.14324,
+      "schools": {
+        "ES": [
+          "Indian Run Elementary School"
+        ],
+        "MS": [
+          "John Sells Middle School"
+        ],
+        "HS": [
+          "Dublin Coffman High School"
+        ]
+      },
+      "verified": false,
+      "source": "City of Dublin ArcGIS School_Attendance_Areas/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "dublin-interior-brand",
+      "district_id": "3904702",
+      "address": "5800 Brand Rd, Dublin, OH 43017",
+      "lat": 40.126495,
+      "lng": -83.145406,
+      "schools": {
+        "ES": [
+          "Deer Run Elementary School"
+        ],
+        "MS": [
+          "Willard Grizzell Middle School"
+        ],
+        "HS": [
+          "Dublin Jerome High School"
+        ]
+      },
+      "verified": false,
+      "source": "City of Dublin ArcGIS School_Attendance_Areas/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "dublin-interior-sawmill",
+      "district_id": "3904702",
+      "address": "7500 Sawmill Rd, Dublin, OH 43016",
+      "lat": 40.118541,
+      "lng": -83.090289,
+      "schools": {
+        "ES": [
+          "Olde Sawmill Elementary School"
+        ],
+        "MS": [
+          "Ann Simpson Davis Middle School"
+        ],
+        "HS": [
+          "Dublin Scioto High School"
+        ]
+      },
+      "verified": false,
+      "source": "City of Dublin ArcGIS School_Attendance_Areas/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "dublin-edge-avery-scottish",
+      "district_id": "3904702",
+      "address": "7150 Avery Rd, Dublin, OH 43017",
+      "lat": 40.116504,
+      "lng": -83.158141,
+      "schools": {
+        "ES": [
+          "Scottish Corners Elementary School"
+        ],
+        "MS": [
+          "Henry Karrer Middle School"
+        ],
+        "HS": [
+          "Dublin Coffman High School"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "City of Dublin ArcGIS School_Attendance_Areas/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Across the Scottish Corners/Wyandot ES boundary from 7200 Avery Rd."
+    },
+    {
+      "id": "dublin-edge-avery-wyandot",
+      "district_id": "3904702",
+      "address": "7200 Avery Rd, Dublin, OH 43017",
+      "lat": 40.11741,
+      "lng": -83.157958,
+      "schools": {
+        "ES": [
+          "Wyandot Elementary School"
+        ],
+        "MS": [
+          "Henry Karrer Middle School"
+        ],
+        "HS": [
+          "Dublin Coffman High School"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "City of Dublin ArcGIS School_Attendance_Areas/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Across the Scottish Corners/Wyandot ES boundary from 7150 Avery Rd."
     }
   ]
 }
