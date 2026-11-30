@@ -5,7 +5,7 @@ import {
   polygonAreaM2, polygonPerimeterM,
 } from './geo.js';
 
-export const DEFAULT_LEVEL_ORDER = ['PK', 'ES', 'K8', 'MS', 'HS'];
+export const DEFAULT_LEVEL_ORDER = ['PK', 'PR', 'ES', 'K8', 'IN', 'MS', 'HS'];
 
 const levelRank = l => { const i = DEFAULT_LEVEL_ORDER.indexOf(l); return i < 0 ? DEFAULT_LEVEL_ORDER.length : i; };
 const cmpStr = (a, b) => (a < b ? -1 : a > b ? 1 : 0);

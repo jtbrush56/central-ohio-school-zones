@@ -195,8 +195,12 @@
       "address": "140 S Hamilton Rd, Gahanna, OH 43230",
       "lat": 40.01647,
       "lng": -82.866665,
+      "schools": {
+        "ES": ["Lincoln ES"],
+        "MS": ["South MS"]
+      },
       "verified": false,
-      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
+      "source": "Gahanna-Jefferson boundary locator layers (GJPS_Boundaries_26_27_WFL1 layers 4 and 5) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
       "note": "Gahanna Lincoln High School."
     },
@@ -517,6 +521,510 @@
       "source": "Reynoldsburg City Schools ArcGIS Proposed_ES_attendance_areas_202324/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary zones only.",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
       "note": "Rose Hill/French Run boundary lies between this address and 7200 E Main St (about 280 m apart)."
+    },
+    {
+      "id": "gahanna-interior-havens",
+      "district_id": "3904696",
+      "address": "6540 Havens Corners Rd, Blacklick, OH 43004",
+      "lat": 40.017771,
+      "lng": -82.820769,
+      "schools": {
+        "ES": [
+          "Blacklick ES"
+        ],
+        "MS": [
+          "East MS"
+        ]
+      },
+      "verified": false,
+      "source": "Gahanna-Jefferson boundary locator layers (GJPS_Boundaries_26_27_WFL1 layers 4 and 5) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only; one high school.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "gahanna-interior-stygler",
+      "district_id": "3904696",
+      "address": "300 Stygler Rd N, Gahanna, OH 43230",
+      "lat": 40.026324,
+      "lng": -82.889913,
+      "schools": {
+        "ES": [
+          "Chapelfield ES"
+        ],
+        "MS": [
+          "West MS"
+        ]
+      },
+      "verified": false,
+      "source": "Gahanna-Jefferson boundary locator layers (GJPS_Boundaries_26_27_WFL1 layers 4 and 5) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only; one high school.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "gahanna-interior-venetian",
+      "district_id": "3904696",
+      "address": "700 Venetian Way, Gahanna, OH 43230",
+      "lat": 40.034667,
+      "lng": -82.852751,
+      "schools": {
+        "ES": [
+          "High Point ES"
+        ],
+        "MS": [
+          "East MS"
+        ]
+      },
+      "verified": false,
+      "source": "Gahanna-Jefferson boundary locator layers (GJPS_Boundaries_26_27_WFL1 layers 4 and 5) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only; one high school.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "gahanna-edge-hamilton-n1",
+      "district_id": "3904696",
+      "address": "1 N Hamilton Rd, Gahanna, OH 43230",
+      "lat": 40.018376,
+      "lng": -82.866617,
+      "schools": {
+        "ES": [
+          "Jefferson ES"
+        ],
+        "MS": [
+          "East MS"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Gahanna-Jefferson boundary locator layers (GJPS_Boundaries_26_27_WFL1 layers 4 and 5) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only; one high school.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 13 m from 100 S Hamilton Rd, across the Jefferson/Lincoln ES and East/South MS boundary."
+    },
+    {
+      "id": "gahanna-edge-hamilton-s100",
+      "district_id": "3904696",
+      "address": "100 S Hamilton Rd, Gahanna, OH 43230",
+      "lat": 40.018255,
+      "lng": -82.866477,
+      "schools": {
+        "ES": [
+          "Lincoln ES"
+        ],
+        "MS": [
+          "South MS"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Gahanna-Jefferson boundary locator layers (GJPS_Boundaries_26_27_WFL1 layers 4 and 5) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only; one high school.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 13 m from 1 N Hamilton Rd, across the Jefferson/Lincoln ES and East/South MS boundary."
+    },
+    {
+      "id": "worthington-interior-hard",
+      "district_id": "3904513",
+      "address": "1499 Hard Rd, Columbus, OH 43235",
+      "lat": 40.1169,
+      "lng": -83.058233,
+      "schools": {
+        "ES": [
+          "Bluffsview"
+        ],
+        "MS": [
+          "McCord"
+        ],
+        "HS": [
+          "Worthington Kilbourne"
+        ]
+      },
+      "verified": false,
+      "source": "Worthington City Schools Facility Master Plan map layers (WCS_Map layers 6, 7, 8; edited 2021-02-17) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. ",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Columbus mailing address inside Worthington City Schools."
+    },
+    {
+      "id": "worthington-interior-woods",
+      "district_id": "3904513",
+      "address": "1000 Worthington Woods Blvd, Worthington, OH 43085",
+      "lat": 40.119372,
+      "lng": -82.988817,
+      "schools": {
+        "ES": [
+          "Worthington Estates"
+        ],
+        "MS": [
+          "Worthingway"
+        ],
+        "HS": [
+          "Thomas Worthington"
+        ]
+      },
+      "verified": false,
+      "source": "Worthington City Schools Facility Master Plan map layers (WCS_Map layers 6, 7, 8; edited 2021-02-17) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. ",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "worthington-interior-evening",
+      "district_id": "3904513",
+      "address": "5000 Evening St, Worthington, OH 43085",
+      "lat": 40.095706,
+      "lng": -83.022816,
+      "schools": {
+        "ES": [
+          "Evening Street"
+        ],
+        "MS": [
+          "Kilbourne"
+        ],
+        "HS": [
+          "Thomas Worthington"
+        ]
+      },
+      "verified": false,
+      "source": "Worthington City Schools Facility Master Plan map layers (WCS_Map layers 6, 7, 8; edited 2021-02-17) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. ",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "worthington-edge-wilson-bridge-w10",
+      "district_id": "3904513",
+      "address": "10 W Wilson Bridge Rd, Worthington, OH 43085",
+      "lat": 40.10708,
+      "lng": -83.017325,
+      "schools": {
+        "ES": [
+          "Worthington Estates"
+        ],
+        "MS": [
+          "Worthingway"
+        ],
+        "HS": [
+          "Thomas Worthington"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Worthington City Schools Facility Master Plan map layers (WCS_Map layers 6, 7, 8; edited 2021-02-17) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. ",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 120 m from 20 E Wilson Bridge Rd, across the Worthington Estates/Wilson Hill ES boundary."
+    },
+    {
+      "id": "worthington-edge-wilson-bridge-e20",
+      "district_id": "3904513",
+      "address": "20 E Wilson Bridge Rd, Worthington, OH 43085",
+      "lat": 40.107049,
+      "lng": -83.015943,
+      "schools": {
+        "ES": [
+          "Wilson Hill"
+        ],
+        "MS": [
+          "Worthingway"
+        ],
+        "HS": [
+          "Thomas Worthington"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Worthington City Schools Facility Master Plan map layers (WCS_Map layers 6, 7, 8; edited 2021-02-17) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. ",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 120 m from 10 W Wilson Bridge Rd, across the Worthington Estates/Wilson Hill ES boundary."
+    },
+    {
+      "id": "pickerington-interior-long",
+      "district_id": "3904689",
+      "address": "775 Long Rd, Pickerington, OH 43147",
+      "lat": 39.889774,
+      "lng": -82.77638,
+      "schools": {
+        "ES": [
+          "Pickerington ES"
+        ],
+        "IN": [
+          "Diley Middle"
+        ],
+        "MS": [
+          "Ridgeview Junior High"
+        ],
+        "HS": [
+          "Pickerington High School Central"
+        ]
+      },
+      "verified": false,
+      "source": "Pickerington locator layers (PLSD_UpdatedBoundaryLocator_WFL1 layers 5, 3, 4: 2025-26 elementary, middle, junior high and high school) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "pickerington-interior-harmon",
+      "district_id": "3904689",
+      "address": "12410 Harmon Rd, Pickerington, OH 43147",
+      "lat": 39.915133,
+      "lng": -82.765419,
+      "schools": {
+        "ES": [
+          "Violet ES"
+        ],
+        "IN": [
+          "Harmon Middle"
+        ],
+        "MS": [
+          "Lakeview Junior High"
+        ],
+        "HS": [
+          "Pickerington High School North"
+        ]
+      },
+      "verified": false,
+      "source": "Pickerington locator layers (PLSD_UpdatedBoundaryLocator_WFL1 layers 5, 3, 4: 2025-26 elementary, middle, junior high and high school) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "pickerington-interior-sycamore",
+      "district_id": "3904689",
+      "address": "500 Sycamore Creek St, Pickerington, OH 43147",
+      "lat": 39.86423,
+      "lng": -82.766262,
+      "schools": {
+        "ES": [
+          "Sycamore Creek ES"
+        ],
+        "IN": [
+          "Diley Middle"
+        ],
+        "MS": [
+          "Ridgeview Junior High"
+        ],
+        "HS": [
+          "Pickerington High School Central"
+        ]
+      },
+      "verified": false,
+      "source": "Pickerington locator layers (PLSD_UpdatedBoundaryLocator_WFL1 layers 5, 3, 4: 2025-26 elementary, middle, junior high and high school) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "pickerington-edge-columbus-180",
+      "district_id": "3904689",
+      "address": "180 W Columbus St, Pickerington, OH 43147",
+      "lat": 39.884371,
+      "lng": -82.758474,
+      "schools": {
+        "ES": [
+          "Heritage ES"
+        ],
+        "IN": [
+          "Toll Gate Middle"
+        ],
+        "MS": [
+          "Ridgeview Junior High"
+        ],
+        "HS": [
+          "Pickerington High School Central"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Pickerington locator layers (PLSD_UpdatedBoundaryLocator_WFL1 layers 5, 3, 4: 2025-26 elementary, middle, junior high and high school) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 55 m from 200 W Columbus St, across the Toll Gate/Diley middle school (6th grade) boundary."
+    },
+    {
+      "id": "pickerington-edge-columbus-200",
+      "district_id": "3904689",
+      "address": "200 W Columbus St, Pickerington, OH 43147",
+      "lat": 39.884414,
+      "lng": -82.75908,
+      "schools": {
+        "ES": [
+          "Heritage ES"
+        ],
+        "IN": [
+          "Diley Middle"
+        ],
+        "MS": [
+          "Ridgeview Junior High"
+        ],
+        "HS": [
+          "Pickerington High School Central"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Pickerington locator layers (PLSD_UpdatedBoundaryLocator_WFL1 layers 5, 3, 4: 2025-26 elementary, middle, junior high and high school) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 55 m from 180 W Columbus St, across the Toll Gate/Diley middle school (6th grade) boundary."
+    },
+    {
+      "id": "hilliard-interior-avery",
+      "district_id": "3904701",
+      "address": "4388 Avery Rd, Hilliard, OH 43026",
+      "lat": 40.041561,
+      "lng": -83.156939,
+      "schools": {
+        "ES": [
+          "Avery Elementary School"
+        ],
+        "IN": [
+          "Hilliard Tharp Sixth Grade School"
+        ],
+        "MS": [
+          "Hilliard Weaver Middle School"
+        ],
+        "HS": [
+          "Hilliard Davidson High School"
+        ]
+      },
+      "verified": false,
+      "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "hilliard-interior-walker",
+      "district_id": "3904701",
+      "address": "2800 Walker Rd, Hilliard, OH 43026",
+      "lat": 40.004981,
+      "lng": -83.20326,
+      "schools": {
+        "ES": [
+          "Brown Elementary School"
+        ],
+        "IN": [
+          "Hilliard Station Sixth Grade School"
+        ],
+        "MS": [
+          "Hilliard Memorial Middle School"
+        ],
+        "HS": [
+          "Hilliard Bradley High School"
+        ]
+      },
+      "verified": false,
+      "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "hilliard-campus-alton-darby",
+      "district_id": "3904701",
+      "address": "2730 Alton Darby Creek Rd, Hilliard, OH 43026",
+      "lat": 40.006743,
+      "lng": -83.182566,
+      "schools": {
+        "PR": [
+          "Alton Darby Creek Campus, Alton Darby Building"
+        ],
+        "IN": [
+          "Hilliard Station Sixth Grade School"
+        ],
+        "MS": [
+          "Hilliard Memorial Middle School"
+        ],
+        "HS": [
+          "Hilliard Bradley High School"
+        ]
+      },
+      "verified": false,
+      "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Inside the Alton Darby Creek campus zone, which replaces a K-5 elementary zone (K-2 here)."
+    },
+    {
+      "id": "hilliard-campus-britton",
+      "district_id": "3904701",
+      "address": "4501 Britton Rd, Hilliard, OH 43026",
+      "lat": 40.05129,
+      "lng": -83.134338,
+      "schools": {
+        "PR": [
+          "Britton-Norwich Learning Center, Britton Building"
+        ],
+        "IN": [
+          "Hilliard Tharp Sixth Grade School"
+        ],
+        "MS": [
+          "Hilliard Weaver Middle School"
+        ],
+        "HS": [
+          "Hilliard Davidson High School"
+        ]
+      },
+      "verified": false,
+      "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Inside the Britton-Norwich campus zone, which replaces a K-5 elementary zone (K-2 here)."
+    },
+    {
+      "id": "hilliard-edge-leppert-4300",
+      "district_id": "3904701",
+      "address": "4300 Leppert Rd, Hilliard, OH 43026",
+      "lat": 40.039954,
+      "lng": -83.170852,
+      "schools": {
+        "ES": [
+          "Avery Elementary School"
+        ],
+        "IN": [
+          "Hilliard Station Sixth Grade School"
+        ],
+        "MS": [
+          "Hilliard Heritage Middle School"
+        ],
+        "HS": [
+          "Hilliard Darby High School"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 170 m from 4350 Leppert Rd, across the Station/Tharp, Heritage/Weaver and Darby/Davidson boundary."
+    },
+    {
+      "id": "hilliard-edge-leppert-4350",
+      "district_id": "3904701",
+      "address": "4350 Leppert Rd, Hilliard, OH 43026",
+      "lat": 40.041498,
+      "lng": -83.171073,
+      "schools": {
+        "ES": [
+          "Avery Elementary School"
+        ],
+        "IN": [
+          "Hilliard Tharp Sixth Grade School"
+        ],
+        "MS": [
+          "Hilliard Weaver Middle School"
+        ],
+        "HS": [
+          "Hilliard Davidson High School"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 170 m from 4300 Leppert Rd and 110 m from 4370 Leppert Rd (Avery/Hoffman Trails ES boundary)."
+    },
+    {
+      "id": "hilliard-edge-leppert-4370",
+      "district_id": "3904701",
+      "address": "4370 Leppert Rd, Hilliard, OH 43026",
+      "lat": 40.042508,
+      "lng": -83.171227,
+      "schools": {
+        "ES": [
+          "Hoffman Trails Elementary School"
+        ],
+        "IN": [
+          "Hilliard Tharp Sixth Grade School"
+        ],
+        "MS": [
+          "Hilliard Weaver Middle School"
+        ],
+        "HS": [
+          "Hilliard Davidson High School"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 110 m from 4350 Leppert Rd, across the Avery/Hoffman Trails ES boundary."
     }
   ]
 }

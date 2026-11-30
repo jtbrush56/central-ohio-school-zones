@@ -21,29 +21,37 @@ export const serialize = fc => JSON.stringify(fc) + '\n';
 
 export async function buildZones(manifest, d) {
   const src = d.source;
-  const q = src.query;
-  if (!q || !src.fields) throw new ValidationError(`${d.id}: manifest source needs "query" and "fields"`);
+  // One layer, or several (src.layers: [{query, fields, level_map?, level_default?, min_features?}]), one per level.
+  const parts = src.layers ?? [src];
   const decimals = manifest.coord_decimals ?? 5;
   const toleranceM = d.tolerance_m ?? manifest.simplify_m ?? 2;
   const label = `${d.slug} zones`;
 
-  const info = await fetchLayerInfo(q.service_url);
-  checkSchema(info.fields, src.fields, label);
-  const orderBy = q.order_by || info.fields.find(f => f.type === 'esriFieldTypeOID')?.name;
-  const pageSize = Math.min(q.page_size ?? 1000, info.maxRecordCount ?? 1000);
-  const features = await fetchAllFeatures(q.service_url, { where: q.where ?? '1=1', orderBy, pageSize });
-  if (src.min_features && features.length < src.min_features) {
-    throw new ValidationError(`${label}: got ${features.length} features, expected at least ${src.min_features}`);
+  const rows = [];
+  for (const [i, part] of parts.entries()) {
+    const q = part.query;
+    const plabel = parts.length > 1 ? `${label} (layer ${i + 1})` : label;
+    if (!q || !part.fields) throw new ValidationError(`${d.id}: manifest source needs "query" and "fields"`);
+    const info = await fetchLayerInfo(q.service_url);
+    checkSchema(info.fields, part.fields, plabel);
+    const orderBy = q.order_by || info.fields.find(f => f.type === 'esriFieldTypeOID')?.name;
+    const pageSize = Math.min(q.page_size ?? 1000, info.maxRecordCount ?? 1000);
+    const features = await fetchAllFeatures(q.service_url, { where: q.where ?? '1=1', orderBy, pageSize });
+    if (part.min_features && features.length < part.min_features) {
+      throw new ValidationError(`${plabel}: got ${features.length} features, expected at least ${part.min_features}`);
+    }
+    rows.push(...normalizeFeatures(features, {
+      districtId: d.id, fieldMap: part.fields, levelMap: part.level_map, levelDefault: part.level_default,
+      levels: src.levels, label: plabel,
+    }));
   }
-
-  const rows = normalizeFeatures(features, { districtId: d.id, fieldMap: src.fields, levelMap: src.level_map, levelDefault: src.level_default, levels: src.levels, label });
   const merged = mergeBySchool(rows);
   if (src.min_schools && merged.length < src.min_schools) {
     throw new ValidationError(`${label}: got ${merged.length} schools, expected at least ${src.min_schools}`);
   }
   const simplified = simplifyRows(merged, { toleranceM, decimals });
   assertNoOverlaps(simplified, { toleranceM, known: src.known_overlaps });
-  console.log(`${label}: ${features.length} features -> ${simplified.length} schools`);
+  console.log(`${label}: ${rows.length} features -> ${simplified.length} schools`);
   return toFeatureCollection(simplified);
 }
 

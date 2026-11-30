@@ -8,7 +8,9 @@ const getJSON = async u => { const r = await fetch(u); if(!r.ok) throw new Error
 const LEVELS = [
   {t:'HS', label:'HS',  name:'High schools',       on:true,  hue:[350,25]},
   {t:'MS', label:'MS',  name:'Middle schools',     on:false, hue:[205,275]},
+  {t:'IN', label:'IN',  name:'Intermediate (grades 3-6)', on:false, hue:[180,200]},
   {t:'ES', label:'ES',  name:'Elementary schools', on:false, hue:[95,175]},
+  {t:'PR', label:'PR',  name:'Primary (grades K-2)', on:false, hue:[150,172]},
   {t:'K8', label:'K-8', name:'K-8 schools',        on:false, hue:[32,55]}
 ];
 const levelColor = (lv, i) => {
@@ -286,7 +288,7 @@ async function lookup(q, known){
     if(zoned){
       const hits = {};
       for(const e of entries) if(hit(e)){ hits[e.lv.t] = e; setOn(e,true); }
-      const parts = ['ES','K8','MS','HS'].filter(t => hits[t]).map(t => '<b>'+esc(hits[t].f.properties.school)+'</b>');
+      const parts = ['PR','ES','K8','IN','MS','HS'].filter(t => hits[t]).map(t => '<b>'+esc(hits[t].f.properties.school)+'</b>');
       if(parts.length) msg = 'Zoned for: '+parts.join(', ');
       else if(here && here.properties.district_id === dist.id) msg = 'In <b>'+esc(dist.short)+'</b>, but outside its mapped attendance areas.';
       else if(here) msg = 'In <b>'+esc(here.properties.name)+'</b>, not '+esc(dist.short)+'. '+districtNote(here);
