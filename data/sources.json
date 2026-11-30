@@ -45,6 +45,10 @@
   ],
   "outlines": {
     "file": "data/outlines.geojson",
+    "count": 49,
+    "counties": ["Franklin", "Delaware", "Licking", "Fairfield", "Pickaway", "Madison", "Union"],
+    "selection": "Ohio unified districts with at least half their area inside the seven counties",
+    "script": "scripts/fetch_outlines.mjs",
     "source": {
       "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
       "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
