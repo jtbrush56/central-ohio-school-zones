@@ -36,13 +36,13 @@ export function checkSchema(layerFields, fieldMap, label = 'layer') {
  * Map raw features to {school, level, school_address, school_url, polygons}, trimming strings.
  * Throws on empty input, missing school/level, unknown levels, or non-polygon geometry.
  */
-export function normalizeFeatures(features, { districtId, fieldMap, levelMap = {}, levels, label = 'zones' }) {
+export function normalizeFeatures(features, { districtId, fieldMap, levelMap = {}, levelDefault = '', levels, label = 'zones' }) {
   if (!features || features.length === 0) throw new ValidationError(`${label}: query returned no features`);
   const rows = features.map((f, i) => {
     const props = f.properties || {};
     const school = pick(props, fieldMap.school, ' ');
     let level = pick(props, fieldMap.level, ' ');
-    level = levelMap[level] || level;
+    level = levelMap[level] || level || levelDefault;
     if (!school) throw new ValidationError(`${label}: feature ${i} has no school name`);
     if (!level) throw new ValidationError(`${label}: ${school} has no level`);
     if (levels && !levels.includes(level)) {

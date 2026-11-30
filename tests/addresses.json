@@ -359,6 +359,164 @@
       "source": "City of Dublin ArcGIS School_Attendance_Areas/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup.",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
       "note": "Across the Scottish Corners/Wyandot ES boundary from 7150 Avery Rd."
+    },
+    {
+      "id": "upper-arlington-interior-reed",
+      "district_id": "3904493",
+      "address": "3650 Reed Rd, Upper Arlington, OH 43220",
+      "lat": 40.030225,
+      "lng": -83.065604,
+      "schools": {
+        "ES": [
+          "Greensview"
+        ]
+      },
+      "verified": false,
+      "source": "City of Upper Arlington ArcGIS UA_School_District/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "upper-arlington-interior-zollinger",
+      "district_id": "3904493",
+      "address": "1900 Zollinger Rd, Upper Arlington, OH 43221",
+      "lat": 40.019079,
+      "lng": -83.063458,
+      "schools": {
+        "ES": [
+          "Tremont"
+        ]
+      },
+      "verified": false,
+      "source": "City of Upper Arlington ArcGIS UA_School_District/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "upper-arlington-interior-tremont-2400",
+      "district_id": "3904493",
+      "address": "2400 Tremont Rd, Upper Arlington, OH 43221",
+      "lat": 40.004525,
+      "lng": -83.069135,
+      "schools": {
+        "ES": [
+          "Barrington"
+        ]
+      },
+      "verified": false,
+      "source": "City of Upper Arlington ArcGIS UA_School_District/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "upper-arlington-edge-tremont-2500",
+      "district_id": "3904493",
+      "address": "2500 Tremont Rd, Upper Arlington, OH 43221",
+      "lat": 40.006331,
+      "lng": -83.069732,
+      "schools": {
+        "ES": [
+          "Barrington"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "City of Upper Arlington ArcGIS UA_School_District/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Barrington/Tremont boundary lies between this address and 2600 Tremont Rd (about 200 m apart)."
+    },
+    {
+      "id": "upper-arlington-edge-tremont-2600",
+      "district_id": "3904493",
+      "address": "2600 Tremont Rd, Upper Arlington, OH 43221",
+      "lat": 40.008244,
+      "lng": -83.070073,
+      "schools": {
+        "ES": [
+          "Tremont"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "City of Upper Arlington ArcGIS UA_School_District/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Barrington/Tremont boundary lies between this address and 2500 Tremont Rd (about 200 m apart)."
+    },
+    {
+      "id": "reynoldsburg-interior-brice",
+      "district_id": "3904700",
+      "address": "1500 Brice Rd, Reynoldsburg, OH 43068",
+      "lat": 39.949265,
+      "lng": -82.829133,
+      "schools": {
+        "ES": [
+          "Herbert Mills ES"
+        ]
+      },
+      "verified": false,
+      "source": "Reynoldsburg City Schools ArcGIS Proposed_ES_attendance_areas_202324/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "reynoldsburg-interior-waggoner",
+      "district_id": "3904700",
+      "address": "1100 Waggoner Rd, Reynoldsburg, OH 43068",
+      "lat": 39.96232,
+      "lng": -82.793551,
+      "schools": {
+        "ES": [
+          "Waggoner Road ES"
+        ]
+      },
+      "verified": false,
+      "source": "Reynoldsburg City Schools ArcGIS Proposed_ES_attendance_areas_202324/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "reynoldsburg-interior-main-7000",
+      "district_id": "3904700",
+      "address": "7000 E Main St, Reynoldsburg, OH 43068",
+      "lat": 39.95516,
+      "lng": -82.810924,
+      "schools": {
+        "ES": [
+          "Rose Hill ES"
+        ]
+      },
+      "verified": false,
+      "source": "Reynoldsburg City Schools ArcGIS Proposed_ES_attendance_areas_202324/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "reynoldsburg-edge-main-7200",
+      "district_id": "3904700",
+      "address": "7200 E Main St, Reynoldsburg, OH 43068",
+      "lat": 39.955252,
+      "lng": -82.80587,
+      "schools": {
+        "ES": [
+          "Rose Hill ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Reynoldsburg City Schools ArcGIS Proposed_ES_attendance_areas_202324/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Rose Hill/French Run boundary lies between this address and 7300 E Main St (about 280 m apart)."
+    },
+    {
+      "id": "reynoldsburg-edge-main-7300",
+      "district_id": "3904700",
+      "address": "7300 E Main St, Reynoldsburg, OH 43068",
+      "lat": 39.95532,
+      "lng": -82.802633,
+      "schools": {
+        "ES": [
+          "French Run ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Reynoldsburg City Schools ArcGIS Proposed_ES_attendance_areas_202324/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Rose Hill/French Run boundary lies between this address and 7200 E Main St (about 280 m apart)."
     }
   ]
 }

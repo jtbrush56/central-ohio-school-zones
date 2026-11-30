@@ -36,7 +36,7 @@ export async function buildZones(manifest, d) {
     throw new ValidationError(`${label}: got ${features.length} features, expected at least ${src.min_features}`);
   }
 
-  const rows = normalizeFeatures(features, { districtId: d.id, fieldMap: src.fields, levelMap: src.level_map, levels: src.levels, label });
+  const rows = normalizeFeatures(features, { districtId: d.id, fieldMap: src.fields, levelMap: src.level_map, levelDefault: src.level_default, levels: src.levels, label });
   const merged = mergeBySchool(rows);
   if (src.min_schools && merged.length < src.min_schools) {
     throw new ValidationError(`${label}: got ${merged.length} schools, expected at least ${src.min_schools}`);
