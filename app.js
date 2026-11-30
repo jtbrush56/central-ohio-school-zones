@@ -3,12 +3,18 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const $ = id => document.getElementById(id);
 const getJSON = async u => { const r = await fetch(u); if(!r.ok) throw new Error(u+' '+r.status); return r.json(); };
 
+// Color tells the level first (HS warm, MS blue/violet, ES green, K-8 amber);
+// within a level, hue and lightness vary by golden-ratio steps so neighbors differ at 100+ schools.
 const LEVELS = [
-  {t:'HS', name:'High schools', on:true,  colors:['#c1121f','#0b4f8a','#2a9d3a','#7b2cbf','#e76f51']},
-  {t:'MS', name:'Middle schools', on:false, colors:['#7b2cbf','#e76f51','#118ab2','#ef476f','#5c7c0e']},
-  {t:'ES', name:'Elementary schools', on:false, colors:['#e63946','#1d3557','#f4a261','#2a9d8f','#8338ec','#fb8500','#3a86ff','#6a994e','#bc4749','#ff006e','#264653','#9c6644','#577590']},
-  {t:'K8', name:'K-8 schools', on:false, colors:['#e63946','#1d3557','#f4a261','#2a9d8f','#8338ec','#fb8500']}
+  {t:'HS', label:'HS',  name:'High schools',       on:true,  hue:[350,25]},
+  {t:'MS', label:'MS',  name:'Middle schools',     on:false, hue:[205,275]},
+  {t:'ES', label:'ES',  name:'Elementary schools', on:false, hue:[95,175]},
+  {t:'K8', label:'K-8', name:'K-8 schools',        on:false, hue:[32,55]}
 ];
+const levelColor = (lv, i) => {
+  const [a,b] = lv.hue, span = (b - a + 360) % 360, h = (a + ((i*0.61803) % 1) * span) % 360;
+  return 'hsl('+h.toFixed(0)+' 68% '+(i%2 ? 46 : 36)+'%)';
+};
 const NEIGHBOR_COLORS = ['#c1121f','#2a9d3a','#7b2cbf','#e76f51','#118ab2','#9c6644','#5c7c0e','#ef476f'];
 
 const manifest = await getJSON('data/sources.json');
@@ -29,6 +35,8 @@ $('sub').textContent = region
   ? dist.name.replace(/ School District$/, ' Schools') + ' attendance areas. Toggle any school, or look up an address.'
   : dist.short + ' Local and the districts around it. Look up an address to see which district it\'s in.';
 const navLink = d => '<a href="?d='+esc(d.slug)+'">'+esc(d.short)+(d.zone_type==='zoned'?' attendance zones':' district map')+' &rarr;</a>';
+{ const d = region ? manifest.outlines : dist, iso = d.last_checked || d.pulled;
+  if(iso){ const b = $('badge'); b.textContent = 'Boundaries checked ' + new Date(iso+'T00:00:00Z').toLocaleDateString('en-US',{month:'short',year:'numeric',timeZone:'UTC'}); b.hidden = false; } }
 $('nav').innerHTML = (region ? '' : '<a href="./">All districts &rarr;</a>') + manifest.districts.filter(d => d !== dist).map(navLink).join('');
 if(!region && dist.note){ $('note').innerHTML = dist.note; $('note').hidden = false; }
 if(!zoned) $('labelsWrap').hidden = true;
@@ -36,7 +44,8 @@ $('src').innerHTML = 'Boundaries: <a href="'+esc(srcInfo.source.url)+'" target="
   +', pulled '+esc(srcInfo.pulled)+'. Always confirm placement with the district before enrolling. Address lookup uses the U.S. Census Bureau geocoder, with OpenStreetMap Nominatim as a fallback.';
 
 // ---- map
-const map = L.map('map');
+const map = L.map('map', {zoomControl:false});
+L.control.zoom({position:'topright'}).addTo(map);
 const bases = {
   osm: L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:19, attribution:'&copy; OpenStreetMap contributors'}),
   light: L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {maxZoom:20, subdomains:'abcd', attribution:'&copy; OpenStreetMap contributors &copy; CARTO'}),
@@ -44,6 +53,41 @@ const bases = {
 };
 let base = bases.osm.addTo(map);
 $('base').addEventListener('change', e => { map.removeLayer(base); base = bases[e.target.value].addTo(map); base.bringToBack(); });
+
+// ---- bottom sheet (phones) and map padding so nothing hides behind it
+const phone = matchMedia('(max-width:760px)');
+const side = $('side'), root = document.documentElement;
+let snap = 'half';
+const heights = () => {
+  const peek = $('grab').offsetHeight + $('head').offsetHeight + 4, vh = innerHeight;
+  return {peek, half: Math.max(peek + 80, Math.round(vh*0.5)), full: vh - 56};
+};
+function setSheet(state, px){
+  if(!phone.matches){ root.style.setProperty('--sheet-h','0px'); return; }
+  const H = heights(); if(state) snap = state;
+  root.style.setProperty('--sheet-h', (px ?? H[snap]) + 'px');
+}
+const sheetPx = () => phone.matches ? (parseFloat(root.style.getPropertyValue('--sheet-h')) || 0) : 0;
+const fit = (b, o={}) => map.fitBounds(b, Object.assign({paddingTopLeft:[10,10], paddingBottomRight:[10, 10 + sheetPx()]}, o));
+setSheet();
+addEventListener('resize', () => setSheet());
+new ResizeObserver(() => { if(snap === 'peek') setSheet(); }).observe($('head'));
+phone.addEventListener('change', () => setSheet());
+{ const g = $('grab'); let y0, h0, moved, id;
+  g.addEventListener('pointerdown', e => { y0 = e.clientY; h0 = sheetPx(); moved = false; id = e.pointerId; g.setPointerCapture(id); side.classList.add('drag'); });
+  g.addEventListener('pointermove', e => { if(id == null) return; const dy = y0 - e.clientY; if(Math.abs(dy) > 4) moved = true;
+    const H = heights(); setSheet(null, Math.min(H.full, Math.max(H.peek, h0 + dy))); });
+  const end = e => { if(id == null) return; id = null; side.classList.remove('drag');
+    const H = heights(), cur = sheetPx(), order = ['peek','half','full'];
+    if(!moved){ setSheet(order[(order.indexOf(snap)+1) % 3]); return; }
+    const dy = y0 - e.clientY; // bias toward the direction of the drag
+    setSheet(order.reduce((a,b) => Math.abs(H[b] - (cur + dy*0.3)) < Math.abs(H[a] - (cur + dy*0.3)) ? b : a)); };
+  g.addEventListener('pointerup', end); g.addEventListener('pointercancel', end);
+  g.addEventListener('keydown', e => { const o = ['peek','half','full'], i = o.indexOf(snap);
+    if(e.key === 'ArrowUp') setSheet(o[Math.min(2,i+1)]); else if(e.key === 'ArrowDown') setSheet(o[Math.max(0,i-1)]); else if(e.key==='Enter'||e.key===' '){ e.preventDefault(); setSheet(o[(i+1)%3]); } });
+  // typing needs room above the keyboard
+  for(const id of ['addr','flt']) $(id).addEventListener('focus', () => { if(phone.matches) setSheet('full'); });
+}
 
 // GeoJSON helpers
 const polys = g => g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
@@ -57,30 +101,37 @@ function inside(pt, geom){ // pt = [lat,lng]; even-odd over every ring of every 
   return c;
 }
 const toggle = (e,on) => { if(on){ if(!map.hasLayer(e.layer)) e.layer.addTo(map); } else map.removeLayer(e.layer); };
-const entries = [];
+const setOn = (e,on) => { e.cb.checked = on; toggle(e,on); };
+const entries = [], groups = [];
 const groupsEl = $('groups');
 function group(name, items, build){
   const sec = document.createElement('div'); sec.className = 'grp';
-  sec.innerHTML = '<div class="grp-h"><strong>'+esc(name)+'</strong>'+(items.length>1?'<span><button class="mini" data-act="all">All</button><button class="mini" data-act="none">None</button></span>':'')+'</div>';
-  const mine = [];
-  items.forEach((it,i) => { const e = build(it,i); mine.push(e); entries.push(e); sec.appendChild(e.row); });
+  const head = document.createElement('div'); head.className = 'grp-h';
+  head.innerHTML = '<strong>'+esc(name)+'<em></em></strong>'+(items.length>1?'<span><button class="mini" data-act="all" type="button">All</button><button class="mini" data-act="none" type="button">None</button></span>':'');
+  sec.appendChild(head);
+  const mine = [], g = {sec, mine, name, count: head.querySelector('em')};
+  items.forEach((it,i) => { const e = build(it,i, items.length); e.name = e.row.querySelector('.nm').textContent.toLowerCase(); e.vis = true; mine.push(e); entries.push(e); sec.appendChild(e.row); });
+  // All / None act on what the current filter shows
   sec.querySelectorAll('[data-act]').forEach(b => b.addEventListener('click', () => {
-    const on = b.dataset.act === 'all'; mine.forEach(e => { e.cb.checked = on; toggle(e,on); });
+    const on = b.dataset.act === 'all'; mine.forEach(e => e.vis && setOn(e,on));
   }));
-  groupsEl.appendChild(sec);
+  groups.push(g); groupsEl.appendChild(sec);
   return mine;
 }
 function rowFor(label, color, on){
   const row = document.createElement('label'); row.className = 'row';
-  row.innerHTML = '<input type="checkbox"'+(on?' checked':'')+'><span class="sw" style="background:'+color+'33;border-color:'+color+'"></span><span>'+esc(label)+'</span><button class="zoom" type="button">Zoom</button>';
+  row.innerHTML = '<input type="checkbox"'+(on?' checked':'')+'><span class="sw" style="--c:'+color+'"></span><span class="nm">'+esc(label)+'</span><button class="zoom" type="button" aria-label="Zoom to '+esc(label)+'">Zoom</button>';
   return row;
+}
+function zoomTo(e){
+  setOn(e,true);
+  if(phone.matches) setSheet('peek');
+  fit(e.layer.getBounds());
 }
 function wire(e, on){
   e.cb = e.row.querySelector('input');
   e.cb.addEventListener('change', () => toggle(e, e.cb.checked));
-  e.row.querySelector('.zoom').addEventListener('click', ev => {
-    ev.preventDefault(); e.cb.checked = true; toggle(e,true); map.fitBounds(e.layer.getBounds(), {padding:[20,20]});
-  });
+  e.row.querySelector('.zoom').addEventListener('click', ev => { ev.preventDefault(); zoomTo(e); });
   if(on) e.layer.addTo(map);
   return e;
 }
@@ -109,7 +160,7 @@ if(zoned){
     const list = feats.filter(f => f.properties.level === lv.t);
     if(!list.length) continue;
     group(lv.name, list, (f,i) => {
-      const p = f.properties, color = lv.colors[i % lv.colors.length];
+      const p = f.properties, color = levelColor(lv, i);
       const layer = L.geoJSON(f, {style:{color, weight: lv.t==='HS'?3:2, fillColor:color, fillOpacity:0.18}});
       const site = p.school_url ? '<br><a href="'+esc(p.school_url)+'" target="_blank" rel="noopener">School website</a>' : '';
       layer.bindPopup('<b>'+esc(p.school)+'</b><br>'+esc(p.school_address)+site);
@@ -118,7 +169,7 @@ if(zoned){
     });
   }
   const all = L.featureGroup(entries.map(e => e.layer));
-  map.fitBounds(all.getBounds(), {padding:[10,10]});
+  fit(all.getBounds());
   $('labels').addEventListener('change', ev => entries.forEach(e => ev.target.checked ? e.layer.bindTooltip(e.f.properties.school,{sticky:true,className:'zl'}) : e.layer.unbindTooltip()));
 } else if(region){
   const REGION_COLORS = ['#0b4f8a','#c1121f','#2a9d3a','#7b2cbf','#e76f51','#118ab2','#9c6644','#5c7c0e','#ef476f'];
@@ -130,7 +181,7 @@ if(zoned){
     layer.bindTooltip(short(f), {sticky:true, className:'zl'});
     return wire({f, layer, row: rowFor(short(f), color, true)}, true);
   });
-  map.fitBounds(L.featureGroup(entries.map(e => e.layer)).getBounds(), {padding:[10,10]});
+  fit(L.featureGroup(entries.map(e => e.layer)).getBounds());
 } else {
   const feat = id => outlinesFC.features.find(f => f.properties.district_id === id);
   const mk = (f, color, isHome) => {
@@ -140,31 +191,64 @@ if(zoned){
   };
   [home] = group('This district', [feat(dist.id)], f => mk(f,'#0b4f8a',true));
   group('Neighboring districts', dist.neighbors.map(feat).filter(Boolean).sort((a,b)=>short(a).localeCompare(short(b))), (f,i) => mk(f, NEIGHBOR_COLORS[i % NEIGHBOR_COLORS.length], false));
-  map.fitBounds(home.layer.getBounds().pad(0.35));
+  fit(home.layer.getBounds().pad(0.35));
   home.layer.bringToFront();
 }
 
+// ---- search + filter the list (scales to 100+ schools: one pass over entries, no re-render)
+{
+  const bar = $('filterbar'), flt = $('flt'), chips = $('chips');
+  const levels = LEVELS.filter(lv => entries.some(e => e.lv === lv));
+  let level = null, text = '';
+  bar.hidden = entries.length < 9;
+  if(levels.length > 1){
+    const mk = (lv, label, n) => { const b = document.createElement('button'); b.type='button'; b.className='chip'; b.textContent = label+' '+n; b.setAttribute('aria-pressed', String(lv === level)); b.addEventListener('click', () => { level = lv; apply(); }); b.lv = lv; return b; };
+    chips.append(mk(null,'All',entries.length), ...levels.map(lv => mk(lv, lv.label, entries.filter(e => e.lv === lv).length)));
+  } else chips.hidden = true;
+  function apply(){
+    const toks = text.toLowerCase().split(/\s+/).filter(Boolean);
+    let n = 0;
+    for(const e of entries){
+      e.vis = (!level || e.lv === level) && toks.every(t => e.name.includes(t));
+      e.row.hidden = !e.vis; if(e.vis) n++;
+    }
+    for(const g of groups){ const k = g.mine.filter(e => e.vis).length; g.sec.hidden = !k; g.count.textContent = '('+k+')'; }
+    for(const b of chips.children) b.setAttribute('aria-pressed', String(b.lv === level));
+    $('count').textContent = n === entries.length ? entries.length+' shown' : n+' of '+entries.length;
+    $('empty').hidden = n > 0;
+    $('onlyThese').hidden = n === entries.length;
+  }
+  flt.addEventListener('input', () => { text = flt.value; apply(); });
+  flt.addEventListener('keydown', ev => { if(ev.key !== 'Enter') return; ev.preventDefault();
+    const v = entries.filter(e => e.vis); flt.blur(); if(v.length === 1) zoomTo(v[0]); else if(v.length){ v.forEach(e => setOn(e,true)); } });
+  $('onlyThese').addEventListener('click', () => { for(const e of entries) setOn(e, e.vis); const v = entries.filter(e => e.vis); if(v.length){ if(phone.matches) setSheet('peek'); fit(L.featureGroup(v.map(e => e.layer)).getBounds()); } });
+  $('hideAll').addEventListener('click', () => entries.forEach(e => setOn(e,false)));
+  apply();
+}
+
 // ---- address lookup (geocode.js: Census geocoder, Nominatim fallback)
-let pin = null, extra = null;
-const res = $('result');
-$('findForm').addEventListener('submit', async ev => {
-  ev.preventDefault();
-  const q = $('addr').value.trim(); if(!q) return;
-  res.textContent = 'Looking up...';
+let pin = null, extra = null, lastLabel = '';
+const res = $('result'), resRow = $('resRow');
+const say = (html, isText) => { resRow.hidden = false; if(isText) res.textContent = html; else res.innerHTML = html; };
+function setLink(q, pt){
+  const u = new URL(location.href); u.searchParams.set('q', q); u.searchParams.set('ll', pt[0].toFixed(5)+','+pt[1].toFixed(5));
+  try{ history.replaceState(null, '', u); }catch(_){}
+}
+async function lookup(q, known){
+  say('Looking up...', true); $('share').hidden = true;
   try{
-    const g = await window.geocodeAddress(q);
-    if(!g){ res.textContent = 'Address not found. Try adding the city.'; return; }
+    const g = known || await window.geocodeAddress(q);
+    if(!g){ say('Address not found. Try adding the city.', true); return; }
     const pt = [g.lat, g.lng];
     if(pin) map.removeLayer(pin);
     if(extra){ map.removeLayer(extra); extra = null; }
-    pin = L.circleMarker(pt, {radius:8, color:'#14181f', weight:3, fillColor:'#ffe600', fillOpacity:1}).addTo(map);
-    map.setView(pt, zoned ? 15 : region ? 13 : 14);
+    pin = L.circleMarker(pt, {radius:9, color:'#14181f', weight:3, fillColor:'#ffe600', fillOpacity:1}).addTo(map);
     const hit = e => inside(pt, e.f.geometry);
     const here = outlinesFC.features.find(f => inside(pt, f.geometry)); // district of this point, anywhere in the region
     let msg;
     if(zoned){
       const hits = {};
-      for(const e of entries) if(hit(e)){ hits[e.lv.t] = e; e.cb.checked = true; toggle(e,true); }
+      for(const e of entries) if(hit(e)){ hits[e.lv.t] = e; setOn(e,true); }
       const parts = ['ES','K8','MS','HS'].filter(t => hits[t]).map(t => '<b>'+esc(hits[t].f.properties.school)+'</b>');
       if(parts.length) msg = 'Zoned for: '+parts.join(', ');
       else if(here && here.properties.district_id === dist.id) msg = 'In <b>'+esc(dist.short)+'</b>, but outside its mapped attendance areas.';
@@ -172,14 +256,37 @@ $('findForm').addEventListener('submit', async ev => {
       else msg = 'That point is outside the central Ohio districts mapped here.';
     } else {
       const h = entries.find(hit);
-      if(h){ h.cb.checked = true; toggle(h,true); }
-      else if(here){ extra && map.removeLayer(extra); extra = L.geoJSON(here, {style:{color:'#14181f', weight:3, fillColor:'#ffe600', fillOpacity:0.15}}).addTo(map); }
+      if(h) setOn(h,true);
+      else if(here){ extra = L.geoJSON(here, {style:{color:'#14181f', weight:3, fillColor:'#ffe600', fillOpacity:0.15}}).addTo(map); }
       if(!here) msg = 'That point is outside the central Ohio districts mapped here.';
       else if(!region && here.properties.district_id === dist.id) msg = 'In <b>'+esc(dist.short)+'</b>.';
       else msg = 'In <b>'+esc(here.properties.name)+'</b>'+(region ? '' : ', not '+esc(dist.short))+'. '+districtNote(here);
     }
-    res.innerHTML = msg;
-    pin.bindPopup('<b>Matched address</b><br>'+esc(g.label)).openPopup();
-  }catch(err){ res.textContent = 'Lookup failed. Check your connection and try again.'; }
+    lastLabel = g.label || q;
+    say(msg);
+    $('share').hidden = false;
+    pin.bindPopup('<b>Matched address</b><br>'+esc(lastLabel));
+    if(phone.matches) setSheet('peek');
+    fit(L.latLngBounds([pt]), {maxZoom: zoned ? 15 : region ? 13 : 14});
+    setLink(q, pt);
+  }catch(err){ say('Lookup failed. Check your connection and try again.', true); }
+}
+$('findForm').addEventListener('submit', ev => {
+  ev.preventDefault();
+  const q = $('addr').value.trim(); if(!q) return;
+  document.activeElement && document.activeElement.blur();
+  lookup(q);
 });
+$('share').addEventListener('click', async () => {
+  const b = $('share'), data = {title: document.title, text: res.textContent, url: location.href};
+  try{
+    if(navigator.share){ await navigator.share(data); return; }
+    await navigator.clipboard.writeText(location.href); b.textContent = 'Link copied'; setTimeout(() => b.textContent = 'Share', 2000);
+  }catch(err){ if(err && err.name === 'AbortError') return; prompt('Copy this link', location.href); }
+});
+// a shared link (?q=...&ll=lat,lng) reopens the answer without a lookup
+{
+  const q = params.get('q'), ll = (params.get('ll') || '').split(',').map(Number);
+  if(q){ $('addr').value = q; lookup(q, ll.length === 2 && ll.every(Number.isFinite) ? {lat:ll[0], lng:ll[1], label:q} : null); }
+}
 })().catch(err => { document.body.insertAdjacentHTML('afterbegin','<p style="padding:16px">Could not load map data: '+String(err.message).replace(/</g,'&lt;')+'</p>'); });

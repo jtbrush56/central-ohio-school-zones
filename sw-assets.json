@@ -1,0 +1,22 @@
+{
+ "version": "a5a5180ee99c",
+ "files": [
+  "./",
+  "index.html",
+  "app.js",
+  "style.css",
+  "geocode.js",
+  "install.js",
+  "install.css",
+  "manifest.webmanifest",
+  "vendor/leaflet.css",
+  "vendor/leaflet.js",
+  "icons/apple-touch-icon.png",
+  "icons/icon-192.png",
+  "icons/icon-512.png",
+  "icons/icon-maskable-512.png",
+  "data/sources.json",
+  "data/outlines.geojson",
+  "data/zones/3904504.geojson"
+ ]
+}
