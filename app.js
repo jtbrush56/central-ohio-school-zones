@@ -326,4 +326,11 @@ $('share').addEventListener('click', async () => {
   const q = params.get('q'), ll = (params.get('ll') || '').split(',').map(Number);
   if(q){ $('addr').value = q; lookup(q, ll.length === 2 && ll.every(Number.isFinite) ? {lat:ll[0], lng:ll[1], label:q} : null); }
 }
-})().catch(err => { document.body.insertAdjacentHTML('afterbegin','<p style="padding:16px">Could not load map data: '+String(err.message).replace(/</g,'&lt;')+'</p>'); });
+})().catch(err => {
+  document.body.insertAdjacentHTML('afterbegin','<div style="position:fixed;inset:0;z-index:5000;background:Canvas;color:CanvasText;padding:24px;font:16px/1.45 system-ui,sans-serif"><p>Could not load map data: '+String(err.message).replace(/</g,'&lt;')+'</p><p><button id="reset" style="font:inherit;min-height:44px;padding:0 16px">Reset and reload</button></p></div>');
+  // a stale cached copy of the app is the usual cause: drop the service worker and caches, then reload
+  document.getElementById('reset').onclick = async () => {
+    try{ for(const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); for(const k of await caches.keys()) await caches.delete(k); }catch(_){}
+    location.reload();
+  };
+});
