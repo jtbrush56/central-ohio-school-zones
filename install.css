@@ -1,0 +1,54 @@
+/* Add to Home Screen button + guided sheet (see install.js). */
+.a2hs-btn, .a2hs-action {
+  font: 600 16px/1.2 -apple-system, system-ui, "Segoe UI", sans-serif;
+  min-height: 44px; min-width: 44px; padding: 0 18px; border-radius: 22px; cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.a2hs-btn { background: #0b4f8a; color: #fff; border: 0; box-shadow: 0 2px 10px rgba(0,0,0,.3); }
+.a2hs-btn.a2hs-fixed {
+  position: fixed; z-index: 1000;
+  left: calc(env(safe-area-inset-left, 0px) + 16px);
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 16px);
+}
+.a2hs-btn.a2hs-in-slot { position: static; }
+
+.a2hs-overlay {
+  --a2hs-bg: #fff; --a2hs-fg: #1c1c1e; --a2hs-sub: #5f6368; --a2hs-line: #d8dce1; --a2hs-accent: #0b4f8a; --a2hs-on: #fff;
+  position: fixed; inset: 0; z-index: 1100; background: rgba(0,0,0,.45);
+  display: flex; align-items: flex-end; justify-content: center;
+  padding: 16px calc(env(safe-area-inset-right, 0px) + 16px) calc(env(safe-area-inset-bottom, 0px) + 16px) calc(env(safe-area-inset-left, 0px) + 16px);
+  font-family: -apple-system, system-ui, "Segoe UI", sans-serif;
+}
+.a2hs-sheet {
+  background: var(--a2hs-bg); color: var(--a2hs-fg); width: 100%; max-width: 420px; box-sizing: border-box;
+  border-radius: 18px; padding: 20px; box-shadow: 0 8px 30px rgba(0,0,0,.35);
+}
+.a2hs-title { margin: 0 0 6px; font-size: 20px; line-height: 1.25; }
+.a2hs-lead { margin: 0 0 14px; font-size: 16px; line-height: 1.4; color: var(--a2hs-sub); }
+.a2hs-steps { list-style: none; margin: 0 0 16px; padding: 0; }
+.a2hs-step { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 10px 0; border-top: 1px solid var(--a2hs-line); font-size: 16px; line-height: 1.35; }
+.a2hs-num { flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--a2hs-accent); color: var(--a2hs-on); display: grid; place-items: center; font-weight: 700; font-size: 16px; }
+.a2hs-text { flex: 1; }
+.a2hs-sub { display: block; color: var(--a2hs-sub); font-size: 16px; }
+.a2hs-icon { flex: none; color: var(--a2hs-accent); }
+.a2hs-row { display: flex; gap: 10px; justify-content: space-between; align-items: center; margin-top: 8px; }
+.a2hs-action { border: 0; }
+.a2hs-primary { background: var(--a2hs-accent); color: var(--a2hs-on); }
+.a2hs-quiet { background: transparent; color: var(--a2hs-sub); padding: 0 8px; text-decoration: underline; }
+.a2hs-sheet > .a2hs-primary { width: 100%; margin-bottom: 8px; }
+.a2hs-btn:focus-visible, .a2hs-action:focus-visible { outline: 3px solid #ffc933; outline-offset: 2px; }
+
+/* Arrow toward Safari's Share button: bottom center on iPhone, top right on iPad. */
+.a2hs-arrow { position: fixed; color: #fff; filter: drop-shadow(0 1px 4px rgba(0,0,0,.6)); pointer-events: none; animation: a2hs-bob 1s ease-in-out infinite; }
+.a2hs-iphone .a2hs-arrow { left: 50%; margin-left: -20px; bottom: calc(env(safe-area-inset-bottom, 0px) + 4px); }
+.a2hs-iphone .a2hs-sheet { margin-bottom: 64px; }
+.a2hs-ipad { align-items: center; }
+.a2hs-ipad .a2hs-arrow { top: calc(env(safe-area-inset-top, 0px) + 4px); right: 56px; transform: rotate(180deg); animation-name: a2hs-bob-up; }
+@keyframes a2hs-bob { 50% { transform: translateY(8px); } }
+@keyframes a2hs-bob-up { 0%,100% { transform: rotate(180deg) translateY(0); } 50% { transform: rotate(180deg) translateY(8px); } }
+@media (prefers-reduced-motion: reduce) { .a2hs-arrow { animation: none; } }
+
+@media (prefers-color-scheme: dark) {
+  .a2hs-overlay { --a2hs-bg: #1c1c1e; --a2hs-fg: #f2f2f7; --a2hs-sub: #a0a4ab; --a2hs-line: #3a3a3c; --a2hs-accent: #5aa9ec; --a2hs-on: #0b1a2a; }
+  .a2hs-btn { background: #5aa9ec; color: #0b1a2a; }
+}

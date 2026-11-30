@@ -7,6 +7,7 @@ node_modules/.package-lock.json: package.json package-lock.json
 # Fetch, normalize, simplify and write data/zones/*.geojson and data/outlines.geojson.
 data: node_modules/.package-lock.json
 	node scripts/build-data.js
+	node scripts/build-sw-manifest.js
 
 # Rebuild in memory and report whether the committed files differ (writes nothing).
 check-data: node_modules/.package-lock.json
