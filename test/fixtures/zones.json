@@ -1,0 +1,14 @@
+{
+  "layerFields": [{"name":"NAME"},{"name":"Type"},{"name":"Street"},{"name":"ZIP"},{"name":"Website"}],
+  "fieldMap": {"school":"NAME","level":"Type","school_address":["Street","ZIP"],"school_url":"Website"},
+  "features": [
+    {"type":"Feature","properties":{"NAME":" Alpha ES ","Type":"ES","Street":" 1 Main St","ZIP":"43081","Website":"https://alpha.example"},
+     "geometry":{"type":"Polygon","coordinates":[[[-82.90,40.10],[-82.90,40.11],[-82.89,40.11],[-82.89,40.10],[-82.90,40.10]]]}},
+    {"type":"Feature","properties":{"NAME":"Beta ES","Type":"ES","Street":"2 Oak Ave","ZIP":"43082","Website":"https://beta.example"},
+     "geometry":{"type":"Polygon","coordinates":[[[-82.89,40.10],[-82.89,40.11],[-82.88,40.11],[-82.88,40.10],[-82.89,40.10]]]}},
+    {"type":"Feature","properties":{"NAME":"Alpha ES","Type":"ES","Street":"1 Main St","ZIP":"43081","Website":"https://alpha.example"},
+     "geometry":{"type":"Polygon","coordinates":[[[-82.90,40.12],[-82.90,40.13],[-82.89,40.13],[-82.89,40.12],[-82.90,40.12]]]}},
+    {"type":"Feature","properties":{"NAME":"Gamma HS","Type":"HS","Street":"3 Elm Rd","ZIP":"43081","Website":null},
+     "geometry":{"type":"MultiPolygon","coordinates":[[[[-82.90,40.10],[-82.90,40.13],[-82.88,40.13],[-82.88,40.10],[-82.90,40.10]]]]}}
+  ]
+}

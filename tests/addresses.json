@@ -1,0 +1,255 @@
+{
+  "_comment": "See tests/README.md. lat/lng are pre-geocoded so tests run offline. verified:true means the expected answer was confirmed against the district's own lookup service; verified:false means it was not.",
+  "cases": [
+    {
+      "id": "westerville-interior-north",
+      "district_id": "3904504",
+      "address": "8235 Manitou Dr, Westerville, OH 43081",
+      "lat": 40.126644,
+      "lng": -82.872935,
+      "schools": {
+        "ES": [
+          "Frost ES"
+        ],
+        "MS": [
+          "Heritage MS"
+        ],
+        "HS": [
+          "North HS"
+        ]
+      },
+      "verified": true,
+      "source": "Cropper GIS WSD_Query/MapServer/1 point query at the same coordinates (the layer behind croppermap.com/westerville), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Interior of North HS / Frost ES."
+    },
+    {
+      "id": "westerville-downtown",
+      "district_id": "3904504",
+      "address": "1 S State St, Westerville, OH 43081",
+      "lat": 40.125858,
+      "lng": -82.931664,
+      "schools": {
+        "ES": [
+          "Whittier ES"
+        ],
+        "MS": [
+          "Blendon MS"
+        ],
+        "HS": [
+          "South HS"
+        ]
+      },
+      "verified": true,
+      "source": "Cropper GIS WSD_Query/MapServer/1 point query at the same coordinates (the layer behind croppermap.com/westerville), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "westerville-mailing-trap",
+      "district_id": "3904504",
+      "address": "3076 Highcliff Ct, Westerville, OH 43231",
+      "lat": 40.094106,
+      "lng": -82.935615,
+      "schools": {
+        "ES": [
+          "Huber Ridge ES"
+        ],
+        "MS": [
+          "Walnut Springs MS"
+        ],
+        "HS": [
+          "Central HS"
+        ]
+      },
+      "verified": true,
+      "source": "Cropper GIS WSD_Query/MapServer/1 point query at the same coordinates (the layer behind croppermap.com/westerville), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Census matches this as COLUMBUS, but the address is inside Westerville City Schools."
+    },
+    {
+      "id": "westerville-edge-cleveland-annehurst",
+      "district_id": "3904504",
+      "address": "33 S Cleveland Ave, Westerville, OH 43081",
+      "lat": 40.124014,
+      "lng": -82.948284,
+      "schools": {
+        "ES": [
+          "Annehurst ES"
+        ],
+        "MS": [
+          "Heritage MS"
+        ],
+        "HS": [
+          "South HS"
+        ]
+      },
+      "verified": true,
+      "source": "Cropper GIS WSD_Query/MapServer/1 point query at the same coordinates (the layer behind croppermap.com/westerville), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "edge": true,
+      "note": "About 6 m from the Annehurst/Whittier ES boundary; paired with 40 S Cleveland Ave across the line."
+    },
+    {
+      "id": "westerville-edge-cleveland-whittier",
+      "district_id": "3904504",
+      "address": "40 S Cleveland Ave, Westerville, OH 43081",
+      "lat": 40.124025,
+      "lng": -82.948133,
+      "schools": {
+        "ES": [
+          "Whittier ES"
+        ],
+        "MS": [
+          "Blendon MS"
+        ],
+        "HS": [
+          "South HS"
+        ]
+      },
+      "verified": true,
+      "source": "Cropper GIS WSD_Query/MapServer/1 point query at the same coordinates (the layer behind croppermap.com/westerville), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "edge": true,
+      "note": "Other side of the same boundary; ES and MS both change within ~15 m."
+    },
+    {
+      "id": "westerville-edge-maxtown-alcott",
+      "district_id": "3904504",
+      "address": "6295 Maxtown Rd, Westerville, OH 43082",
+      "lat": 40.14666,
+      "lng": -82.918198,
+      "schools": {
+        "ES": [
+          "Alcott ES"
+        ],
+        "MS": [
+          "Genoa MS"
+        ],
+        "HS": [
+          "Central HS"
+        ]
+      },
+      "verified": true,
+      "source": "Cropper GIS WSD_Query/MapServer/1 point query at the same coordinates (the layer behind croppermap.com/westerville), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "edge": true,
+      "note": "About 21 m from the Alcott ES boundary."
+    },
+    {
+      "id": "westerville-edge-cooper-colony-alcott",
+      "district_id": "3904504",
+      "address": "6064 Cooper Colony Dr, Westerville, OH 43081",
+      "lat": 40.094801,
+      "lng": -82.934241,
+      "schools": {
+        "ES": [
+          "Alcott ES"
+        ],
+        "MS": [
+          "Genoa MS"
+        ],
+        "HS": [
+          "Central HS"
+        ]
+      },
+      "verified": true,
+      "source": "Cropper GIS WSD_Query/MapServer/1 point query at the same coordinates (the layer behind croppermap.com/westerville), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "edge": true,
+      "note": "Alcott is a detached piece here; 3076 Highcliff Ct a few hundred feet away is Huber Ridge ES."
+    },
+    {
+      "id": "new-albany-high-school",
+      "district_id": "3904699",
+      "address": "7600 Fodor Rd, New Albany, OH 43054",
+      "lat": 40.087558,
+      "lng": -82.819716,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "New Albany High School campus."
+    },
+    {
+      "id": "new-albany-village-center",
+      "district_id": "3904699",
+      "address": "100 W Main St, New Albany, OH 43054",
+      "lat": 40.081391,
+      "lng": -82.811889,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "new-albany-harlem-rd",
+      "district_id": "3904699",
+      "address": "5000 Harlem Rd, New Albany, OH 43054",
+      "lat": 40.073578,
+      "lng": -82.831731,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "neighbor-gahanna",
+      "district_id": "3904696",
+      "address": "140 S Hamilton Rd, Gahanna, OH 43230",
+      "lat": 40.01647,
+      "lng": -82.866665,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Gahanna Lincoln High School."
+    },
+    {
+      "id": "neighbor-columbus",
+      "district_id": "3904380",
+      "address": "270 E State St, Columbus, OH 43215",
+      "lat": 39.961036,
+      "lng": -82.993017,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Columbus City Schools headquarters."
+    },
+    {
+      "id": "neighbor-licking-heights",
+      "district_id": "3904800",
+      "address": "6539 Summit Rd, Pataskala, OH 43062",
+      "lat": 39.995354,
+      "lng": -82.75201,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "neighbor-big-walnut",
+      "district_id": "3904674",
+      "address": "100 E Cherry St, Sunbury, OH 43074",
+      "lat": 40.242921,
+      "lng": -82.856853,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "neighbor-johnstown-monroe",
+      "district_id": "3904798",
+      "address": "33 W Coshocton St, Johnstown, OH 43031",
+      "lat": 40.152956,
+      "lng": -82.686236,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "neighbor-northridge",
+      "district_id": "3904803",
+      "address": "7 W Main St, Alexandria, OH 43001",
+      "lat": 40.088944,
+      "lng": -82.612478,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    }
+  ]
+}

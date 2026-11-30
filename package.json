@@ -1,0 +1,14 @@
+{
+  "name": "westerville-school-zones",
+  "private": true,
+  "type": "module",
+  "description": "Data pipeline for the Central Ohio school zones map",
+  "scripts": {
+    "data": "node scripts/build-data.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=22" },
+  "devDependencies": {
+    "polygon-clipping": "0.15.7"
+  }
+}
