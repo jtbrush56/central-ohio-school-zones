@@ -9,7 +9,7 @@ Live page: https://jtbrush56.github.io/westerville-school-zones/
 Boundaries come from the district's official attendance area map, hosted by Cropper GIS:
 https://www.croppermap.com/westerville/
 
-Layer: `WSD_Query/MapServer/1` ("Current Attendance Zones"), pulled Nov 30, 2026. Lines simplified to about 2 m.
+Layer: `WSD_Query/MapServer/1` ("Current Attendance Zones"), pulled Nov 30, 2026. Lines simplified to about 2 m. The layer is served from `maps1webserver2.croppermap.com` (see Data pipeline below).
 
 Confirm school placement with the district before enrolling.
 
@@ -21,7 +21,7 @@ Address lookup uses the U.S. Census Bureau geocoder (called via JSONP, since it 
 
 Live page: https://jtbrush56.github.io/westerville-school-zones/new-albany.html
 
-Source: U.S. Census Bureau TIGERweb, current Unified School Districts layer (`TIGERweb/School/MapServer/0`), pulled Nov 30, 2026. Columbus simplified to about 3 m; the others are full detail.
+Source: U.S. Census Bureau TIGERweb, current Unified School Districts layer (`TIGERweb/School/MapServer/0`), pulled Nov 30, 2026. All outlines are simplified to about 2 m by `make data`.
 
 ## Structure
 
@@ -31,3 +31,39 @@ Source: U.S. Census Bureau TIGERweb, current Unified School Districts layer (`TI
 - Only the selected district's files are fetched. Leaflet is vendored in `vendor/`.
 
 Run locally with any static server, e.g. `python3 -m http.server`.
+
+## Data pipeline
+
+Every file under `data/` (except `sources.json`, which is hand-edited) is generated. Needs Node 22+ and network access.
+
+```
+make data         # fetch, normalize, simplify, write data/zones/*.geojson and data/outlines.geojson
+make check-data   # rebuild in memory, exit 1 if the committed files differ (writes nothing)
+make test         # offline unit tests (node --test, fixtures in test/fixtures)
+node scripts/build-data.js --only 3904504   # one district id, or "outlines"
+```
+
+`make data` runs `npm ci` first. The only dependency is `polygon-clipping` (dev), used for the overlap check. Nothing is written unless every selected source builds and validates.
+
+What it does, per source in `data/sources.json`:
+
+1. Fetches the ArcGIS REST layer (MapServer or FeatureServer, TIGERweb included) as GeoJSON in WGS84 (`outSR=4326`), paging with `resultOffset` / `resultRecordCount` until `exceededTransferLimit` clears, ordered by a stable field.
+2. Checks the layer still has every field the manifest maps.
+3. Normalizes to `district_id` (NCES), `level` (ES, MS, HS, K8...), `school`, `school_address`, `school_url`; strings are trimmed.
+4. Merges features with the same school name into one MultiPolygon. Parts that disagree on level, address or URL are an error.
+5. Simplifies with Douglas-Peucker in projected meters (`tolerance_m`, default `simplify_m` = 2) and rounds to `coord_decimals` (5).
+6. Checks that no two schools in one level overlap by more than a thin sliver (mean width under twice the tolerance, or under 100 m^2).
+7. Writes sorted, compact JSON: features by level (PK, ES, K8, MS, HS) then school name, parts by bounding box, outer rings counter-clockwise. Re-running on unchanged source data gives byte-identical files.
+
+It fails with a message and a non-zero exit on: empty results, a mapped field missing from the layer, an unknown level, missing school name, non-polygon geometry, fewer than `min_schools`, a district missing from the outlines query, conflicting duplicate schools, or overlapping zones.
+
+Manifest keys the pipeline reads (the app ignores them):
+
+- `district.source.query`: `service_url` (layer URL), `where`, `order_by`, `page_size`.
+- `district.source.fields`: target to source field map. A value is a field name or a list joined with `, ` (the address is `["Street", "ZIP"]`).
+- `district.source.levels`: allowed level codes. Optional `level_map` renames source values, `min_schools` / `min_features` set a floor.
+- `district.source.known_overlaps`: `{level, schools: [a, b], max_area_m2}` for overlaps that exist in the source. Westerville's layer overlaps Heritage MS and Minerva Park MS by about 13 acres; it is allowed up to 60,000 m^2 and fails if it grows.
+- `outlines.query`: `service_url`, `id_field`, `name_field`. The district ids requested are every manifest district plus its `neighbors`.
+- `pulled` and `last_checked` are not updated by the script; set them when you refresh the data.
+
+To add a zoned district: add an entry with `zone_type: "zoned"`, `zones_file`, `source.query` and `source.fields`, then `make data`.
