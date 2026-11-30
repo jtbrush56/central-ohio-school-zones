@@ -195,8 +195,12 @@
       "address": "140 S Hamilton Rd, Gahanna, OH 43230",
       "lat": 40.01647,
       "lng": -82.866665,
+      "schools": {
+        "ES": ["Lincoln ES"],
+        "MS": ["South MS"]
+      },
       "verified": false,
-      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
+      "source": "Gahanna-Jefferson boundary locator layers (GJPS_Boundaries_26_27_WFL1 layers 4 and 5) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
       "note": "Gahanna Lincoln High School."
     },
@@ -517,6 +521,210 @@
       "source": "Reynoldsburg City Schools ArcGIS Proposed_ES_attendance_areas_202324/FeatureServer/0 point query at the same coordinates (the layer the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary zones only.",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
       "note": "Rose Hill/French Run boundary lies between this address and 7200 E Main St (about 280 m apart)."
+    },
+    {
+      "id": "gahanna-interior-havens",
+      "district_id": "3904696",
+      "address": "6540 Havens Corners Rd, Blacklick, OH 43004",
+      "lat": 40.017771,
+      "lng": -82.820769,
+      "schools": {
+        "ES": [
+          "Blacklick ES"
+        ],
+        "MS": [
+          "East MS"
+        ]
+      },
+      "verified": false,
+      "source": "Gahanna-Jefferson boundary locator layers (GJPS_Boundaries_26_27_WFL1 layers 4 and 5) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only; one high school.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "gahanna-interior-stygler",
+      "district_id": "3904696",
+      "address": "300 Stygler Rd N, Gahanna, OH 43230",
+      "lat": 40.026324,
+      "lng": -82.889913,
+      "schools": {
+        "ES": [
+          "Chapelfield ES"
+        ],
+        "MS": [
+          "West MS"
+        ]
+      },
+      "verified": false,
+      "source": "Gahanna-Jefferson boundary locator layers (GJPS_Boundaries_26_27_WFL1 layers 4 and 5) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only; one high school.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "gahanna-interior-venetian",
+      "district_id": "3904696",
+      "address": "700 Venetian Way, Gahanna, OH 43230",
+      "lat": 40.034667,
+      "lng": -82.852751,
+      "schools": {
+        "ES": [
+          "High Point ES"
+        ],
+        "MS": [
+          "East MS"
+        ]
+      },
+      "verified": false,
+      "source": "Gahanna-Jefferson boundary locator layers (GJPS_Boundaries_26_27_WFL1 layers 4 and 5) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only; one high school.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "gahanna-edge-hamilton-n1",
+      "district_id": "3904696",
+      "address": "1 N Hamilton Rd, Gahanna, OH 43230",
+      "lat": 40.018376,
+      "lng": -82.866617,
+      "schools": {
+        "ES": [
+          "Jefferson ES"
+        ],
+        "MS": [
+          "East MS"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Gahanna-Jefferson boundary locator layers (GJPS_Boundaries_26_27_WFL1 layers 4 and 5) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only; one high school.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 13 m from 100 S Hamilton Rd, across the Jefferson/Lincoln ES and East/South MS boundary."
+    },
+    {
+      "id": "gahanna-edge-hamilton-s100",
+      "district_id": "3904696",
+      "address": "100 S Hamilton Rd, Gahanna, OH 43230",
+      "lat": 40.018255,
+      "lng": -82.866477,
+      "schools": {
+        "ES": [
+          "Lincoln ES"
+        ],
+        "MS": [
+          "South MS"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Gahanna-Jefferson boundary locator layers (GJPS_Boundaries_26_27_WFL1 layers 4 and 5) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only; one high school.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 13 m from 1 N Hamilton Rd, across the Jefferson/Lincoln ES and East/South MS boundary."
+    },
+    {
+      "id": "worthington-interior-hard",
+      "district_id": "3904513",
+      "address": "1499 Hard Rd, Columbus, OH 43235",
+      "lat": 40.1169,
+      "lng": -83.058233,
+      "schools": {
+        "ES": [
+          "Bluffsview"
+        ],
+        "MS": [
+          "McCord"
+        ],
+        "HS": [
+          "Worthington Kilbourne"
+        ]
+      },
+      "verified": false,
+      "source": "Worthington City Schools Facility Master Plan map layers (WCS_Map layers 6, 7, 8; edited 2021-02-17) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. ",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Columbus mailing address inside Worthington City Schools."
+    },
+    {
+      "id": "worthington-interior-woods",
+      "district_id": "3904513",
+      "address": "1000 Worthington Woods Blvd, Worthington, OH 43085",
+      "lat": 40.119372,
+      "lng": -82.988817,
+      "schools": {
+        "ES": [
+          "Worthington Estates"
+        ],
+        "MS": [
+          "Worthingway"
+        ],
+        "HS": [
+          "Thomas Worthington"
+        ]
+      },
+      "verified": false,
+      "source": "Worthington City Schools Facility Master Plan map layers (WCS_Map layers 6, 7, 8; edited 2021-02-17) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. ",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "worthington-interior-evening",
+      "district_id": "3904513",
+      "address": "5000 Evening St, Worthington, OH 43085",
+      "lat": 40.095706,
+      "lng": -83.022816,
+      "schools": {
+        "ES": [
+          "Evening Street"
+        ],
+        "MS": [
+          "Kilbourne"
+        ],
+        "HS": [
+          "Thomas Worthington"
+        ]
+      },
+      "verified": false,
+      "source": "Worthington City Schools Facility Master Plan map layers (WCS_Map layers 6, 7, 8; edited 2021-02-17) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. ",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "worthington-edge-wilson-bridge-w10",
+      "district_id": "3904513",
+      "address": "10 W Wilson Bridge Rd, Worthington, OH 43085",
+      "lat": 40.10708,
+      "lng": -83.017325,
+      "schools": {
+        "ES": [
+          "Worthington Estates"
+        ],
+        "MS": [
+          "Worthingway"
+        ],
+        "HS": [
+          "Thomas Worthington"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Worthington City Schools Facility Master Plan map layers (WCS_Map layers 6, 7, 8; edited 2021-02-17) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. ",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 120 m from 20 E Wilson Bridge Rd, across the Worthington Estates/Wilson Hill ES boundary."
+    },
+    {
+      "id": "worthington-edge-wilson-bridge-e20",
+      "district_id": "3904513",
+      "address": "20 E Wilson Bridge Rd, Worthington, OH 43085",
+      "lat": 40.107049,
+      "lng": -83.015943,
+      "schools": {
+        "ES": [
+          "Wilson Hill"
+        ],
+        "MS": [
+          "Worthingway"
+        ],
+        "HS": [
+          "Thomas Worthington"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Worthington City Schools Facility Master Plan map layers (WCS_Map layers 6, 7, 8; edited 2021-02-17) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. ",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 120 m from 10 W Wilson Bridge Rd, across the Worthington Estates/Wilson Hill ES boundary."
     }
   ]
 }
