@@ -27,7 +27,7 @@ $('nav').innerHTML = manifest.districts.filter(d => d !== dist)
 if(dist.note){ $('note').innerHTML = dist.note; $('note').hidden = false; }
 if(dist.zone_type !== 'zoned') $('labelsWrap').hidden = true;
 $('src').innerHTML = 'Boundaries: <a href="'+esc(dist.source.url)+'" target="_blank" rel="noopener">'+esc(dist.source.name)+'</a>, layer '+esc(dist.source.layer)
-  +', pulled '+esc(dist.pulled)+'. Always confirm placement with the district before enrolling. Address lookup uses OpenStreetMap Nominatim.';
+  +', pulled '+esc(dist.pulled)+'. Always confirm placement with the district before enrolling. Address lookup uses the U.S. Census Bureau geocoder, with OpenStreetMap Nominatim as a fallback.';
 
 // ---- map
 const map = L.map('map');
@@ -118,7 +118,7 @@ if(dist.zone_type === 'zoned'){
   home.layer.bringToFront();
 }
 
-// ---- address lookup (swapped to the Census geocoder in a later issue)
+// ---- address lookup (geocode.js: Census geocoder, Nominatim fallback)
 let pin = null;
 const res = $('result');
 $('findForm').addEventListener('submit', async ev => {
@@ -126,10 +126,9 @@ $('findForm').addEventListener('submit', async ev => {
   const q = $('addr').value.trim(); if(!q) return;
   res.textContent = 'Looking up...';
   try{
-    const url = 'https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&viewbox=-83.1,40.25,-82.6,39.9&q=' + encodeURIComponent(q + (/oh|ohio/i.test(q)?'':', Ohio'));
-    const j = await (await fetch(url, {headers:{'Accept':'application/json'}})).json();
-    if(!j.length){ res.textContent = 'Address not found. Try adding the city.'; return; }
-    const pt = [parseFloat(j[0].lat), parseFloat(j[0].lon)];
+    const g = await window.geocodeAddress(q);
+    if(!g){ res.textContent = 'Address not found. Try adding the city.'; return; }
+    const pt = [g.lat, g.lng];
     if(pin) map.removeLayer(pin);
     pin = L.circleMarker(pt, {radius:8, color:'#14181f', weight:3, fillColor:'#ffe600', fillOpacity:1}).addTo(map);
     map.setView(pt, dist.zone_type==='zoned' ? 15 : 14);
@@ -144,7 +143,7 @@ $('findForm').addEventListener('submit', async ev => {
       if(h){ h.cb.checked = true; toggle(h,true); }
       res.innerHTML = h ? (h.isHome ? 'In <b>'+esc(dist.short)+'</b>.' : 'In <b>'+esc(h.row.textContent.replace(/Zoom$/,''))+'</b>, not '+esc(dist.short)+'.') : 'Outside the districts shown on this map.';
     }
-    pin.bindPopup(esc(j[0].display_name)).openPopup();
+    pin.bindPopup('<b>Matched address</b><br>'+esc(g.label)).openPopup();
   }catch(err){ res.textContent = 'Lookup failed. Check your connection and try again.'; }
 });
 })().catch(err => { document.body.insertAdjacentHTML('afterbegin','<p style="padding:16px">Could not load map data: '+String(err.message).replace(/</g,'&lt;')+'</p>'); });

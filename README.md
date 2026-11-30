@@ -13,7 +13,7 @@ Layer: `WSD_Query/MapServer/1` ("Current Attendance Zones"), pulled Nov 30, 2026
 
 Confirm school placement with the district before enrolling.
 
-Address lookup uses OpenStreetMap Nominatim. Basemaps: OpenStreetMap, CARTO, Esri.
+Address lookup uses the U.S. Census Bureau geocoder (called via JSONP, since it sends no CORS headers), falling back to OpenStreetMap Nominatim; see `geocode.js`. Basemaps: OpenStreetMap, CARTO, Esri.
 
 ## New Albany district map
 
