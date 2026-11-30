@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "simplify_m": 2,
+  "coord_decimals": 5,
+  "districts": [
+    {
+      "id": "3904504",
+      "slug": "westerville",
+      "name": "Westerville City School District",
+      "short": "Westerville",
+      "county": "Franklin",
+      "zone_type": "zoned",
+      "zones_file": "data/zones/3904504.geojson",
+      "source": {
+        "name": "Westerville City Schools attendance areas (Cropper GIS)",
+        "url": "https://www.croppermap.com/westerville/",
+        "layer": "WSD_Query/MapServer/1 (Current Attendance Zones)",
+        "type": "arcgis",
+        "fields": ["school", "level", "school_address", "school_url"]
+      },
+      "pulled": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "tolerance_m": 2,
+      "neighbors": []
+    },
+    {
+      "id": "3904699",
+      "slug": "new-albany",
+      "name": "New Albany-Plain Local School District",
+      "short": "New Albany-Plain",
+      "county": "Franklin",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside New Albany-Plain.</b> Every home in the district attends the same schools, by grade, on one campus: Early Learning Center (PK&ndash;K), Primary (1&ndash;3), Intermediate (4&ndash;6), Middle (7&ndash;8), High (9&ndash;12). A \"New Albany\" mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "tolerance_m": 0,
+      "neighbors": ["3904504", "3904696", "3904380", "3904800", "3904798", "3904803", "3904674"]
+    }
+  ],
+  "outlines": {
+    "file": "data/outlines.geojson",
+    "source": {
+      "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+      "layer": "TIGERweb/School/MapServer/0",
+      "type": "tigerweb"
+    },
+    "pulled": "2026-11-30",
+    "last_checked": "2026-11-30",
+    "tolerance_m": 3
+  }
+}

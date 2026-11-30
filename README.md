@@ -1,4 +1,4 @@
-# Westerville school zones
+# Central Ohio school zones
 
 Interactive Leaflet map of Westerville City Schools attendance zones (elementary, middle, high). Toggle each school's boundary or look up an address.
 
@@ -22,3 +22,12 @@ Address lookup uses OpenStreetMap Nominatim. Basemaps: OpenStreetMap, CARTO, Esr
 Live page: https://jtbrush56.github.io/westerville-school-zones/new-albany.html
 
 Source: U.S. Census Bureau TIGERweb, current Unified School Districts layer (`TIGERweb/School/MapServer/0`), pulled Nov 30, 2026. Columbus simplified to about 3 m; the others are full detail.
+
+## Structure
+
+- `index.html`, `app.js`, `style.css`: one app. `?d=<slug>` picks the district (`westerville`, `new-albany`); `new-albany.html` redirects.
+- `data/sources.json`: manifest. Per district: source URL, layer, fields, zone type (`zoned` or `single-campus`), pulled date, tolerance.
+- `data/zones/<NCES id>.geojson`: one file per zoned district. `data/outlines.geojson`: district outlines.
+- Only the selected district's files are fetched. Leaflet is vendored in `vendor/`.
+
+Run locally with any static server, e.g. `python3 -m http.server`.
