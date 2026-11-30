@@ -725,6 +725,130 @@
       "source": "Worthington City Schools Facility Master Plan map layers (WCS_Map layers 6, 7, 8; edited 2021-02-17) point query at the same coordinates (the layers the zone file is built from), 2026-11-30. Not checked against the district's own address lookup. ",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
       "note": "About 120 m from 10 W Wilson Bridge Rd, across the Worthington Estates/Wilson Hill ES boundary."
+    },
+    {
+      "id": "pickerington-interior-long",
+      "district_id": "3904689",
+      "address": "775 Long Rd, Pickerington, OH 43147",
+      "lat": 39.889774,
+      "lng": -82.77638,
+      "schools": {
+        "ES": [
+          "Pickerington ES"
+        ],
+        "IN": [
+          "Diley Middle"
+        ],
+        "MS": [
+          "Ridgeview Junior High"
+        ],
+        "HS": [
+          "Pickerington High School Central"
+        ]
+      },
+      "verified": false,
+      "source": "Pickerington locator layers (PLSD_UpdatedBoundaryLocator_WFL1 layers 5, 3, 4: 2025-26 elementary, middle, junior high and high school) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "pickerington-interior-harmon",
+      "district_id": "3904689",
+      "address": "12410 Harmon Rd, Pickerington, OH 43147",
+      "lat": 39.915133,
+      "lng": -82.765419,
+      "schools": {
+        "ES": [
+          "Violet ES"
+        ],
+        "IN": [
+          "Harmon Middle"
+        ],
+        "MS": [
+          "Lakeview Junior High"
+        ],
+        "HS": [
+          "Pickerington High School North"
+        ]
+      },
+      "verified": false,
+      "source": "Pickerington locator layers (PLSD_UpdatedBoundaryLocator_WFL1 layers 5, 3, 4: 2025-26 elementary, middle, junior high and high school) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "pickerington-interior-sycamore",
+      "district_id": "3904689",
+      "address": "500 Sycamore Creek St, Pickerington, OH 43147",
+      "lat": 39.86423,
+      "lng": -82.766262,
+      "schools": {
+        "ES": [
+          "Sycamore Creek ES"
+        ],
+        "IN": [
+          "Diley Middle"
+        ],
+        "MS": [
+          "Ridgeview Junior High"
+        ],
+        "HS": [
+          "Pickerington High School Central"
+        ]
+      },
+      "verified": false,
+      "source": "Pickerington locator layers (PLSD_UpdatedBoundaryLocator_WFL1 layers 5, 3, 4: 2025-26 elementary, middle, junior high and high school) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "pickerington-edge-columbus-180",
+      "district_id": "3904689",
+      "address": "180 W Columbus St, Pickerington, OH 43147",
+      "lat": 39.884371,
+      "lng": -82.758474,
+      "schools": {
+        "ES": [
+          "Heritage ES"
+        ],
+        "IN": [
+          "Toll Gate Middle"
+        ],
+        "MS": [
+          "Ridgeview Junior High"
+        ],
+        "HS": [
+          "Pickerington High School Central"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Pickerington locator layers (PLSD_UpdatedBoundaryLocator_WFL1 layers 5, 3, 4: 2025-26 elementary, middle, junior high and high school) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 55 m from 200 W Columbus St, across the Toll Gate/Diley middle school (6th grade) boundary."
+    },
+    {
+      "id": "pickerington-edge-columbus-200",
+      "district_id": "3904689",
+      "address": "200 W Columbus St, Pickerington, OH 43147",
+      "lat": 39.884414,
+      "lng": -82.75908,
+      "schools": {
+        "ES": [
+          "Heritage ES"
+        ],
+        "IN": [
+          "Diley Middle"
+        ],
+        "MS": [
+          "Ridgeview Junior High"
+        ],
+        "HS": [
+          "Pickerington High School Central"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Pickerington locator layers (PLSD_UpdatedBoundaryLocator_WFL1 layers 5, 3, 4: 2025-26 elementary, middle, junior high and high school) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 55 m from 180 W Columbus St, across the Toll Gate/Diley middle school (6th grade) boundary."
     }
   ]
 }
