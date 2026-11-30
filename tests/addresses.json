@@ -210,8 +210,13 @@
       "address": "270 E State St, Columbus, OH 43215",
       "lat": 39.961036,
       "lng": -82.993017,
+      "schools": {
+        "ES": ["Ohio Elementary"],
+        "MS": ["Champion Middle"],
+        "HS": ["East High"]
+      },
       "verified": false,
-      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
+      "source": "Columbus City Schools School Finder layer (Boundary_School_View/FeatureServer/1) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
       "note": "Columbus City Schools headquarters."
     },
@@ -1025,6 +1030,147 @@
       "source": "Hilliard HCS_EB_Test layers 1-4 point query at the same coordinates (the layers the zone file is built from; a 2023 consultant-hosted copy), 2026-11-30. Not checked against the district's own address lookup.",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
       "note": "About 110 m from 4350 Leppert Rd, across the Avery/Hoffman Trails ES boundary."
+    },
+    {
+      "id": "columbus-interior-cleveland",
+      "district_id": "3904380",
+      "address": "3500 Cleveland Ave, Columbus, OH 43224",
+      "lat": 40.040009,
+      "lng": -82.961295,
+      "schools": {
+        "ES": [
+          "Huy Elementary"
+        ],
+        "MS": [
+          "Medina Middle"
+        ],
+        "HS": [
+          "Mifflin High"
+        ]
+      },
+      "verified": false,
+      "source": "Columbus City Schools School Finder layer (Boundary_School_View/FeatureServer/1, the layer the zone file is built from) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "columbus-interior-refugee",
+      "district_id": "3904380",
+      "address": "2800 Refugee Rd, Columbus, OH 43232",
+      "lat": 39.917744,
+      "lng": -82.918955,
+      "schools": {
+        "ES": [
+          "Easthaven Elementary"
+        ],
+        "MS": [
+          "Yorktown Middle"
+        ],
+        "HS": [
+          "Independence High"
+        ]
+      },
+      "verified": false,
+      "source": "Columbus City Schools School Finder layer (Boundary_School_View/FeatureServer/1, the layer the zone file is built from) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "columbus-k8-hawkes",
+      "district_id": "3904380",
+      "address": "141 Hawkes Ave, Columbus, OH 43222",
+      "lat": 39.955771,
+      "lng": -83.025217,
+      "schools": {
+        "ES": [
+          "Avondale Elementary"
+        ],
+        "K8": [
+          "Starling K-8"
+        ],
+        "HS": [
+          "West High"
+        ]
+      },
+      "verified": false,
+      "source": "Columbus City Schools School Finder layer (Boundary_School_View/FeatureServer/1, the layer the zone file is built from) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Zoned for a K-8 school as well as the neighborhood elementary."
+    },
+    {
+      "id": "columbus-split-grades-alpine",
+      "district_id": "3904380",
+      "address": "1590 Alpine Dr, Columbus, OH 43229",
+      "lat": 40.093678,
+      "lng": -82.974051,
+      "schools": {
+        "PR": [
+          "Alpine Elementary"
+        ],
+        "IN": [
+          "Northgate Intermediate",
+          "Woodward Park Walden"
+        ],
+        "MS": [
+          "Woodward Park Middle"
+        ],
+        "HS": [
+          "Beechcroft High"
+        ]
+      },
+      "verified": false,
+      "source": "Columbus City Schools School Finder layer (Boundary_School_View/FeatureServer/1, the layer the zone file is built from) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "K-3, 4-5, 6th and 7-8 grade-split schools share this area."
+    },
+    {
+      "id": "columbus-edge-cleveland-2050",
+      "district_id": "3904380",
+      "address": "2050 Cleveland Ave, Columbus, OH 43211",
+      "lat": 40.008512,
+      "lng": -82.970468,
+      "schools": {
+        "ES": [
+          "Windsor PK 6"
+        ],
+        "HS": [
+          "Linden-McKinley STEM"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Columbus City Schools School Finder layer (Boundary_School_View/FeatureServer/1, the layer the zone file is built from) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 125 m from 2100 Cleveland Ave, across the Windsor/Hamilton PK-6 boundary."
+    },
+    {
+      "id": "columbus-edge-cleveland-2100",
+      "district_id": "3904380",
+      "address": "2100 Cleveland Ave, Columbus, OH 43211",
+      "lat": 40.009592,
+      "lng": -82.96981,
+      "schools": {
+        "ES": [
+          "Hamilton PK 6"
+        ],
+        "HS": [
+          "Linden-McKinley STEM"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Columbus City Schools School Finder layer (Boundary_School_View/FeatureServer/1, the layer the zone file is built from) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 125 m from 2050 Cleveland Ave, across the Windsor/Hamilton PK-6 boundary."
+    },
+    {
+      "id": "columbus-trap-bexley-main",
+      "district_id": "3904362",
+      "address": "2500 E Main St, Columbus, OH 43209",
+      "lat": 39.95709,
+      "lng": -82.932129,
+      "verified": false,
+      "source": "Columbus City Schools School Finder layer point query returns no zone at these coordinates; the district outline layer (TIGERweb) places it in Bexley, 2026-11-30.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Columbus mailing address, but in Bexley City Schools: the Columbus School Finder layer has no zone here."
     }
   ]
 }
