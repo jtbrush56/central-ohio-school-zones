@@ -2,38 +2,67 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="School Zones">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#0b4f8a">
+<meta name="color-scheme" content="light dark">
 <title>Central Ohio School Zones</title>
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<aside id="side">
-  <h1 id="title">School zones</h1>
-  <p class="sub" id="sub"></p>
-  <p class="nav" id="nav"></p>
-  <form class="find" id="findForm">
-    <input id="addr" type="text" placeholder="Address, e.g. 140 W Main St" autocomplete="street-address">
-    <button type="submit">Find</button>
-  </form>
-  <p id="result"></p>
-  <div class="na" id="note" hidden></div>
-  <div id="groups"></div>
-  <div class="ctl">
-    <label>Basemap
-      <select id="base">
-        <option value="osm">Streets</option>
-        <option value="light">Light</option>
-        <option value="sat">Satellite</option>
-      </select>
-    </label>
-    <label id="labelsWrap"><input type="checkbox" id="labels" checked> Hover labels</label>
-  </div>
-  <div class="src" id="src"></div>
-</aside>
 <div id="map"></div>
+<aside id="side" aria-label="School zones">
+  <div class="grab" id="grab" role="button" tabindex="0" aria-label="Resize panel"><span></span></div>
+  <div class="head" id="head">
+    <div class="titlerow"><h1 id="title">School zones</h1><span class="badge" id="badge" hidden></span></div>
+    <form class="find" id="findForm" role="search">
+      <input id="addr" type="search" enterkeyhint="search" placeholder="Search an address" aria-label="Address" autocomplete="street-address" autocapitalize="off" spellcheck="false">
+      <button type="submit">Find</button>
+    </form>
+    <div class="resrow" id="resRow" hidden>
+      <p id="result" role="status"></p>
+      <button class="mini" id="share" type="button" hidden>Share</button>
+    </div>
+  </div>
+  <div class="body" id="sbody">
+    <p class="sub" id="sub"></p>
+    <div class="na" id="note" hidden></div>
+    <div class="filterbar" id="filterbar" hidden>
+      <input id="flt" type="search" enterkeyhint="search" placeholder="Filter by name" aria-label="Filter list by name" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <div class="chips" id="chips" role="group" aria-label="Filter by level"></div>
+      <div class="bulk">
+        <span id="count"></span>
+        <button class="mini" id="onlyThese" type="button">Show only these</button>
+        <button class="mini" id="hideAll" type="button">Hide all</button>
+      </div>
+    </div>
+    <div id="groups"></div>
+    <p class="empty" id="empty" hidden>No match. Try fewer letters.</p>
+    <div class="ctl">
+      <label>Basemap
+        <select id="base">
+          <option value="osm">Streets</option>
+          <option value="light">Light</option>
+          <option value="sat">Satellite</option>
+        </select>
+      </label>
+      <label id="labelsWrap" class="chk"><input type="checkbox" id="labels" checked> Hover labels</label>
+    </div>
+    <div id="a2hs-slot"></div>
+    <p class="nav" id="nav"></p>
+    <div class="src" id="src"></div>
+  </div>
+</aside>
 <script src="vendor/leaflet.js"></script>
 <script src="geocode.js"></script>
 <script src="app.js"></script>
+<script src="install.js" defer></script>
+<script>if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
 </body>
 </html>
