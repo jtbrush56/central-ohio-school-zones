@@ -41,6 +41,7 @@ make data         # fetch, normalize, simplify, write data/zones/*.geojson and d
 make check-data   # rebuild in memory, exit 1 if the committed files differ (writes nothing)
 make test         # offline unit tests (node --test, fixtures in test/fixtures)
 node scripts/build-data.js --only 3904504   # one district id, or "outlines"
+node scripts/build-data.js --out /tmp/fresh # fetch into a temp dir, leave data/ alone
 ```
 
 `make data` runs `npm ci` first. The only dependency is `polygon-clipping` (dev), used for the overlap check. Nothing is written unless every selected source builds and validates.
@@ -64,6 +65,26 @@ Manifest keys the pipeline reads (the app ignores them):
 - `district.source.levels`: allowed level codes. Optional `level_map` renames source values, `min_schools` / `min_features` set a floor.
 - `district.source.known_overlaps`: `{level, schools: [a, b], max_area_m2}` for overlaps that exist in the source. Westerville's layer overlaps Heritage MS and Minerva Park MS by about 13 acres; it is allowed up to 60,000 m^2 and fails if it grows.
 - `outlines.query`: `service_url`, `id_field`, `name_field`. The district ids requested are every manifest district plus its `neighbors`.
-- `pulled` and `last_checked` are not updated by the script; set them when you refresh the data.
+- `pulled` is when the data last changed; `last_checked` is when the source was last re-pulled and found sound. `make data` does not touch either; `scripts/check-updates.js --apply` sets them (see Boundary check).
+- `check` (optional, top level): thresholds for the boundary check, `area_change_pct`, `symdiff_pct`, `min_area_m2`.
 
 To add a zoned district: add an entry with `zone_type: "zoned"`, `zones_file`, `source.query` and `source.fields`, then `make data`.
+
+## Boundary check
+
+`.github/workflows/boundary-check.yml` runs on the 1st of January, April, July and October (09:17 UTC) and on demand (Actions, "boundary-check", Run workflow). Rezoning usually takes effect for the new school year, so the **July run matters most**: expect changes then, and review that PR before families start enrolling.
+
+```
+node scripts/check-updates.js                # dry run: fetch everything, print the summary, write nothing to data/
+node scripts/check-updates.js --apply        # also write changed data files and update pulled / last_checked
+node scripts/check-updates.js --only 3904504 # one job
+```
+
+It reuses the `make data` pipeline (`scripts/build-data.js`, `scripts/lib/*`) to fetch and validate each source, then compares geometry with the committed file, not bytes:
+
+- A zone is changed when its area moves by more than 0.5%, or the area covered by only one of the two versions (symmetric difference, via `polygon-clipping`) exceeds 0.5% of the zone, and in both cases by at least 2,500 m^2. Smaller differences are re-simplification noise and are ignored. Override with `check` in `data/sources.json` or `--area-pct`, `--symdiff-pct`, `--min-area-m2`.
+- Zones added or removed, and changed school name, address or URL, also count.
+- A source that errors (HTTP error, missing layer, schema change, validation failure) is reported as broken; the other sources are still checked.
+- `pulled` changes only for sources whose data changed. `last_checked` is set for every source checked successfully. Both are saved only when the run opens a PR; a run that finds nothing leaves the repo untouched.
+
+Changes: the workflow opens a PR (`boundary-check/<date>`) with the updated data, a per-zone table (added, removed, area change) in the body, and `reports/boundary-check/<date>/` holding `summary.md` and a before/after SVG per changed district (red marks the changed area). Broken sources: it opens an issue labelled `data` ("Boundary check: broken data source(s)"), or comments on the existing open one. PRs created with the default `GITHUB_TOKEN` do not trigger other workflows; close and reopen the PR to run tests.

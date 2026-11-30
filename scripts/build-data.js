@@ -3,8 +3,11 @@
 //   node scripts/build-data.js            write data/zones/*.geojson and data/outlines.geojson
 //   node scripts/build-data.js --check    build in memory, exit 1 if committed files differ
 //   node scripts/build-data.js --only <district id | outlines>   (repeatable)
+//   node scripts/build-data.js --out <dir>   fetch and write the files under <dir> instead of the repo
+//                                            (same relative paths, e.g. <dir>/data/zones/3904504.geojson)
+// The job builders are exported so scripts/check-updates.js reuses them instead of duplicating.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchAllFeatures, fetchLayerInfo } from './lib/arcgis.js';
 import {
@@ -12,14 +15,11 @@ import {
   toFeatureCollection, buildOutlines, ValidationError,
 } from './lib/normalize.js';
 
-const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const args = process.argv.slice(2);
-const check = args.includes('--check');
-const only = args.flatMap((a, i) => (a === '--only' ? [args[i + 1]] : []));
+export const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
-const serialize = fc => JSON.stringify(fc) + '\n';
+export const serialize = fc => JSON.stringify(fc) + '\n';
 
-async function buildZones(manifest, d) {
+export async function buildZones(manifest, d) {
   const src = d.source;
   const q = src.query;
   if (!q || !src.fields) throw new ValidationError(`${d.id}: manifest source needs "query" and "fields"`);
@@ -47,7 +47,7 @@ async function buildZones(manifest, d) {
   return toFeatureCollection(simplified);
 }
 
-async function buildOutlineFile(manifest) {
+export async function buildOutlineFile(manifest) {
   const o = manifest.outlines;
   const q = o.query;
   if (!q) throw new ValidationError('outlines: manifest needs "query"');
@@ -66,13 +66,25 @@ async function buildOutlineFile(manifest) {
   return fc;
 }
 
-async function main() {
-  const manifest = JSON.parse(await readFile(join(root, 'data/sources.json'), 'utf8'));
+/** One job per zoned district plus one for the outlines file: {key, file, run() -> FeatureCollection}. */
+export function makeJobs(manifest) {
   const jobs = [];
   for (const d of manifest.districts) {
-    if (d.zone_type === 'zoned') jobs.push({ key: d.id, file: d.zones_file, run: () => buildZones(manifest, d) });
+    if (d.zone_type === 'zoned') jobs.push({ key: d.id, file: d.zones_file, district: d, run: () => buildZones(manifest, d) });
   }
   jobs.push({ key: 'outlines', file: manifest.outlines.file, run: () => buildOutlineFile(manifest) });
+  return jobs;
+}
+
+async function main() {
+  const args = process.argv.slice(2);
+  const check = args.includes('--check');
+  const only = args.flatMap((a, i) => (a === '--only' ? [args[i + 1]] : []));
+  const outIdx = args.indexOf('--out');
+  const outDir = outIdx >= 0 ? resolve(args[outIdx + 1] || '') : null;
+  if (outIdx >= 0 && !args[outIdx + 1]) throw new Error('--out needs a directory');
+  const manifest = JSON.parse(await readFile(join(root, 'data/sources.json'), 'utf8'));
+  const jobs = makeJobs(manifest);
 
   const selected = jobs.filter(j => !only.length || only.includes(j.key));
   if (!selected.length) throw new Error(`--only matched nothing (have: ${jobs.map(j => j.key).join(', ')})`);
@@ -83,8 +95,8 @@ async function main() {
 
   let changed = 0;
   for (const r of results) {
-    const path = join(root, r.file);
-    const old = await readFile(path, 'utf8').catch(() => null);
+    const path = join(outDir || root, r.file);
+    const old = await readFile(join(root, r.file), 'utf8').catch(() => null);
     const same = old === r.text;
     if (!same) changed++;
     if (check) { console.log(`${same ? 'same   ' : 'DIFFERS'} ${r.file}`); continue; }
@@ -95,7 +107,9 @@ async function main() {
   if (check && changed) process.exit(1);
 }
 
-main().catch(e => {
-  console.error(`\nDATA BUILD FAILED: ${e instanceof ValidationError ? e.message : e.stack || e}`);
-  process.exit(1);
-});
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch(e => {
+    console.error(`\nDATA BUILD FAILED: ${e instanceof ValidationError ? e.message : e.stack || e}`);
+    process.exit(1);
+  });
+}
