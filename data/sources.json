@@ -16,7 +16,23 @@
         "url": "https://www.croppermap.com/westerville/",
         "layer": "WSD_Query/MapServer/1 (Current Attendance Zones)",
         "type": "arcgis",
-        "fields": ["school", "level", "school_address", "school_url"]
+        "query": {
+          "service_url": "https://maps1webserver2.croppermap.com/server/rest/services/Westerville/WSD_Query/MapServer/1",
+          "where": "1=1",
+          "order_by": "OBJECTID_1",
+          "page_size": 1000
+        },
+        "fields": {
+          "school": "NAME",
+          "level": "Type",
+          "school_address": ["Street", "ZIP"],
+          "school_url": "Website"
+        },
+        "levels": ["ES", "MS", "HS"],
+        "min_schools": 20,
+        "known_overlaps": [
+          { "level": "MS", "schools": ["Heritage MS", "Minerva Park MS"], "max_area_m2": 60000, "note": "Overlap present in the district's own layer (about 13 acres)." }
+        ]
       },
       "pulled": "2026-11-30",
       "last_checked": "2026-11-30",
@@ -53,6 +69,11 @@
     },
     "pulled": "2026-11-30",
     "last_checked": "2026-11-30",
-    "tolerance_m": 3
+    "tolerance_m": 2,
+    "query": {
+      "service_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer/0",
+      "id_field": "GEOID",
+      "name_field": "NAME"
+    }
   }
 }

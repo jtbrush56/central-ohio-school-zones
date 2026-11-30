@@ -1,0 +1,17 @@
+# Rebuild every data file from data/sources.json.
+.PHONY: data check-data test
+
+node_modules/.package-lock.json: package.json package-lock.json
+	npm ci --no-audit --no-fund
+
+# Fetch, normalize, simplify and write data/zones/*.geojson and data/outlines.geojson.
+data: node_modules/.package-lock.json
+	node scripts/build-data.js
+
+# Rebuild in memory and report whether the committed files differ (writes nothing).
+check-data: node_modules/.package-lock.json
+	node scripts/build-data.js --check
+
+# Offline unit tests.
+test: node_modules/.package-lock.json
+	node --test "test/*.test.js"
