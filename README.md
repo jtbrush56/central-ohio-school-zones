@@ -1,34 +1,47 @@
 # Central Ohio school zones
 
-Interactive Leaflet map of Westerville City Schools attendance zones (elementary, middle, high). Toggle each school's boundary or look up an address.
+Phone-first Leaflet map of school attendance zones across central Ohio. Look up an address to see its school district and, where zones are loaded, its elementary, middle and high school. Or pick a district and toggle each school's boundary.
 
-Live page: https://jtbrush56.github.io/westerville-school-zones/
-
-## Data source
-
-Boundaries come from the district's official attendance area map, hosted by Cropper GIS:
-https://www.croppermap.com/westerville/
-
-Layer: `WSD_Query/MapServer/1` ("Current Attendance Zones"), pulled Nov 30, 2026. Lines simplified to about 2 m. The layer is served from `maps1webserver2.croppermap.com` (see Data pipeline below).
+Live site: https://www.centralohioschooldistrictmap.com/ (GitHub Pages; custom domain set in `CNAME`)
 
 Confirm school placement with the district before enrolling.
 
+## Coverage
+
+With no `?d=`, the page shows all 49 district outlines in Franklin, Delaware, Licking, Fairfield, Pickaway, Madison and Union counties. `?d=<slug>` opens one district; the header title is a district picker.
+
+| District | Slug | Type | Notes |
+|---|---|---|---|
+| Westerville | `westerville` | zoned | ES, MS, HS from the district's Cropper GIS map |
+| Dublin | `dublin` | zoned | ES, MS, HS |
+| Upper Arlington | `upper-arlington` | zoned | Elementary only (city layer last updated 2023) |
+| Reynoldsburg | `reynoldsburg` | zoned | Elementary only |
+| Gahanna-Jefferson | `gahanna-jefferson` | zoned | ES, MS; one high school, so no HS zones |
+| Worthington | `worthington` | zoned | ES, MS, HS from a 2021 facility master plan map; check with the district |
+| Pickerington | `pickerington` | zoned | ES, Intermediate (6th), MS (7-8), HS |
+| Hilliard | `hilliard` | zoned | PR, ES, IN, MS, HS from a 2023 test copy; check with the district |
+| Columbus | `columbus` | zoned | All levels, from the district's School Finder (edited July 2026) |
+| South-Western | `south-western` | zoned | ES and MS only, 2024-25 boundaries |
+| Grandview Heights | `grandview-heights` | single-campus | No internal zones; every home attends the same schools |
+| New Albany-Plain | `new-albany` | single-campus | No internal zones; `new-albany.html` redirects to `?d=new-albany` |
+
+The remaining outlined districts show district lines only, and an address lookup says when zones aren't loaded yet. Each district's caveats are in its `note` in `data/sources.json` and shown in the app.
+
+## Data sources
+
+Zone boundaries come from each district's own or consultant-hosted ArcGIS layers (Cropper GIS, ArcGIS Online feature services); the per-district `source.query.service_url` and pull date are in `data/sources.json`. District outlines and the single-campus districts come from U.S. Census Bureau TIGERweb, current Unified School Districts layer (`TIGERweb/School/MapServer/0`). Lines are simplified to about 2 m by `make data`.
+
 Address lookup uses the U.S. Census Bureau geocoder (called via JSONP, since it sends no CORS headers), falling back to OpenStreetMap Nominatim; see `geocode.js`. Basemaps: OpenStreetMap, CARTO, Esri.
-
-## New Albany district map
-
-`new-albany.html`: New Albany-Plain Local School District with its neighboring districts (Westerville, Gahanna-Jefferson, Columbus, Licking Heights, Johnstown-Monroe, Northridge, Big Walnut). New Albany-Plain has no internal attendance zones, so the page shows district lines and tells you which district an address falls in.
-
-Live page: https://jtbrush56.github.io/westerville-school-zones/new-albany.html
-
-Source: U.S. Census Bureau TIGERweb, current Unified School Districts layer (`TIGERweb/School/MapServer/0`), pulled Nov 30, 2026. All outlines are simplified to about 2 m by `make data`.
 
 ## Structure
 
-- `index.html`, `app.js`, `style.css`: one app. With no `?d=`, the page shows all 49 district outlines; `?d=<slug>` picks a district (`westerville`, `new-albany`); `new-albany.html` redirects. Address lookup names the district for any address in the region and says when zones aren't loaded yet.
-- `data/sources.json`: manifest. Per district: source URL, layer, fields, zone type (`zoned` or `single-campus`), pulled date, tolerance.
-- `data/zones/<NCES id>.geojson`: one file per zoned district. `data/outlines.geojson`: the 49 district outlines (about 390 KB, rebuilt by `make data`; `scripts/fetch_outlines.mjs` is the one-off tool that chose the 49 district ids, listed in `outlines.district_ids` in the manifest).
+- `index.html`, `app.js`, `style.css`: one app. Phone layout is a full-screen map with a bottom sheet (search, school list); desktop uses a left panel. After a lookup the URL gains `?q=<address>&ll=<lat,lng>` so results can be shared (Share button). A badge shows when boundaries were last checked. Design notes: `docs/ui-direction.md`.
+- `install.js`, `install.css`, `manifest.webmanifest`, `sw.js`, `sw-assets.json`: installable PWA with offline caching. Page and code are network-first. `sw-assets.json` is generated by `scripts/build-sw-manifest.js` (run by `make data`).
+- `data/sources.json`: manifest. Per district: source query, fields, zone type (`zoned` or `single-campus`), neighbors, note, pulled / last_checked dates, tolerance.
+- `data/zones/<NCES id>.geojson`: one file per zoned district. `data/outlines.geojson`: the 49 district outlines (rebuilt by `make data`; `scripts/fetch_outlines.mjs` is the one-off tool that chose the district ids, listed in `outlines.district_ids` in the manifest).
+- `lib/geo.js`: point-in-polygon shared by the app and the tests.
 - Only the selected district's files are fetched. Leaflet is vendored in `vendor/`.
+- Tests: `test/*.test.js` (pipeline unit tests, `make test`) and `tests/` (known-address checks, `node --test`; see `tests/README.md`). Both run in CI (`.github/workflows/test.yml`).
 
 Run locally with any static server, e.g. `python3 -m http.server`.
 
