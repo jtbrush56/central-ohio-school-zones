@@ -42,6 +42,12 @@ test('empty results fail loudly', () => {
   assert.throws(() => norm(null), /no features/);
 });
 
+test('level_default fills a missing level field', () => {
+  const f = fx.features.map(x => ({ ...x, properties: { ...x.properties, [fx.fieldMap.level]: '' } }));
+  const rows = normalizeFeatures(f, { ...opts, levelDefault: 'ES' });
+  assert.ok(rows.every(r => r.level === 'ES'));
+});
+
 test('missing school, unknown level, bad geometry fail', () => {
   const f = structuredClone(fx.features);
   f[0].properties.NAME = '  ';
