@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
-  checkSchema, normalizeFeatures, mergeBySchool, simplifyRows, assertNoOverlaps,
+  checkSchema, normalizeFeatures, mergeBySchool, dissolveRows, simplifyRows, assertNoOverlaps,
   toFeatureCollection, buildOutlines, ValidationError,
 } from '../scripts/lib/normalize.js';
 
@@ -107,4 +107,11 @@ test('outlines: merged by id, sorted, validated', () => {
   assert.throws(() => buildOutlines(feats, { ...oo, ids: ['3904504', '3904699', '3900000'] }), /missing district\(s\) 3900000/);
   assert.throws(() => buildOutlines(feats, { ...oo, ids: ['3904504'] }), /unexpected district/);
   assert.throws(() => buildOutlines([], { ...oo, ids: ['3904504'] }), /no features/);
+});
+
+test('dissolveRows joins touching parts of one school and keeps separate parts apart', () => {
+  const sq = (x, y) => [[[x, y], [x + 1, y], [x + 1, y + 1], [x, y + 1], [x, y]]];
+  const rows = [{ school: 'A', level: 'ES', school_address: '', school_url: '', polygons: [sq(0, 0), sq(1, 0), sq(5, 5)] }];
+  const [r] = dissolveRows(rows);
+  assert.equal(r.polygons.length, 2); // the two touching squares merge; the far one stays apart
 });
