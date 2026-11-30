@@ -1171,6 +1171,111 @@
       "source": "Columbus City Schools School Finder layer point query returns no zone at these coordinates; the district outline layer (TIGERweb) places it in Bexley, 2026-11-30.",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
       "note": "Columbus mailing address, but in Bexley City Schools: the Columbus School Finder layer has no zone here."
+    },
+    {
+      "id": "south-western-interior-holton",
+      "district_id": "3904480",
+      "address": "2525 Holton Rd, Grove City, OH 43123",
+      "lat": 39.8554,
+      "lng": -83.068448,
+      "schools": {
+        "ES": [
+          "Buckeye Woods ES"
+        ],
+        "MS": [
+          "Jackson MS"
+        ]
+      },
+      "verified": false,
+      "source": "South-Western Cropper SWCS_Query/MapServer/1 (fields ES2425, MS2425: 2024-25 boundaries, the layer the zone file is built from) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "south-western-interior-darbydale",
+      "district_id": "3904480",
+      "address": "7000 State Route 665, Darbydale, OH 43123",
+      "lat": 39.853195,
+      "lng": -83.185761,
+      "schools": {
+        "ES": [
+          "Darbydale ES"
+        ],
+        "MS": [
+          "Pleasant View MS"
+        ]
+      },
+      "verified": false,
+      "source": "South-Western Cropper SWCS_Query/MapServer/1 (fields ES2425, MS2425: 2024-25 boundaries, the layer the zone file is built from) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "south-western-interior-norton",
+      "district_id": "3904480",
+      "address": "117 Norton Rd, Columbus, OH 43228",
+      "lat": 39.949151,
+      "lng": -83.140353,
+      "schools": {
+        "ES": [
+          "Prairie Norton ES"
+        ],
+        "MS": [
+          "Norton MS"
+        ]
+      },
+      "verified": false,
+      "source": "South-Western Cropper SWCS_Query/MapServer/1 (fields ES2425, MS2425: 2024-25 boundaries, the layer the zone file is built from) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+    },
+    {
+      "id": "south-western-edge-demorest-3700",
+      "district_id": "3904480",
+      "address": "3700 Demorest Rd, Grove City, OH 43123",
+      "lat": 39.882876,
+      "lng": -83.107532,
+      "schools": {
+        "ES": [
+          "Richard Ave ES"
+        ],
+        "MS": [
+          "Beulah Park MS"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "South-Western Cropper SWCS_Query/MapServer/1 (fields ES2425, MS2425: 2024-25 boundaries, the layer the zone file is built from) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 33 m from 3800 Demorest Rd, across the Richard Ave/Darbydale ES boundary."
+    },
+    {
+      "id": "south-western-edge-demorest-3800",
+      "district_id": "3904480",
+      "address": "3800 Demorest Rd, Grove City, OH 43123",
+      "lat": 39.882583,
+      "lng": -83.107548,
+      "schools": {
+        "ES": [
+          "Darbydale ES"
+        ],
+        "MS": [
+          "Beulah Park MS"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "South-Western Cropper SWCS_Query/MapServer/1 (fields ES2425, MS2425: 2024-25 boundaries, the layer the zone file is built from) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup. Elementary and middle school zones only.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "About 33 m from 3700 Demorest Rd, across the Richard Ave/Darbydale ES boundary."
+    },
+    {
+      "id": "grandview-heights-stevenson",
+      "district_id": "3904407",
+      "address": "1065 Oxley Rd, Columbus, OH 43212",
+      "lat": 39.981074,
+      "lng": -83.035042,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query (federal boundary file, not a district lookup), 2026-11-30",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "note": "Stevenson Elementary. Columbus mailing address inside Grandview Heights City Schools; single-campus district, so no school expectations."
     }
   ]
 }

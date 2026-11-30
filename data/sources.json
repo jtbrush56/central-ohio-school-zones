@@ -511,6 +511,82 @@
       "neighbors": []
     },
     {
+      "id": "3904480",
+      "slug": "south-western",
+      "name": "South-Western City School District",
+      "short": "South-Western",
+      "county": "Franklin",
+      "zone_type": "zoned",
+      "zones_file": "data/zones/3904480.geojson",
+      "note": "<b>Elementary (K-4) and middle school (7-8) zones only, and they are the 2024-25 boundaries.</b> The district's own map shows current zones, but only as images, so they could not be loaded. Intermediate (5-6) and high school zones are not loaded. Confirm assignments with the district's address lookup before relying on this.",
+      "source": {
+        "name": "South-Western City Schools zone map (Cropper GIS, planning-block query layer)",
+        "url": "https://www.croppermap.com/swcsohiov2/",
+        "layer": "SWCS_Query/MapServer/1 (SWCS_PBS planning blocks), fields ES2425 and MS2425; the district's current-year map is image tiles only",
+        "type": "arcgis",
+        "layers": [
+          {
+            "query": {
+              "service_url": "https://maps1webserver2.croppermap.com/server/rest/services/SWCS/SWCS_Query/MapServer/1",
+              "where": "1=1",
+              "order_by": "OBJECTID",
+              "page_size": 1000
+            },
+            "fields": {
+              "school": "ES2425"
+            },
+            "level_default": "ES",
+            "min_features": 250
+          },
+          {
+            "query": {
+              "service_url": "https://maps1webserver2.croppermap.com/server/rest/services/SWCS/SWCS_Query/MapServer/1",
+              "where": "1=1",
+              "order_by": "OBJECTID",
+              "page_size": 1000
+            },
+            "fields": {
+              "school": "MS2425"
+            },
+            "level_default": "MS",
+            "min_features": 250
+          }
+        ],
+        "dissolve": true,
+        "levels": [
+          "ES",
+          "MS"
+        ],
+        "min_schools": 20
+      },
+      "pulled": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "tolerance_m": 2,
+      "neighbors": []
+    },
+    {
+      "id": "3904407",
+      "slug": "grandview-heights",
+      "name": "Grandview Heights City School District",
+      "short": "Grandview Heights",
+      "county": "Franklin",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Grandview Heights.</b> Every home in the district attends the same schools, by grade: Stevenson Elementary (preschool&ndash;3), Larson Middle School (4&ndash;8) and Grandview Heights High School (9&ndash;12). A \"Columbus\" mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904380",
+        "3904493"
+      ]
+    },
+    {
       "id": "3904699",
       "slug": "new-albany",
       "name": "New Albany-Plain Local School District",

@@ -82,6 +82,14 @@ export function mergeBySchool(rows) {
   return [...bySchool.values()];
 }
 
+/**
+ * Union the parts of each school into as few polygons as possible. Opt-in (`dissolve: true` in the
+ * manifest source) for layers drawn as many small blocks per school, so shared edges disappear.
+ */
+export function dissolveRows(rows) {
+  return rows.map(r => ({ ...r, polygons: polygonClipping.union(...r.polygons) }));
+}
+
 /** Simplify every polygon (meters), round, and put parts and schools in a stable order. */
 export function simplifyRows(rows, { toleranceM, decimals }) {
   const proj = makeProjection(meanLat(rows.flatMap(r => r.polygons)));

@@ -11,7 +11,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchAllFeatures, fetchLayerInfo } from './lib/arcgis.js';
 import {
-  checkSchema, normalizeFeatures, mergeBySchool, simplifyRows, assertNoOverlaps,
+  checkSchema, normalizeFeatures, mergeBySchool, dissolveRows, simplifyRows, assertNoOverlaps,
   toFeatureCollection, buildOutlines, ValidationError,
 } from './lib/normalize.js';
 
@@ -45,7 +45,7 @@ export async function buildZones(manifest, d) {
       levels: src.levels, label: plabel,
     }));
   }
-  const merged = mergeBySchool(rows);
+  const merged = src.dissolve ? dissolveRows(mergeBySchool(rows)) : mergeBySchool(rows);
   if (src.min_schools && merged.length < src.min_schools) {
     throw new ValidationError(`${label}: got ${merged.length} schools, expected at least ${src.min_schools}`);
   }
