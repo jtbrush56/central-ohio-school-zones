@@ -37,9 +37,11 @@ h1{font-size:20px;line-height:1.2;margin:0}
 .mini:hover{background:var(--hover)}
 
 /* ---- list tools */
-.filterbar{position:sticky;top:0;z-index:2;background:var(--panel);padding:8px 0;border-bottom:1px solid var(--line)}
+.filterbar{position:sticky;top:0;z-index:2;background:var(--panel);padding:8px 0}
+.filtertools{padding-bottom:6px;border-bottom:1px solid var(--line)}
+.badge{display:inline-block;margin:0 0 10px}
 .filterbar input{width:100%;font-size:16px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);-webkit-appearance:none;appearance:none}
-.chips{display:flex;gap:6px;margin-top:8px;overflow-x:auto;scrollbar-width:none}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:none;min-height:44px;padding:0 14px;border:1px solid var(--line);background:var(--panel);border-radius:99px;cursor:pointer;font-size:15px}
 .chip[aria-pressed=true]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
@@ -67,11 +69,8 @@ label.row input{width:22px;height:22px;margin:0;flex:none;accent-color:var(--acc
 .chk input{width:22px;height:22px;margin:0}
 @media(hover:none){#labelsWrap{display:none}}
 .src{font-size:12px;color:var(--mute);border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
-.src a,.nav a{color:var(--accent)}
+.src a{color:var(--accent)}
 .na{background:var(--note);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;margin:0 0 12px}
-.nav{font-size:14px;margin:12px 0 0}
-.nav a{display:inline-block;padding:10px 0}
-.nav a+a{margin-left:14px}
 
 .leaflet-tooltip.zl{font-weight:600;font-size:12px}
 .leaflet-popup-content{font-size:15px}
@@ -93,3 +92,26 @@ label.row input{width:22px;height:22px;margin:0;flex:none;accent-color:var(--acc
 }
 @media(max-width:760px) and (display-mode:standalone){#side{padding-bottom:0}}
 @media(prefers-reduced-motion:reduce){#side,.leaflet-bottom{transition:none!important}}
+
+/* ---- district picker */
+.dbtn{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin:-8px 0 -8px -8px;padding:0 8px;font:inherit;font-weight:700;color:var(--ink);background:none;border:0;border-radius:10px;cursor:pointer;text-align:left}
+.dbtn:hover{background:var(--hover)}
+.dbtn[aria-expanded=true] svg{transform:rotate(180deg)}
+.picker{position:fixed;inset:0;z-index:3000}
+.picker[hidden]{display:none}
+.pick-back{position:absolute;inset:0;background:rgba(0,0,0,.35)}
+.pick-panel{position:absolute;left:calc(8px + var(--sal));top:calc(8px + var(--sat));width:344px;max-height:calc(100% - 16px - var(--sat));display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.28);overflow:hidden}
+.pick-head{display:flex;gap:8px;padding:10px;border-bottom:1px solid var(--line)}
+.pick-head input{flex:1;font-size:16px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);-webkit-appearance:none;appearance:none}
+.pick-list{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:6px 6px calc(10px + var(--sab));overscroll-behavior:contain}
+.pick-row{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:48px;padding:6px 10px;border:0;border-radius:10px;background:none;color:var(--ink);text-decoration:none;font-size:16px;text-align:left;cursor:pointer}
+.pick-row[hidden]{display:none}
+.pick-row:hover{background:var(--hover)}
+.pick-row.cur{background:var(--note);font-weight:600}
+.pn{overflow-wrap:anywhere}
+.pb{flex:none;font-size:12px;border-radius:99px;padding:2px 9px;border:1px solid var(--line);color:var(--mute)}
+.pb.zones{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
+a.btn{display:inline-block;margin-top:6px;min-height:44px;line-height:44px;padding:0 16px;border-radius:10px;background:var(--accent);color:var(--on-accent)!important;font-weight:600;text-decoration:none}
+@media(max-width:760px){
+  .pick-panel{left:0;right:0;top:auto;bottom:0;width:auto;height:82%;max-height:none;border-radius:16px 16px 0 0;padding-bottom:0}
+}

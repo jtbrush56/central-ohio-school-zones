@@ -20,7 +20,7 @@
 <aside id="side" aria-label="School zones">
   <div class="grab" id="grab" role="button" tabindex="0" aria-label="Resize panel"><span></span></div>
   <div class="head" id="head">
-    <div class="titlerow"><h1 id="title">School zones</h1><span class="badge" id="badge" hidden></span></div>
+    <div class="titlerow"><h1 id="title"><button type="button" id="districtBtn" class="dbtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="picker"><span id="titleText">School zones</span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h1></div>
     <form class="find" id="findForm" role="search">
       <input id="addr" type="search" enterkeyhint="search" placeholder="Search an address" aria-label="Address" autocomplete="street-address" autocapitalize="off" spellcheck="false">
       <button type="submit">Find</button>
@@ -32,9 +32,12 @@
   </div>
   <div class="body" id="sbody">
     <p class="sub" id="sub"></p>
+    <span class="badge" id="badge" hidden></span>
     <div class="na" id="note" hidden></div>
     <div class="filterbar" id="filterbar" hidden>
       <input id="flt" type="search" enterkeyhint="search" placeholder="Filter by name" aria-label="Filter list by name" autocomplete="off" autocapitalize="off" spellcheck="false">
+    </div>
+    <div class="filtertools" id="filtertools" hidden>
       <div class="chips" id="chips" role="group" aria-label="Filter by level"></div>
       <div class="bulk">
         <span id="count"></span>
@@ -55,10 +58,20 @@
       <label id="labelsWrap" class="chk"><input type="checkbox" id="labels" checked> Hover labels</label>
     </div>
     <div id="a2hs-slot"></div>
-    <p class="nav" id="nav"></p>
     <div class="src" id="src"></div>
   </div>
 </aside>
+<div id="picker" class="picker" hidden>
+  <div class="pick-back" data-close></div>
+  <div class="pick-panel" role="dialog" aria-label="Choose a district">
+    <div class="pick-head">
+      <input id="pickQ" type="search" placeholder="Find a district" aria-label="Find a district" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <button type="button" class="mini" data-close>Close</button>
+    </div>
+    <div id="pickList" class="pick-list"></div>
+    <p class="empty" id="pickEmpty" hidden>No district matches.</p>
+  </div>
+</div>
 <script src="vendor/leaflet.js"></script>
 <script src="geocode.js"></script>
 <script src="app.js"></script>

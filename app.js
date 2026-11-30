@@ -28,16 +28,12 @@ const byId = id => manifest.districts.find(d => d.id === id);
 const zoned = !region && dist.zone_type === 'zoned';
 const srcInfo = region ? manifest.outlines : dist;
 document.title = region ? 'Central Ohio school districts' : dist.short + (zoned ? ' school zones' : ' school district');
-$('title').textContent = region ? 'Central Ohio school districts' : dist.short + (zoned ? ' school zones' : ' school district');
+$('titleText').textContent = region ? 'Central Ohio districts' : dist.short + (zoned ? ' school zones' : ' school district');
 $('sub').textContent = region
   ? 'All '+manifest.outlines.count+' districts in '+manifest.outlines.counties.join(', ')+' counties. Look up an address to see its district.'
   : zoned
   ? dist.name.replace(/ School District$/, ' Schools') + ' attendance areas. Toggle any school, or look up an address.'
   : dist.short + ' Local and the districts around it. Look up an address to see which district it\'s in.';
-const navLink = d => '<a href="?d='+esc(d.slug)+'">'+esc(d.short)+(d.zone_type==='zoned'?' attendance zones':' district map')+' &rarr;</a>';
-{ const d = region ? manifest.outlines : dist, iso = d.last_checked || d.pulled;
-  if(iso){ const b = $('badge'); b.textContent = 'Boundaries checked ' + new Date(iso+'T00:00:00Z').toLocaleDateString('en-US',{month:'short',year:'numeric',timeZone:'UTC'}); b.hidden = false; } }
-$('nav').innerHTML = (region ? '' : '<a href="./">All districts &rarr;</a>') + manifest.districts.filter(d => d !== dist).map(navLink).join('');
 if(!region && dist.note){ $('note').innerHTML = dist.note; $('note').hidden = false; }
 if(!zoned) $('labelsWrap').hidden = true;
 $('src').innerHTML = 'Boundaries: <a href="'+esc(srcInfo.source.url)+'" target="_blank" rel="noopener">'+esc(srcInfo.source.name)+'</a>, layer '+esc(srcInfo.source.layer)
@@ -60,7 +56,7 @@ const side = $('side'), root = document.documentElement;
 let snap = 'half';
 const heights = () => {
   const peek = $('grab').offsetHeight + $('head').offsetHeight + 4, vh = innerHeight;
-  return {peek, half: Math.max(peek + 80, Math.round(vh*0.5)), full: vh - 56};
+  return {peek, half: Math.max(peek + 80, Math.round(vh*0.58)), full: vh - 56};
 };
 function setSheet(state, px){
   if(!phone.matches){ root.style.setProperty('--sheet-h','0px'); return; }
@@ -136,12 +132,15 @@ function wire(e, on){
   return e;
 }
 
-// what we can say about a district: link to its zones if loaded, else say they aren't
+// what we can say about a district: a button to its zones if loaded, else say they aren't.
+// A lookup in progress rides along in the link so the next page restores the same pin.
+let lastQ = null, lastPt = null;
+const distHref = d => { const u = new URLSearchParams({d: d.slug}); if(lastQ){ u.set('q', lastQ); u.set('ll', lastPt[0].toFixed(5)+','+lastPt[1].toFixed(5)); } return '?'+u; };
 function districtNote(f){
   const d = byId(f.properties.district_id);
   if(!d) return 'Attendance zones aren\'t available for this district yet.';
-  if(d.zone_type === 'zoned') return '<a href="?d='+esc(d.slug)+'">See attendance zones</a>';
-  return 'One campus for the whole district. <a href="?d='+esc(d.slug)+'">District map</a>';
+  if(d.zone_type === 'zoned') return '<a class="btn" href="'+esc(distHref(d))+'">See '+esc(d.short)+' school zones</a>';
+  return 'One campus for the whole district. <a class="btn" href="'+esc(distHref(d))+'">View district map</a>';
 }
 
 // ---- load only this district's data
@@ -197,10 +196,10 @@ if(zoned){
 
 // ---- search + filter the list (scales to 100+ schools: one pass over entries, no re-render)
 {
-  const bar = $('filterbar'), flt = $('flt'), chips = $('chips');
+  const bar = $('filterbar'), tools = $('filtertools'), flt = $('flt'), chips = $('chips');
   const levels = LEVELS.filter(lv => entries.some(e => e.lv === lv));
   let level = null, text = '';
-  bar.hidden = entries.length < 9;
+  bar.hidden = tools.hidden = entries.length < 9;
   if(levels.length > 1){
     const mk = (lv, label, n) => { const b = document.createElement('button'); b.type='button'; b.className='chip'; b.textContent = label+' '+n; b.setAttribute('aria-pressed', String(lv === level)); b.addEventListener('click', () => { level = lv; apply(); }); b.lv = lv; return b; };
     chips.append(mk(null,'All',entries.length), ...levels.map(lv => mk(lv, lv.label, entries.filter(e => e.lv === lv).length)));
@@ -226,6 +225,44 @@ if(zoned){
   apply();
 }
 
+
+// ---- district picker (header title). Zoned districts first; the rest of the 49 follow.
+{
+  const dlg = $('picker'), btn = $('districtBtn'), list = $('pickList'), q = $('pickQ');
+  const rows = [];
+  const add = (href, name, badge, kind, on, extra) => {
+    const el = document.createElement(href ? 'a' : 'button'); el.className = 'pick-row'+(on ? ' cur' : ''); if(href) el.href = href; else el.type = 'button';
+    el.innerHTML = '<span class="pn">'+esc(name)+'</span><span class="pb '+kind+'">'+esc(badge)+'</span>'; if(on) el.setAttribute('aria-current','true');
+    if(extra) el.addEventListener('click', extra);
+    list.appendChild(el); rows.push({el, name: name.toLowerCase(), pin: kind === 'all'});
+  };
+  add('./', 'All districts', manifest.outlines.count+' on the map', 'all', region);
+  const outs = outlinesFC.features.map(f => ({f, name: short(f), d: byId(f.properties.district_id)}));
+  const rank = o => o.d && o.d.zone_type === 'zoned' ? 0 : o.d ? 1 : 2;
+  outs.sort((x,y) => rank(x)-rank(y) || x.name.localeCompare(y.name));
+  for(const o of outs){
+    const cur = !region && o.d === dist;
+    if(o.d) add(distHref0(o.d), o.name, o.d.zone_type === 'zoned' ? 'School zones' : 'District only', o.d.zone_type === 'zoned' ? 'zones' : 'only', cur);
+    else add('?f='+encodeURIComponent(o.f.properties.district_id), o.name, 'District only', 'only', false);
+  }
+  function distHref0(d){ return '?d='+encodeURIComponent(d.slug); }
+  const open = () => { dlg.hidden = false; btn.setAttribute('aria-expanded','true'); q.value = ''; filt(); q.focus(); };
+  const close = (ret=true) => { dlg.hidden = true; btn.setAttribute('aria-expanded','false'); if(ret) btn.focus(); };
+  function filt(){ const t = q.value.trim().toLowerCase(); let n = 0;
+    for(const r of rows){ const show = !t || r.name.includes(t); r.el.hidden = !show; if(show) n++; }
+    $('pickEmpty').hidden = n > 0; }
+  btn.addEventListener('click', () => dlg.hidden ? open() : close());
+  q.addEventListener('input', filt);
+  dlg.addEventListener('click', e => { if(e.target.dataset.close != null) close(); });
+  addEventListener('keydown', e => { if(e.key === 'Escape' && !dlg.hidden) close(); });
+  list.addEventListener('click', e => { if(e.target.closest('a')) dlg.hidden = true; });
+}
+// ?f=<district id>: show an outline-only district on the region map
+if(region && params.get('f')){
+  const e = entries.find(e => e.f.properties.district_id === params.get('f'));
+  if(e){ zoomTo(e); e.layer.openPopup(); }
+}
+
 // ---- address lookup (geocode.js: Census geocoder, Nominatim fallback)
 let pin = null, extra = null, lastLabel = '';
 const res = $('result'), resRow = $('resRow');
@@ -235,11 +272,11 @@ function setLink(q, pt){
   try{ history.replaceState(null, '', u); }catch(_){}
 }
 async function lookup(q, known){
-  say('Looking up...', true); $('share').hidden = true;
+  say('Looking up...', true); $('share').hidden = true; lastQ = null;
   try{
     const g = known || await window.geocodeAddress(q);
     if(!g){ say('Address not found. Try adding the city.', true); return; }
-    const pt = [g.lat, g.lng];
+    const pt = [g.lat, g.lng]; lastQ = q; lastPt = pt;
     if(pin) map.removeLayer(pin);
     if(extra){ map.removeLayer(extra); extra = null; }
     pin = L.circleMarker(pt, {radius:9, color:'#14181f', weight:3, fillColor:'#ffe600', fillOpacity:1}).addTo(map);
