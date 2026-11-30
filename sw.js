@@ -60,6 +60,14 @@ self.addEventListener('fetch', e => {
     const m = await loadManifest();
     const cache = await caches.open(PREFIX + m.version);
     const hit = await cache.match(req, { ignoreSearch: true });
+    // Page and code: network first, so a deploy shows up on the next load; cache only when offline.
+    if (req.mode === 'navigate' || /\.(js|css|html|webmanifest)$/.test(url.pathname)) {
+      try { const r = await fetch(req, { cache: 'no-cache' }); if (r.ok) cache.put(req, r.clone()); return r; }
+      catch (err) {
+        const fb = hit || (req.mode === 'navigate' && (await cache.match('index.html') || await cache.match('./')));
+        if (fb) return fb; throw err;
+      }
+    }
     const refresh = fetch(req).then(r => { if (r.ok) cache.put(req, r.clone()); return r; });
     if (hit) { refresh.catch(() => {}); return hit; }
     try { return await refresh; }

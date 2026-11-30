@@ -60,7 +60,7 @@ const side = $('side'), root = document.documentElement;
 let snap = 'half';
 const heights = () => {
   const peek = $('grab').offsetHeight + $('head').offsetHeight + 4, vh = innerHeight;
-  return {peek, half: Math.max(peek + 80, Math.round(vh*0.5)), full: vh - 56};
+  return {peek, half: Math.max(peek + 80, Math.round(vh*0.58)), full: vh - 56};
 };
 function setSheet(state, px){
   if(!phone.matches){ root.style.setProperty('--sheet-h','0px'); return; }
@@ -197,10 +197,10 @@ if(zoned){
 
 // ---- search + filter the list (scales to 100+ schools: one pass over entries, no re-render)
 {
-  const bar = $('filterbar'), flt = $('flt'), chips = $('chips');
+  const bar = $('filterbar'), tools = $('filtertools'), flt = $('flt'), chips = $('chips');
   const levels = LEVELS.filter(lv => entries.some(e => e.lv === lv));
   let level = null, text = '';
-  bar.hidden = entries.length < 9;
+  bar.hidden = tools.hidden = entries.length < 9;
   if(levels.length > 1){
     const mk = (lv, label, n) => { const b = document.createElement('button'); b.type='button'; b.className='chip'; b.textContent = label+' '+n; b.setAttribute('aria-pressed', String(lv === level)); b.addEventListener('click', () => { level = lv; apply(); }); b.lv = lv; return b; };
     chips.append(mk(null,'All',entries.length), ...levels.map(lv => mk(lv, lv.label, entries.filter(e => e.lv === lv).length)));

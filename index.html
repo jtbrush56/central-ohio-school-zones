@@ -20,7 +20,7 @@
 <aside id="side" aria-label="School zones">
   <div class="grab" id="grab" role="button" tabindex="0" aria-label="Resize panel"><span></span></div>
   <div class="head" id="head">
-    <div class="titlerow"><h1 id="title">School zones</h1><span class="badge" id="badge" hidden></span></div>
+    <div class="titlerow"><h1 id="title">School zones</h1></div>
     <form class="find" id="findForm" role="search">
       <input id="addr" type="search" enterkeyhint="search" placeholder="Search an address" aria-label="Address" autocomplete="street-address" autocapitalize="off" spellcheck="false">
       <button type="submit">Find</button>
@@ -32,9 +32,12 @@
   </div>
   <div class="body" id="sbody">
     <p class="sub" id="sub"></p>
+    <span class="badge" id="badge" hidden></span>
     <div class="na" id="note" hidden></div>
     <div class="filterbar" id="filterbar" hidden>
       <input id="flt" type="search" enterkeyhint="search" placeholder="Filter by name" aria-label="Filter list by name" autocomplete="off" autocapitalize="off" spellcheck="false">
+    </div>
+    <div class="filtertools" id="filtertools" hidden>
       <div class="chips" id="chips" role="group" aria-label="Filter by level"></div>
       <div class="bulk">
         <span id="count"></span>

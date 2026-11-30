@@ -37,9 +37,11 @@ h1{font-size:20px;line-height:1.2;margin:0}
 .mini:hover{background:var(--hover)}
 
 /* ---- list tools */
-.filterbar{position:sticky;top:0;z-index:2;background:var(--panel);padding:8px 0;border-bottom:1px solid var(--line)}
+.filterbar{position:sticky;top:0;z-index:2;background:var(--panel);padding:8px 0}
+.filtertools{padding-bottom:6px;border-bottom:1px solid var(--line)}
+.badge{display:inline-block;margin:0 0 10px}
 .filterbar input{width:100%;font-size:16px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);-webkit-appearance:none;appearance:none}
-.chips{display:flex;gap:6px;margin-top:8px;overflow-x:auto;scrollbar-width:none}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:none;min-height:44px;padding:0 14px;border:1px solid var(--line);background:var(--panel);border-radius:99px;cursor:pointer;font-size:15px}
 .chip[aria-pressed=true]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
