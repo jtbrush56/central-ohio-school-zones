@@ -15,8 +15,8 @@ const walk = dir => !existsSync(join(root, dir)) ? [] : readdirSync(join(root, d
   return statSync(join(root, p)).isDirectory() ? walk(p) : [p];
 });
 
-export function allFiles() {
-  const files = buildApi(root);
+export async function allFiles() {
+  const files = await buildApi(root);
   const pkg = join(root, 'node_modules/swagger-ui-dist');
   if (!existsSync(pkg)) throw new Error('swagger-ui-dist not installed; run npm ci');
   for (const f of SWAGGER) files.set(`api/swagger-ui/${f}`, readFileSync(join(pkg, f)));
@@ -25,7 +25,7 @@ export function allFiles() {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const check = process.argv.includes('--check');
-  const files = allFiles();
+  const files = await allFiles();
   const problems = [];
   for (const [p, body] of files) {
     const cur = existsSync(join(root, p)) ? readFileSync(join(root, p)) : null;

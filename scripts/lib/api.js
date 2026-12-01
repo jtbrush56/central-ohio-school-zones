@@ -2,6 +2,7 @@
 // Pure with respect to the data: no timestamps, no network, so output is byte-identical until the data changes.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { DISCLAIMER as LOOKUP_DISCLAIMER } from '../../lib/lookup.js';
 
 export const API_VERSION = '1.0.0';
 export const BASE = '/api/v1';
@@ -17,7 +18,7 @@ export const LEVELS = [
 ];
 const levelRank = c => { const i = LEVELS.findIndex(l => l[0] === c); return i < 0 ? LEVELS.length : i; };
 
-export const DISCLAIMER = 'Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district\'s own maps.';
+export const DISCLAIMER = LOOKUP_DISCLAIMER; // one text, shared with the lookup
 
 const json = v => JSON.stringify(v, null, 1) + '\n';
 const text = html => html ? html.replace(/<[^>]+>/g, '').replace(/&ndash;/g, '-').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim() : null;
@@ -37,7 +38,7 @@ function schoolsOf(zonesFC) {
 const levelsOf = schools => [...new Set(schools.map(s => s.level))].sort((a, b) => levelRank(a) - levelRank(b));
 
 // Returns Map<path relative to repo root, string | Buffer>.
-export function buildApi(root) {
+export async function buildApi(root) {
   const read = p => readFileSync(join(root, p));
   const manifest = JSON.parse(read('data/sources.json'));
   const outlinesRaw = read(manifest.outlines.file);
@@ -111,6 +112,7 @@ export function buildApi(root) {
     name: 'Central Ohio school zones API',
     version: API_VERSION,
     docs: '/api/',
+    lookup: '/api/lookup.js',
     openapi: '/api/openapi.json',
     districts: `${BASE}/districts.json`,
     outlines: `${BASE}/outlines.geojson`,
@@ -152,7 +154,7 @@ function buildSpec(manifest, details) {
         '',
         'This is a **static API**: every endpoint is a pre-built file served by GitHub Pages, so URLs end in `.json` or `.geojson`, there are no query parameters, and responses are served with `Access-Control-Allow-Origin: *`. Files are rebuilt with the boundary data (`make data`) and never change between releases.',
         '',
-        'There is no address lookup endpoint. To find the school for a point, download `zones.geojson` for the district and run a point-in-polygon test (see `lib/geo.js` in the repository).',
+        '**Lookup by address** has no endpoint, because a static site cannot run code per request. Instead the site serves a JavaScript module that does it in the visitor\'s browser: `import { lookup } from \'/api/lookup.js\'`, then `await lookup(\'8235 Manitou Dr, Westerville, OH 43081\')` or `await lookup({ lat, lng })`. It geocodes with the U.S. Census geocoder (falling back to OpenStreetMap Nominatim), loads the files below and returns the district, schools by level, and a `near_boundary` flag for points within 25 m of a boundary line. Use the form at the top of this page to try it. From a script, geocode yourself and run a point-in-polygon test on `zones.geojson` (see `lib/geo.js`).',
         '',
         `**${DISCLAIMER}**`,
         '',

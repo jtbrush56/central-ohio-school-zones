@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { buildApi, LEVELS } from '../scripts/lib/api.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const files = buildApi(root);
+const files = await buildApi(root);
 const get = p => JSON.parse(files.get(p));
 const sources = JSON.parse(readFileSync(join(root, 'data/sources.json')));
 
