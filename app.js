@@ -343,7 +343,9 @@ async function lookup(q, known){
     let msg;
     if(zoned){
       const hits = {};
-      for(const e of entries) if(hit(e)){ hits[e.lv.t] = e; setOn(e,true); }
+      for(const e of entries) if(hit(e)) hits[e.lv.t] = e;
+      // default the selection to this address's schools, replacing whatever was toggled on before
+      if(Object.keys(hits).length){ const mine = new Set(Object.values(hits)); for(const e of entries) setOn(e, mine.has(e)); }
       const parts = ['PR','ES','K8','IN','MS','HS'].filter(t => hits[t]).map(t => '<b>'+esc(hits[t].f.properties.school)+'</b>');
       if(parts.length) msg = 'Zoned for: '+parts.join(', ');
       else if(here && here.properties.district_id === dist.id) msg = 'In <b>'+esc(dist.short)+'</b>, but outside its mapped attendance areas.';
