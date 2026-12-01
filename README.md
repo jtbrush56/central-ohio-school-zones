@@ -142,7 +142,7 @@ Manifest keys the pipeline reads (the app ignores them):
 - `pulled` is when the data last changed; `last_checked` is when the source was last re-pulled and found sound. `make data` does not touch either; `scripts/check-updates.js --apply` sets them (see Boundary check).
 - `check` (optional, top level): thresholds for the boundary check, `area_change_pct`, `symdiff_pct`, `min_area_m2`.
 
-A district that publishes zones only as a map file can use `source.type: "static"` with `source.static_file` (committed GeoJSON under `data/static/`, same `fields`/`level_map`/`school_map` options, no fetch; see `big-walnut`). Such a source never changes on its own, so the boundary check cannot detect rezoning.
+A district that publishes zones only as a map file can use `source.type: "static"` with `source.static_file` (committed GeoJSON under `data/static/`, same `fields`/`level_map`/`school_map` options, no fetch; see `big-walnut`). Such a source never changes on its own, so the boundary check cannot detect rezoning; the `static-source-reminder` workflow opens an issue every July 1 listing them to re-check.
 
 To add a zoned district: add an entry with `zone_type: "zoned"`, `zones_file`, `source.query` and `source.fields`, then `make data`.
 
