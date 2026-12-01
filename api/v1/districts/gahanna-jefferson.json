@@ -7,9 +7,10 @@
  "zone_type": "zoned",
  "levels": [
   "ES",
-  "MS"
+  "MS",
+  "HS"
  ],
- "school_count": 10,
+ "school_count": 11,
  "pulled": "2026-11-30",
  "last_checked": "2026-11-30",
  "links": {
@@ -17,8 +18,8 @@
   "schools": "/api/v1/districts/gahanna-jefferson/schools.json",
   "zones": "/api/v1/districts/gahanna-jefferson/zones.geojson"
  },
- "note": "Gahanna-Jefferson has one high school (Gahanna Lincoln), so there are no high school zones. Zones shown are the layers the district's boundary locator labels current (2026-27); new boundaries for 2027-28 are published separately and are not loaded yet.",
- "note_html": "Gahanna-Jefferson has <b>one high school</b> (Gahanna Lincoln), so there are no high school zones. Zones shown are the layers the district's boundary locator labels current (2026-27); new boundaries for 2027-28 are published separately and are not loaded yet.",
+ "note": "Gahanna-Jefferson has one high school (Gahanna Lincoln), so it is shown as the whole district rather than as zones. Zones shown are the layers the district's boundary locator labels current (2026-27); new boundaries for 2027-28 are published separately and are not loaded yet.",
+ "note_html": "Gahanna-Jefferson has <b>one high school</b> (Gahanna Lincoln), so it is shown as the whole district rather than as zones. Zones shown are the layers the district's boundary locator labels current (2026-27); new boundaries for 2027-28 are published separately and are not loaded yet.",
  "source": {
   "name": "Gahanna-Jefferson City Schools boundary locator (Woolpert-hosted ArcGIS Online, web map \"GJPS Boundaries 26-27\")",
   "url": "https://woolpertinc.maps.arcgis.com/apps/instant/lookup/index.html?appid=f6e48ffd7346442884b6960abf134d8d",

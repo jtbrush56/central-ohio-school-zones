@@ -4,7 +4,7 @@
   "slug": "southwest-licking",
   "name": "Southwest Licking Local School District"
  },
- "count": 3,
+ "count": 4,
  "schools": [
   {
    "name": "Etna Elementary",
@@ -21,6 +21,12 @@
   {
    "name": "Pataskala-South Fork Elementary",
    "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Watkins Memorial High School",
+   "level": "HS",
    "address": null,
    "url": null
   }

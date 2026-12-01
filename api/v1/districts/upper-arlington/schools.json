@@ -4,7 +4,7 @@
   "slug": "upper-arlington",
   "name": "Upper Arlington City School District"
  },
- "count": 4,
+ "count": 5,
  "schools": [
   {
    "name": "Barrington",
@@ -27,6 +27,12 @@
   {
    "name": "Windermere",
    "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Upper Arlington High School",
+   "level": "HS",
    "address": null,
    "url": null
   }

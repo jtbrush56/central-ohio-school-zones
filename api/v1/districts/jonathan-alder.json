@@ -6,9 +6,10 @@
  "county": "Madison",
  "zone_type": "zoned",
  "levels": [
-  "ES"
+  "ES",
+  "HS"
  ],
- "school_count": 2,
+ "school_count": 3,
  "pulled": "2026-12-01",
  "last_checked": "2026-12-01",
  "links": {
@@ -16,8 +17,8 @@
   "schools": "/api/v1/districts/jonathan-alder/schools.json",
   "zones": "/api/v1/districts/jonathan-alder/zones.geojson"
  },
- "note": "Elementary zones only, traced from a PDF. Jonathan Alder publishes its Monroe Elementary / Plain City Elementary split only as a printed boundary map (a May 2025 Mapping Solutions PDF, no live GIS layer). These zones were traced from the district boundary lines drawn on that PDF (the lines follow Guy Ave, Kaufman Rd, Kilbury Huber Rd, Amity Pike and Big Darby Creek) and do not refresh automatically. Accuracy is about 5 m where the line runs along a road and looser along the creek; addresses on either side of a boundary road, or near the line, can be on the wrong side, so confirm with the district. Canaan Middle, Jonathan Alder Junior High and Jonathan Alder High School are one building each, so they have no zones.",
- "note_html": "<b>Elementary zones only, traced from a PDF.</b> Jonathan Alder publishes its Monroe Elementary / Plain City Elementary split only as a printed boundary map (a May 2025 Mapping Solutions PDF, no live GIS layer). These zones were traced from the district boundary lines drawn on that PDF (the lines follow Guy Ave, Kaufman Rd, Kilbury Huber Rd, Amity Pike and Big Darby Creek) and do not refresh automatically. Accuracy is about 5 m where the line runs along a road and looser along the creek; addresses on either side of a boundary road, or near the line, can be on the wrong side, so confirm with the district. Canaan Middle, Jonathan Alder Junior High and Jonathan Alder High School are one building each, so they have no zones.",
+ "note": "Elementary zones only, traced from a PDF. Jonathan Alder publishes its Monroe Elementary / Plain City Elementary split only as a printed boundary map (a May 2025 Mapping Solutions PDF, no live GIS layer). These zones were traced from the district boundary lines drawn on that PDF (the lines follow Guy Ave, Kaufman Rd, Kilbury Huber Rd, Amity Pike and Big Darby Creek) and do not refresh automatically. Accuracy is about 5 m where the line runs along a road and looser along the creek; addresses on either side of a boundary road, or near the line, can be on the wrong side, so confirm with the district. Canaan Middle, Jonathan Alder Junior High and Jonathan Alder High School are one building each, so they have no zones (the high school is shown as the whole district).",
+ "note_html": "<b>Elementary zones only, traced from a PDF.</b> Jonathan Alder publishes its Monroe Elementary / Plain City Elementary split only as a printed boundary map (a May 2025 Mapping Solutions PDF, no live GIS layer). These zones were traced from the district boundary lines drawn on that PDF (the lines follow Guy Ave, Kaufman Rd, Kilbury Huber Rd, Amity Pike and Big Darby Creek) and do not refresh automatically. Accuracy is about 5 m where the line runs along a road and looser along the creek; addresses on either side of a boundary road, or near the line, can be on the wrong side, so confirm with the district. Canaan Middle, Jonathan Alder Junior High and Jonathan Alder High School are one building each, so they have no zones (the high school is shown as the whole district).",
  "source": {
   "name": "Jonathan Alder Local Schools Boundary Map, May 2025 (Mapping Solutions PDF)",
   "url": "https://drive.google.com/file/d/1WXtcbeFji1ymUNOOsjllrQu1czYyQQj-/view",

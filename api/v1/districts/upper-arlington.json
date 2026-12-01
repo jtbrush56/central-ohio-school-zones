@@ -6,9 +6,10 @@
  "county": "Franklin",
  "zone_type": "zoned",
  "levels": [
-  "ES"
+  "ES",
+  "HS"
  ],
- "school_count": 4,
+ "school_count": 5,
  "pulled": "2026-11-30",
  "last_checked": "2026-11-30",
  "links": {
@@ -16,8 +17,8 @@
   "schools": "/api/v1/districts/upper-arlington/schools.json",
   "zones": "/api/v1/districts/upper-arlington/zones.geojson"
  },
- "note": "Only elementary zones are loaded (the city's layer was last updated in 2023). Middle and high school zones are not loaded yet; confirm them with the district.",
- "note_html": "Only <b>elementary</b> zones are loaded (the city's layer was last updated in 2023). Middle and high school zones are not loaded yet; confirm them with the district.",
+ "note": "Only elementary zones are loaded (the city's layer was last updated in 2023). Middle school zones are not loaded yet, and the one high school is shown as the whole district; confirm them with the district.",
+ "note_html": "Only <b>elementary</b> zones are loaded (the city's layer was last updated in 2023). Middle school zones are not loaded yet, and the one high school is shown as the whole district; confirm them with the district.",
  "source": {
   "name": "City of Upper Arlington, Ohio: School Attendance Areas (ArcGIS Online)",
   "url": "https://services5.arcgis.com/ImL8oyfZuCxsvjaT/arcgis/rest/services/UA_School_District/FeatureServer",

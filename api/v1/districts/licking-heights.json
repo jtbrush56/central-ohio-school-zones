@@ -6,9 +6,10 @@
  "county": "Licking",
  "zone_type": "zoned",
  "levels": [
-  "ES"
+  "ES",
+  "HS"
  ],
- "school_count": 3,
+ "school_count": 4,
  "pulled": "2026-12-01",
  "last_checked": "2026-12-01",
  "links": {
@@ -16,8 +17,8 @@
   "schools": "/api/v1/districts/licking-heights/schools.json",
   "zones": "/api/v1/districts/licking-heights/zones.geojson"
  },
- "note": "Only elementary (K-4) zones are loaded. Everyone in the district attends the same Summit Station Intermediate (5-6), Licking Heights Middle School (7-8) and Licking Heights High School (9-12). Zones are the 2026-27 elementary boundaries from the district's Attendance Boundary Locator, including the new Lima Ridge Elementary; confirm assignments with the district.",
- "note_html": "Only <b>elementary</b> (K-4) zones are loaded. Everyone in the district attends the same <b>Summit Station Intermediate</b> (5&ndash;6), <b>Licking Heights Middle School</b> (7&ndash;8) and <b>Licking Heights High School</b> (9&ndash;12). Zones are the 2026-27 elementary boundaries from the district's Attendance Boundary Locator, including the new Lima Ridge Elementary; confirm assignments with the district.",
+ "note": "Only elementary (K-4) zones are loaded. Everyone in the district attends the same Summit Station Intermediate (5-6), Licking Heights Middle School (7-8) and Licking Heights High School (9-12); the high school is drawn as the whole district. Zones are the 2026-27 elementary boundaries from the district's Attendance Boundary Locator, including the new Lima Ridge Elementary; confirm assignments with the district.",
+ "note_html": "Only <b>elementary</b> (K-4) zones are loaded. Everyone in the district attends the same <b>Summit Station Intermediate</b> (5&ndash;6), <b>Licking Heights Middle School</b> (7&ndash;8) and <b>Licking Heights High School</b> (9&ndash;12); the high school is drawn as the whole district. Zones are the 2026-27 elementary boundaries from the district's Attendance Boundary Locator, including the new Lima Ridge Elementary; confirm assignments with the district.",
  "source": {
   "name": "Licking Heights Local School District Attendance Boundary Locator, 2026/2027 (Woolpert-hosted ArcGIS Online, web map \"Lickingheights_Locator\")",
   "url": "https://woolpertinc.maps.arcgis.com/apps/instant/lookup/index.html?appid=685413ae6b7f4fabac2b8ffa4240bfe9",

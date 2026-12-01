@@ -102,7 +102,7 @@
       "county": "Franklin",
       "zone_type": "zoned",
       "zones_file": "data/zones/3904493.geojson",
-      "note": "Only <b>elementary</b> zones are loaded (the city's layer was last updated in 2023). Middle and high school zones are not loaded yet; confirm them with the district.",
+      "note": "Only <b>elementary</b> zones are loaded (the city's layer was last updated in 2023). Middle school zones are not loaded yet, and the one high school is shown as the whole district; confirm them with the district.",
       "source": {
         "name": "City of Upper Arlington, Ohio: School Attendance Areas (ArcGIS Online)",
         "url": "https://services5.arcgis.com/ImL8oyfZuCxsvjaT/arcgis/rest/services/UA_School_District/FeatureServer",
@@ -119,9 +119,16 @@
         },
         "level_default": "ES",
         "levels": [
-          "ES"
+          "ES",
+          "HS"
         ],
-        "min_schools": 4
+        "min_schools": 5,
+        "district_wide": [
+          {
+            "level": "HS",
+            "school": "Upper Arlington High School"
+          }
+        ]
       },
       "pulled": "2026-11-30",
       "last_checked": "2026-11-30",
@@ -181,7 +188,7 @@
       "county": "Franklin",
       "zone_type": "zoned",
       "zones_file": "data/zones/3904696.geojson",
-      "note": "Gahanna-Jefferson has <b>one high school</b> (Gahanna Lincoln), so there are no high school zones. Zones shown are the layers the district's boundary locator labels current (2026-27); new boundaries for 2027-28 are published separately and are not loaded yet.",
+      "note": "Gahanna-Jefferson has <b>one high school</b> (Gahanna Lincoln), so it is shown as the whole district rather than as zones. Zones shown are the layers the district's boundary locator labels current (2026-27); new boundaries for 2027-28 are published separately and are not loaded yet.",
       "source": {
         "name": "Gahanna-Jefferson City Schools boundary locator (Woolpert-hosted ArcGIS Online, web map \"GJPS Boundaries 26-27\")",
         "url": "https://woolpertinc.maps.arcgis.com/apps/instant/lookup/index.html?appid=f6e48ffd7346442884b6960abf134d8d",
@@ -217,9 +224,17 @@
         ],
         "levels": [
           "ES",
-          "MS"
+          "MS",
+          "HS"
         ],
-        "min_schools": 10
+        "min_schools": 11,
+        "district_wide": [
+          {
+            "level": "HS",
+            "school": "Gahanna Lincoln High School",
+            "school_address": "140 S Hamilton Rd, Gahanna, OH 43230"
+          }
+        ]
       },
       "pulled": "2026-11-30",
       "last_checked": "2026-11-30",
@@ -962,7 +977,7 @@
       "county": "Licking",
       "zone_type": "zoned",
       "zones_file": "data/zones/3904800.geojson",
-      "note": "Only <b>elementary</b> (K-4) zones are loaded. Everyone in the district attends the same <b>Summit Station Intermediate</b> (5&ndash;6), <b>Licking Heights Middle School</b> (7&ndash;8) and <b>Licking Heights High School</b> (9&ndash;12). Zones are the 2026-27 elementary boundaries from the district's Attendance Boundary Locator, including the new Lima Ridge Elementary; confirm assignments with the district.",
+      "note": "Only <b>elementary</b> (K-4) zones are loaded. Everyone in the district attends the same <b>Summit Station Intermediate</b> (5&ndash;6), <b>Licking Heights Middle School</b> (7&ndash;8) and <b>Licking Heights High School</b> (9&ndash;12); the high school is drawn as the whole district. Zones are the 2026-27 elementary boundaries from the district's Attendance Boundary Locator, including the new Lima Ridge Elementary; confirm assignments with the district.",
       "source": {
         "name": "Licking Heights Local School District Attendance Boundary Locator, 2026/2027 (Woolpert-hosted ArcGIS Online, web map \"Lickingheights_Locator\")",
         "url": "https://woolpertinc.maps.arcgis.com/apps/instant/lookup/index.html?appid=685413ae6b7f4fabac2b8ffa4240bfe9",
@@ -979,14 +994,22 @@
         },
         "level_default": "ES",
         "levels": [
-          "ES"
+          "ES",
+          "HS"
         ],
-        "min_schools": 3,
+        "min_schools": 4,
         "school_map": {
           "Broad Peak Elementary (South)": "Broad Peak ES",
           "Everest Elementary (West)": "Everest ES",
           "Lima Ridge Elementary (New)": "Lima Ridge ES"
-        }
+        },
+        "district_wide": [
+          {
+            "level": "HS",
+            "school": "Licking Heights High School",
+            "school_address": "4101 Summit Rd, Pataskala, OH 43062"
+          }
+        ]
       },
       "pulled": "2026-12-01",
       "last_checked": "2026-12-01",
@@ -1226,7 +1249,7 @@
       "county": "Licking",
       "zone_type": "zoned",
       "zones_file": "data/zones/3904804.geojson",
-      "note": "Only <b>elementary</b> (K&ndash;3) has attendance zones. Every home attends the same schools after that: Watkins Intermediate (4&ndash;5), Watkins Middle School (6&ndash;8) and Watkins Memorial High School (9&ndash;12), so no zones are drawn for them. Zones are the 2026-27 boundaries from the district's Attendance Boundary Locator; confirm with the district.",
+      "note": "Only <b>elementary</b> (K&ndash;3) has attendance zones. Every home attends the same schools after that: Watkins Intermediate (4&ndash;5), Watkins Middle School (6&ndash;8) and Watkins Memorial High School (9&ndash;12), so no zones are drawn for them (the high school is shown as the whole district). Zones are the 2026-27 boundaries from the district's Attendance Boundary Locator; confirm with the district.",
       "source": {
         "name": "Southwest Licking Local Schools Attendance Boundary Locator (Woolpert-hosted ArcGIS Online, web map \"SWL_ProposedBnds_Locator1\", layer \"2026-27 Elementary Boundaries\")",
         "url": "https://woolpertinc.maps.arcgis.com/apps/instant/lookup/index.html?appid=ff587fec4b724f328039afac5fdb2209",
@@ -1243,9 +1266,16 @@
         },
         "level_default": "ES",
         "levels": [
-          "ES"
+          "ES",
+          "HS"
         ],
-        "min_schools": 3
+        "min_schools": 4,
+        "district_wide": [
+          {
+            "level": "HS",
+            "school": "Watkins Memorial High School"
+          }
+        ]
       },
       "pulled": "2026-12-01",
       "last_checked": "2026-12-01",
@@ -1269,7 +1299,7 @@
       "county": "Pickaway",
       "zone_type": "zoned",
       "zones_file": "data/zones/3904909.geojson",
-      "note": "<b>One high school.</b> Teays Valley High School serves every home in the district, so there are no high school zones. Elementary and middle zones are the district's final 2024-25 redistricting recommendation (the layer behind its Cropper GIS address lookup). The board approved moving two new developments from Ashville to Walnut Elementary for 2026-27; confirm your assignment with the district.",
+      "note": "<b>One high school.</b> Teays Valley High School serves every home in the district, so it is shown as the whole district rather than as zones. Elementary and middle zones are the district's final 2024-25 redistricting recommendation (the layer behind its Cropper GIS address lookup). The board approved moving two new developments from Ashville to Walnut Elementary for 2026-27; confirm your assignment with the district.",
       "source": {
         "name": "Teays Valley Local Schools redistricting map (Cropper GIS)",
         "url": "https://croppermap.com/teays_valley_oh/",
@@ -1308,9 +1338,17 @@
         ],
         "levels": [
           "ES",
-          "MS"
+          "MS",
+          "HS"
         ],
-        "min_schools": 6
+        "min_schools": 7,
+        "district_wide": [
+          {
+            "level": "HS",
+            "school": "Teays Valley High School",
+            "school_address": "3887 State Route 752, Ashville, OH 43103"
+          }
+        ]
       },
       "pulled": "2026-12-01",
       "last_checked": "2026-12-01",
@@ -1383,7 +1421,7 @@
       "county": "Delaware",
       "zone_type": "zoned",
       "zones_file": "data/zones/3904674.geojson",
-      "note": "<b>Elementary zones only.</b> The district's Elementary Boundary Map (effective 2025-26) is a Google My Maps file, not a live GIS layer, so these zones were converted from it by hand and do not refresh automatically. Intermediate, middle and high school have no zones. The district advises families on or near a boundary line to contact the central office (740-965-3010).",
+      "note": "<b>Elementary zones only.</b> The district's Elementary Boundary Map (effective 2025-26) is a Google My Maps file, not a live GIS layer, so these zones were converted from it by hand and do not refresh automatically. Intermediate, middle and high school have no zones; the one high school is shown as the whole district. The district advises families on or near a boundary line to contact the central office (740-965-3010).",
       "source": {
         "name": "Big Walnut Local Schools Elementary Boundary Map, 2025-26 (Google My Maps)",
         "url": "https://www.google.com/maps/d/viewer?mid=1QNI7gOshaTCQav1vFTgD0oANhzIJk3k",
@@ -1401,9 +1439,10 @@
           "Prairie Run Elementary": "Prairie Run ES"
         },
         "levels": [
-          "ES"
+          "ES",
+          "HS"
         ],
-        "min_schools": 4,
+        "min_schools": 5,
         "known_overlaps": [
           {
             "level": "ES",
@@ -1423,6 +1462,12 @@
             "max_area_m2": 7000,
             "note": "Thin sliver (about 7 m wide) where the hand-drawn My Maps polygons meet."
           }
+        ],
+        "district_wide": [
+          {
+            "level": "HS",
+            "school": "Big Walnut High School"
+          }
         ]
       },
       "pulled": "2026-12-01",
@@ -1438,7 +1483,7 @@
       "county": "Madison",
       "zone_type": "zoned",
       "zones_file": "data/zones/3904826.geojson",
-      "note": "<b>Elementary zones only, traced from a PDF.</b> Jonathan Alder publishes its Monroe Elementary / Plain City Elementary split only as a printed boundary map (a May 2025 Mapping Solutions PDF, no live GIS layer). These zones were traced from the district boundary lines drawn on that PDF (the lines follow Guy Ave, Kaufman Rd, Kilbury Huber Rd, Amity Pike and Big Darby Creek) and do not refresh automatically. Accuracy is about 5 m where the line runs along a road and looser along the creek; addresses on either side of a boundary road, or near the line, can be on the wrong side, so confirm with the district. Canaan Middle, Jonathan Alder Junior High and Jonathan Alder High School are one building each, so they have no zones.",
+      "note": "<b>Elementary zones only, traced from a PDF.</b> Jonathan Alder publishes its Monroe Elementary / Plain City Elementary split only as a printed boundary map (a May 2025 Mapping Solutions PDF, no live GIS layer). These zones were traced from the district boundary lines drawn on that PDF (the lines follow Guy Ave, Kaufman Rd, Kilbury Huber Rd, Amity Pike and Big Darby Creek) and do not refresh automatically. Accuracy is about 5 m where the line runs along a road and looser along the creek; addresses on either side of a boundary road, or near the line, can be on the wrong side, so confirm with the district. Canaan Middle, Jonathan Alder Junior High and Jonathan Alder High School are one building each, so they have no zones (the high school is shown as the whole district).",
       "source": {
         "name": "Jonathan Alder Local Schools Boundary Map, May 2025 (Mapping Solutions PDF)",
         "url": "https://drive.google.com/file/d/1WXtcbeFji1ymUNOOsjllrQu1czYyQQj-/view",
@@ -1454,9 +1499,17 @@
           "Plain City Elementary": "Plain City ES"
         },
         "levels": [
-          "ES"
+          "ES",
+          "HS"
         ],
-        "min_schools": 2
+        "min_schools": 3,
+        "district_wide": [
+          {
+            "level": "HS",
+            "school": "Jonathan Alder High School",
+            "school_address": "9200 US Route 42 S, Plain City, OH 43064"
+          }
+        ]
       },
       "pulled": "2026-12-01",
       "last_checked": "2026-12-01",
@@ -1471,7 +1524,7 @@
       "county": "Licking",
       "zone_type": "zoned",
       "zones_file": "data/zones/3904445.geojson",
-      "note": "<b>Elementary (K&ndash;5) and middle school (6&ndash;8) zones, traced from the district's PDF maps.</b> Newark publishes attendance boundaries only as PDFs (no GIS layer), so these polygons were traced from the district's August 2024 elementary and middle school maps and placed on the street map by matching the maps' street lines to Census road data (about 10 m accuracy). They do not refresh automatically. Boundaries run along parcel lines, so a home within a block of a line can land on the wrong side. The district's 2026 attendance-by-street list agreed with the traced zones for about 97% of the addresses checked, and the few misses were within about 50 m of a line. A few small, mostly rural pieces of the district outline that the district's maps leave blank have no zone. Newark has one high school (Newark High), so there are no high school zones. Confirm every address with the district, which says to check with its Transportation Department.",
+      "note": "<b>Elementary (K&ndash;5) and middle school (6&ndash;8) zones, traced from the district's PDF maps.</b> Newark publishes attendance boundaries only as PDFs (no GIS layer), so these polygons were traced from the district's August 2024 elementary and middle school maps and placed on the street map by matching the maps' street lines to Census road data (about 10 m accuracy). They do not refresh automatically. Boundaries run along parcel lines, so a home within a block of a line can land on the wrong side. The district's 2026 attendance-by-street list agreed with the traced zones for about 97% of the addresses checked, and the few misses were within about 50 m of a line. A few small, mostly rural pieces of the district outline that the district's maps leave blank have no zone. Newark has one high school (Newark High School), so it is shown as the whole district rather than as zones. Confirm every address with the district, which says to check with its Transportation Department.",
       "source": {
         "name": "Newark City Schools, Elementary and Middle School Attendance Maps (PDF, August 2024) and Attendance by Street (PDF, July 2026)",
         "url": "https://www.newarkcityschools.org/enrollment/attendance-boundary-maps",
@@ -1485,9 +1538,17 @@
         },
         "levels": [
           "ES",
-          "MS"
+          "MS",
+          "HS"
         ],
-        "min_schools": 10
+        "min_schools": 11,
+        "district_wide": [
+          {
+            "level": "HS",
+            "school": "Newark High School",
+            "school_address": "314 Granville St, Newark, OH 43055"
+          }
+        ]
       },
       "pulled": "2026-12-01",
       "last_checked": "2026-12-01",

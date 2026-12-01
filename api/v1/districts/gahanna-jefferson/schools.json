@@ -4,7 +4,7 @@
   "slug": "gahanna-jefferson",
   "name": "Gahanna-Jefferson City School District"
  },
- "count": 10,
+ "count": 11,
  "schools": [
   {
    "name": "Blacklick ES",
@@ -64,6 +64,12 @@
    "name": "West MS",
    "level": "MS",
    "address": null,
+   "url": null
+  },
+  {
+   "name": "Gahanna Lincoln High School",
+   "level": "HS",
+   "address": "140 S Hamilton Rd, Gahanna, OH 43230",
    "url": null
   }
  ],

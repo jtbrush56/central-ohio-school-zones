@@ -7,9 +7,10 @@
  "zone_type": "zoned",
  "levels": [
   "ES",
-  "MS"
+  "MS",
+  "HS"
  ],
- "school_count": 6,
+ "school_count": 7,
  "pulled": "2026-12-01",
  "last_checked": "2026-12-01",
  "links": {
@@ -17,8 +18,8 @@
   "schools": "/api/v1/districts/teays-valley/schools.json",
   "zones": "/api/v1/districts/teays-valley/zones.geojson"
  },
- "note": "One high school. Teays Valley High School serves every home in the district, so there are no high school zones. Elementary and middle zones are the district's final 2024-25 redistricting recommendation (the layer behind its Cropper GIS address lookup). The board approved moving two new developments from Ashville to Walnut Elementary for 2026-27; confirm your assignment with the district.",
- "note_html": "<b>One high school.</b> Teays Valley High School serves every home in the district, so there are no high school zones. Elementary and middle zones are the district's final 2024-25 redistricting recommendation (the layer behind its Cropper GIS address lookup). The board approved moving two new developments from Ashville to Walnut Elementary for 2026-27; confirm your assignment with the district.",
+ "note": "One high school. Teays Valley High School serves every home in the district, so it is shown as the whole district rather than as zones. Elementary and middle zones are the district's final 2024-25 redistricting recommendation (the layer behind its Cropper GIS address lookup). The board approved moving two new developments from Ashville to Walnut Elementary for 2026-27; confirm your assignment with the district.",
+ "note_html": "<b>One high school.</b> Teays Valley High School serves every home in the district, so it is shown as the whole district rather than as zones. Elementary and middle zones are the district's final 2024-25 redistricting recommendation (the layer behind its Cropper GIS address lookup). The board approved moving two new developments from Ashville to Walnut Elementary for 2026-27; confirm your assignment with the district.",
  "source": {
   "name": "Teays Valley Local Schools redistricting map (Cropper GIS)",
   "url": "https://croppermap.com/teays_valley_oh/",

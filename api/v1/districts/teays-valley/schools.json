@@ -4,7 +4,7 @@
   "slug": "teays-valley",
   "name": "Teays Valley Local School District"
  },
- "count": 6,
+ "count": 7,
  "schools": [
   {
    "name": "Ashville",
@@ -41,6 +41,12 @@
    "level": "MS",
    "address": null,
    "url": "https://www.tvsd.us/o/tvwms"
+  },
+  {
+   "name": "Teays Valley High School",
+   "level": "HS",
+   "address": "3887 State Route 752, Ashville, OH 43103",
+   "url": null
   }
  ],
  "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."

@@ -4,7 +4,7 @@
   "slug": "newark",
   "name": "Newark City School District"
  },
- "count": 10,
+ "count": 11,
  "schools": [
   {
    "name": "Ben Franklin ES",
@@ -64,6 +64,12 @@
    "name": "Wilson MS",
    "level": "MS",
    "address": "805 W Church St, Newark, OH 43055",
+   "url": null
+  },
+  {
+   "name": "Newark High School",
+   "level": "HS",
+   "address": "314 Granville St, Newark, OH 43055",
    "url": null
   }
  ],
