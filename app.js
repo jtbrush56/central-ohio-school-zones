@@ -3,20 +3,25 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const $ = id => document.getElementById(id);
 const getJSON = async u => { const r = await fetch(u); if(!r.ok) throw new Error(u+' '+r.status); return r.json(); };
 
-// Color tells the level first (HS warm, MS blue/violet, ES green, K-8 amber);
-// within a level, hue and lightness vary by golden-ratio steps so neighbors differ at 100+ schools.
+// Level is told by line style (HS solid, MS dashed, ES dotted, ...), not color, so color is free
+// to separate zones from each other. Colors come from one categorical palette and are assigned
+// greedily so zones whose bounds touch avoid sharing a color.
 const LEVELS = [
-  {t:'HS', label:'HS',  name:'High schools',       on:true,  hue:[350,25]},
-  {t:'MS', label:'MS',  name:'Middle schools',     on:false, hue:[205,275]},
-  {t:'IN', label:'IN',  name:'Intermediate (grades 3-6)', on:false, hue:[180,200]},
-  {t:'ES', label:'ES',  name:'Elementary schools', on:false, hue:[95,175]},
-  {t:'PR', label:'PR',  name:'Primary (grades K-2)', on:false, hue:[150,172]},
-  {t:'K8', label:'K-8', name:'K-8 schools',        on:false, hue:[32,55]}
+  {t:'HS', label:'HS',  name:'High schools',       on:true,  weight:4,   dash:null,       bs:'solid'},
+  {t:'MS', label:'MS',  name:'Middle schools',     on:false, weight:3,   dash:'10 6',     bs:'dashed'},
+  {t:'IN', label:'IN',  name:'Intermediate (grades 3-6)', on:false, weight:3, dash:'16 5 3 5', bs:'dashed'},
+  {t:'ES', label:'ES',  name:'Elementary schools', on:false, weight:3,   dash:'1 6',      bs:'dotted'},
+  {t:'PR', label:'PR',  name:'Primary (grades K-2)', on:false, weight:3, dash:'1 6',      bs:'dotted'},
+  {t:'K8', label:'K-8', name:'K-8 schools',        on:false, weight:3,   dash:'14 5 2 5', bs:'double'}
 ];
-const levelColor = (lv, i) => {
-  const [a,b] = lv.hue, span = (b - a + 360) % 360, h = (a + ((i*0.61803) % 1) * span) % 360;
-  return 'hsl('+h.toFixed(0)+' 68% '+(i%2 ? 46 : 36)+'%)';
-};
+const PALETTE = ['#e6194b','#3cb44b','#4363d8','#f58231','#911eb4','#00a0b0','#b8a100','#f032e6','#7a5230','#5c7c0e','#808000','#000075'];
+function pickColor(bounds, placed){
+  const used = new Map();
+  for(const p of placed) if(bounds.pad(0.02).intersects(p.bounds)) used.set(p.color, (used.get(p.color)||0)+1);
+  const counts = PALETTE.map(c => [c, used.get(c)||0]);
+  const min = Math.min(...counts.map(c => c[1]));
+  return counts.find(c => c[1] === min)[0];  // first unused, else the one touching fewest neighbors
+}
 const NEIGHBOR_COLORS = ['#c1121f','#2a9d3a','#7b2cbf','#e76f51','#118ab2','#9c6644','#5c7c0e','#ef476f'];
 
 const manifest = await getJSON('data/sources.json');
@@ -116,9 +121,9 @@ function group(name, items, build){
   groups.push(g); groupsEl.appendChild(sec);
   return mine;
 }
-function rowFor(label, color, on){
+function rowFor(label, color, on, bs){
   const row = document.createElement('label'); row.className = 'row';
-  row.innerHTML = '<input type="checkbox"'+(on?' checked':'')+'><span class="sw" style="--c:'+color+'"></span><span class="nm">'+esc(label)+'</span><button class="zoom" type="button" aria-label="Zoom to '+esc(label)+'">Zoom</button>';
+  row.innerHTML = '<input type="checkbox"'+(on?' checked':'')+'><span class="sw" style="--c:'+color+(bs?';--bs:'+bs:'')+'"></span><span class="nm">'+esc(label)+'</span><button class="zoom" type="button" aria-label="Zoom to '+esc(label)+'">Zoom</button>';
   return row;
 }
 function zoomTo(e){
@@ -160,13 +165,17 @@ if(zoned){
   for(const lv of LEVELS){
     const list = feats.filter(f => f.properties.level === lv.t);
     if(!list.length) continue;
+    const placed = [];
     group(lv.name, list, (f,i) => {
-      const p = f.properties, color = levelColor(lv, i);
-      const layer = L.geoJSON(f, {style:{color, weight: lv.t==='HS'?3:2, fillColor:color, fillOpacity:0.18}});
+      const p = f.properties;
+      const layer = L.geoJSON(f);
+      const color = pickColor(layer.getBounds(), placed);
+      placed.push({bounds: layer.getBounds(), color});
+      layer.setStyle({color, weight: lv.weight, dashArray: lv.dash, lineCap: lv.bs === 'dotted' ? 'round' : 'butt', fillColor:color, fillOpacity:0.18});
       const site = p.school_url ? '<br><a href="'+esc(p.school_url)+'" target="_blank" rel="noopener">School website</a>' : '';
       layer.bindPopup('<b>'+esc(p.school)+'</b><br>'+esc(p.school_address)+site);
       layer.bindTooltip(p.school, {sticky:true, className:'zl'});
-      return wire({f, layer, lv, row: rowFor(p.school, color, lv.on)}, lv.on);
+      return wire({f, layer, lv, row: rowFor(p.school, color, lv.on, lv.bs)}, lv.on);
     });
   }
   const all = L.featureGroup(entries.map(e => e.layer));

@@ -58,7 +58,7 @@ label.row{display:flex;align-items:center;gap:10px;min-height:44px;padding:2px 4
 label.row[hidden]{display:none}
 label.row:hover{background:var(--hover)}
 label.row input{width:22px;height:22px;margin:0;flex:none;accent-color:var(--accent)}
-.sw{position:relative;width:16px;height:16px;border-radius:4px;flex:none;border:2px solid var(--c)}
+.sw{position:relative;width:16px;height:16px;border-radius:4px;flex:none;border:3px var(--bs,solid) var(--c)}
 .sw::before{content:"";position:absolute;inset:0;background:var(--c);opacity:.25}
 .nm{flex:1;overflow-wrap:anywhere}
 .zoom{flex:none;min-width:56px;min-height:44px;font-size:14px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0 8px}
