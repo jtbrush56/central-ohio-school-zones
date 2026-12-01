@@ -2416,6 +2416,166 @@
       "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 10 m from the traced line",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
       "note": "Jonathan Alder High School, about 10 m from the traced line near Amity Pike and US 42."
+    },
+    {
+      "id": "newark-w-church-1513-clem-liberty",
+      "district_id": "3904445",
+      "address": "1513 W Church St, Newark, OH 43055",
+      "lat": 40.057799,
+      "lng": -82.450868,
+      "schools": {
+        "ES": [
+          "John Clem ES"
+        ],
+        "MS": [
+          "Liberty MS"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Newark City Schools \"Attendance by Street\" PDF (dated 07/29/26): W Church St 1500-1635 is Clem / Liberty. The traced polygons were not tuned to this address. Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "West-side Church St address; interior of John Clem / Liberty, about 46 m from the nearest zone line."
+    },
+    {
+      "id": "newark-w-main-1041-cherry-valley",
+      "district_id": "3904445",
+      "address": "1041 W Main St, Newark, OH 43055",
+      "lat": 40.048914,
+      "lng": -82.44154,
+      "schools": {
+        "ES": [
+          "Cherry Valley ES"
+        ],
+        "MS": [
+          "Wilson MS"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Newark City Schools \"Attendance by Street\" PDF (dated 07/29/26): W Main St 920-2135 is Cherry Valley / Wilson. Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Cherry Valley Elementary stands at 1040 W Main St; interior of its zone."
+    },
+    {
+      "id": "newark-e-main-88-ben-heritage",
+      "district_id": "3904445",
+      "address": "88 E Main St, Newark, OH 43055",
+      "lat": 40.058706,
+      "lng": -82.399237,
+      "schools": {
+        "ES": [
+          "Ben Franklin ES"
+        ],
+        "MS": [
+          "Heritage MS"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Newark City Schools \"Attendance by Street\" PDF (dated 07/29/26): E Main St 58-364 is Ben / Heritage. Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Downtown Newark, east of the Square."
+    },
+    {
+      "id": "newark-edge-w-main-178-ben-heritage",
+      "district_id": "3904445",
+      "address": "178 W Main St, Newark, OH 43055",
+      "lat": 40.056181,
+      "lng": -82.408783,
+      "schools": {
+        "ES": [
+          "Ben Franklin ES"
+        ],
+        "MS": [
+          "Heritage MS"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Newark City Schools \"Attendance by Street\" PDF (dated 07/29/26): W Main St 10-197 is Ben / Heritage (202-915 is McGuffey / Wilson). Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Edge pair with 211 W Main St: the 2026 street list splits W Main St between 197 and 202, and the traced zone line falls between these two addresses (27 m and 7 m from it). Geocoder interpolation can move either by a few tens of metres, so treat a failure here as \"check the address\" as well as \"check the data\"."
+    },
+    {
+      "id": "newark-edge-w-main-211-mcguffey-wilson",
+      "district_id": "3904445",
+      "address": "211 W Main St, Newark, OH 43055",
+      "lat": 40.055756,
+      "lng": -82.410655,
+      "schools": {
+        "ES": [
+          "McGuffey ES"
+        ],
+        "MS": [
+          "Wilson MS"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Newark City Schools \"Attendance by Street\" PDF (dated 07/29/26): W Main St 202-915 is McGuffey / Wilson (10-197 is Ben / Heritage). Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Other half of the W Main St edge pair with 178 W Main St, about 7 m from the zone line."
+    },
+    {
+      "id": "newark-legend-elementary-evans-blvd",
+      "district_id": "3904445",
+      "address": "1075 Evans Blvd, Newark, OH 43055",
+      "lat": 40.078471,
+      "lng": -82.441747,
+      "schools": {
+        "ES": [
+          "Legend ES"
+        ],
+        "MS": [
+          "Liberty MS"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Newark City Schools Elementary and Middle School Attendance Maps (PDF, Aug 2024): Legend Elementary stands at 1075 Evans Blvd (Liberty Middle is at 1055 Evans Blvd); Evans Blvd is not split in the 2026 street list. Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "School site inside its own zone; north-west Newark."
+    },
+    {
+      "id": "newark-carson-elementary-e-main",
+      "district_id": "3904445",
+      "address": "549 E Main St, Newark, OH 43055",
+      "lat": 40.059223,
+      "lng": -82.379139,
+      "schools": {
+        "ES": [
+          "Carson ES"
+        ],
+        "MS": [
+          "Heritage MS"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Newark City Schools \"Attendance by Street\" PDF (dated 07/29/26): E Main St 373-City limits is Carson / Heritage; Carson Elementary stands at 549 E Main St. Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "East-side school site inside its own zone."
+    },
+    {
+      "id": "newark-hillview-elementary-horns-hill",
+      "district_id": "3904445",
+      "address": "1927 Horns Hill Rd, Newark, OH 43055",
+      "lat": 40.106228,
+      "lng": -82.407261,
+      "schools": {
+        "ES": [
+          "Hillview ES"
+        ],
+        "MS": [
+          "Heritage MS"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Newark City Schools \"Attendance by Street\" PDF (dated 07/29/26): Horns Hill Rd 1502-3385 is Hillview / Heritage; Hillview Elementary stands at 1927 Horns Hill Rd. Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Northern Newark; geocoded point is about 7 m inside the Hillview zone edge, so a failure may just be the geocoder."
     }
   ]
 }

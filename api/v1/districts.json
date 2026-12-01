@@ -524,16 +524,23 @@
   },
   {
    "id": "3904445",
-   "slug": null,
+   "slug": "newark",
    "name": "Newark City School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
-   "levels": [],
-   "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "short": "Newark",
+   "county": "Licking",
+   "zone_type": "zoned",
+   "levels": [
+    "ES",
+    "MS"
+   ],
+   "school_count": 10,
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/newark.json",
+    "schools": "/api/v1/districts/newark/schools.json",
+    "zones": "/api/v1/districts/newark/zones.geojson"
+   }
   },
   {
    "id": "3904802",

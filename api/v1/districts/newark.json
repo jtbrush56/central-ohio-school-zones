@@ -1,0 +1,32 @@
+{
+ "id": "3904445",
+ "slug": "newark",
+ "name": "Newark City School District",
+ "short": "Newark",
+ "county": "Licking",
+ "zone_type": "zoned",
+ "levels": [
+  "ES",
+  "MS"
+ ],
+ "school_count": 10,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/newark.json",
+  "schools": "/api/v1/districts/newark/schools.json",
+  "zones": "/api/v1/districts/newark/zones.geojson"
+ },
+ "note": "Elementary (K-5) and middle school (6-8) zones, traced from the district's PDF maps. Newark publishes attendance boundaries only as PDFs (no GIS layer), so these polygons were traced from the district's August 2024 elementary and middle school maps and placed on the street map by matching the maps' street lines to Census road data (about 10 m accuracy). They do not refresh automatically. Boundaries run along parcel lines, so a home within a block of a line can land on the wrong side. The district's 2026 attendance-by-street list agreed with the traced zones for about 97% of the addresses checked, and the few misses were within about 50 m of a line. A few small, mostly rural pieces of the district outline that the district's maps leave blank have no zone. Newark has one high school (Newark High), so there are no high school zones. Confirm every address with the district, which says to check with its Transportation Department.",
+ "note_html": "<b>Elementary (K&ndash;5) and middle school (6&ndash;8) zones, traced from the district's PDF maps.</b> Newark publishes attendance boundaries only as PDFs (no GIS layer), so these polygons were traced from the district's August 2024 elementary and middle school maps and placed on the street map by matching the maps' street lines to Census road data (about 10 m accuracy). They do not refresh automatically. Boundaries run along parcel lines, so a home within a block of a line can land on the wrong side. The district's 2026 attendance-by-street list agreed with the traced zones for about 97% of the addresses checked, and the few misses were within about 50 m of a line. A few small, mostly rural pieces of the district outline that the district's maps leave blank have no zone. Newark has one high school (Newark High), so there are no high school zones. Confirm every address with the district, which says to check with its Transportation Department.",
+ "source": {
+  "name": "Newark City Schools, Elementary and Middle School Attendance Maps (PDF, August 2024) and Attendance by Street (PDF, July 2026)",
+  "url": "https://www.newarkcityschools.org/enrollment/attendance-boundary-maps",
+  "layer": "Traced from the vector PDFs and georeferenced to Census TIGER roads (data/static/3904445.source.geojson); not an official GIS layer"
+ },
+ "tolerance_m": 2,
+ "neighbors": [
+  "3904411"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

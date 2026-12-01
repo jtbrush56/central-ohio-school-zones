@@ -28,12 +28,13 @@ With no `?d=`, the page shows all 49 district outlines in Franklin, Delaware, Li
 | Southwest Licking | `southwest-licking` | zoned | Elementary (K-3) only, 2026-27 locator; later grades are district-wide |
 | Big Walnut | `big-walnut` | zoned | Elementary only (2025-26), converted from the district's Google My Maps file (`data/static/`); does not refresh automatically |
 | Jonathan Alder | `jonathan-alder` | zoned | Elementary only (Monroe / Plain City), traced from the district's May 2025 boundary-map PDF (about 5 m on roads); confirm with the district |
+| Newark | `newark` | zoned | ES and MS traced from the district's Aug 2024 attendance-map PDFs (about 5-10 m); static, confirm with the district |
 | Grandview Heights | `grandview-heights` | single-campus | No internal zones; every home attends the same schools |
 | New Albany-Plain | `new-albany` | single-campus | No internal zones; `new-albany.html` redirects to `?d=new-albany` |
 
 Single-campus (one school per grade band, no internal zones; inferred from each district's school list, so confirm grade spans with the district): Amanda-Clearcreek, Berne Union, Bloom-Carroll, Canal Winchester, Circleville, Fairbanks, Granville, Hamilton, Heath, Jefferson, Johnstown-Monroe, Lakewood, Liberty Union-Thurston, Licking Valley, Logan Elm, London, Madison-Plains, North Union, Northridge, Walnut Township and Westfall.
 
-The remaining outlined districts (Bexley, Buckeye Valley, Delaware, Fairfield Union, Groveport Madison, Lancaster, Marysville, Newark, North Fork, Whitehall) have attendance zones but no public GIS layer, so they show district lines only, and an address lookup says when zones aren't loaded yet. Each district's caveats are in its `note` in `data/sources.json` and shown in the app.
+The remaining outlined districts (Bexley, Buckeye Valley, Delaware, Fairfield Union, Groveport Madison, Lancaster, Marysville, North Fork, Whitehall) have attendance zones but no public GIS layer, so they show district lines only, and an address lookup says when zones aren't loaded yet. Each district's caveats are in its `note` in `data/sources.json` and shown in the app.
 
 ## Data sources
 
@@ -54,6 +55,7 @@ Address lookup uses the U.S. Census Bureau geocoder (called via JSONP, since it 
 | District zone boundaries (Westerville, South-Western, Teays Valley) | Cropper GIS, for the districts | Published by the districts; no explicit license found. Contact the district for reuse beyond this site. |
 | District zone boundaries (Dublin, Upper Arlington) | City of Dublin, City of Upper Arlington (ArcGIS Online) | Published by the cities; no explicit license found. |
 | District zone boundaries (Reynoldsburg, Gahanna-Jefferson, Worthington, Pickerington, Hilliard, Columbus, Olentangy, Licking Heights, Southwest Licking) | District or consultant-hosted ArcGIS Online layers | No explicit license found. Contact the publisher for reuse. |
+| Big Walnut, Jonathan Alder, Newark (traced static zones) | Big Walnut Local Schools (Google My Maps); Jonathan Alder Local Schools (May 2025 boundary-map PDF); Newark City Schools (Aug 2024 attendance-map PDFs) | Published by the districts; no explicit license found. Zones were converted or traced by this project and are unofficial. |
 | District outlines and single-campus districts | U.S. Census Bureau TIGERweb | U.S. government work, public domain |
 | Address search | U.S. Census Bureau geocoder; OpenStreetMap Nominatim | Census: public domain. Nominatim: [usage policy](https://operations.osmfoundation.org/policies/nominatim/), data © OpenStreetMap contributors (ODbL) |
 | Basemaps | OpenStreetMap; CARTO; Esri World Imagery | © OpenStreetMap contributors (ODbL); © CARTO; Imagery © Esri. Each used under its provider's terms |
