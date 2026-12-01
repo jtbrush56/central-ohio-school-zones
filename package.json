@@ -6,6 +6,7 @@
   "scripts": {
     "data": "node scripts/build-data.js",
     "api": "node scripts/build-api.js",
+    "lookup:dev": "node lookup/dev-server.js",
     "test": "node --test test/*.test.js"
   },
   "engines": { "node": ">=22" },

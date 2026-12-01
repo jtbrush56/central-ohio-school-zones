@@ -1,0 +1,11 @@
+# Cloudflare Worker for GET /api/v1/lookup. Not deployed by CI; see README ("Lookup service").
+name = "school-zones-lookup"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Where the static API (api/v1/*.json, api/v1/districts/<slug>/zones.geojson) is served from.
+DATA_BASE = "https://www.centralohioschooldistrictmap.com"
+
+# To serve it at the same address as the static API, put the site's DNS on Cloudflare (proxied) and add:
+# routes = [{ pattern = "www.centralohioschooldistrictmap.com/api/v1/lookup*", zone_name = "centralohioschooldistrictmap.com" }]

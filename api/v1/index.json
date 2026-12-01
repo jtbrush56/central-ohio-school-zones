@@ -2,6 +2,7 @@
  "name": "Central Ohio school zones API",
  "version": "1.0.0",
  "docs": "/api/",
+ "lookup": "/api/v1/lookup",
  "openapi": "/api/openapi.json",
  "districts": "/api/v1/districts.json",
  "outlines": "/api/v1/outlines.geojson",
