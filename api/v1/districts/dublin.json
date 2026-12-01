@@ -1,0 +1,31 @@
+{
+ "id": "3904702",
+ "slug": "dublin",
+ "name": "Dublin City School District",
+ "short": "Dublin",
+ "county": "Franklin",
+ "zone_type": "zoned",
+ "levels": [
+  "ES",
+  "MS",
+  "HS"
+ ],
+ "school_count": 21,
+ "pulled": "2026-11-30",
+ "last_checked": "2026-11-30",
+ "links": {
+  "self": "/api/v1/districts/dublin.json",
+  "schools": "/api/v1/districts/dublin/schools.json",
+  "zones": "/api/v1/districts/dublin/zones.geojson"
+ },
+ "note": null,
+ "note_html": null,
+ "source": {
+  "name": "City of Dublin, Ohio: School Attendance Areas (ArcGIS Online)",
+  "url": "https://services1.arcgis.com/NqY8dnPSEdMJhuRw/arcgis/rest/services/School_Attendance_Areas/FeatureServer",
+  "layer": "School_Attendance_Areas/FeatureServer/0 (Attdn_Area_Type: 0 elementary, 1 middle, 2 high; features last edited May 2021)"
+ },
+ "tolerance_m": 2,
+ "neighbors": [],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

@@ -1,0 +1,137 @@
+{
+ "district": {
+  "id": "3904702",
+  "slug": "dublin",
+  "name": "Dublin City School District"
+ },
+ "count": 21,
+ "schools": [
+  {
+   "name": "Abraham Depp Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Albert Chapman Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Daniel Wright Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Deer Run Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Eli Pinney Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Glacier Ridge Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Griffith Thomas Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Hopewell Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Indian Run Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Mary Emma Bailey Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Olde Sawmill Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Riverside Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Scottish Corners Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Wyandot Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Ann Simpson Davis Middle School",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Henry Karrer Middle School",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "John Sells Middle School",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Willard Grizzell Middle School",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Dublin Coffman High School",
+   "level": "HS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Dublin Jerome High School",
+   "level": "HS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Dublin Scioto High School",
+   "level": "HS",
+   "address": null,
+   "url": null
+  }
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

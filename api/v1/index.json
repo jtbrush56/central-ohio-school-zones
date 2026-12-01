@@ -1,0 +1,18 @@
+{
+ "name": "Central Ohio school zones API",
+ "version": "1.0.0",
+ "docs": "/api/",
+ "openapi": "/api/openapi.json",
+ "districts": "/api/v1/districts.json",
+ "outlines": "/api/v1/outlines.geojson",
+ "status": "/api/v1/status.json",
+ "levels": {
+  "PR": "Primary (early grades, where a district splits elementary)",
+  "ES": "Elementary",
+  "K8": "Kindergarten through grade 8",
+  "IN": "Intermediate (for example grade 6)",
+  "MS": "Middle school",
+  "HS": "High school"
+ },
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

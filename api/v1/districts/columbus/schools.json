@@ -1,0 +1,551 @@
+{
+ "district": {
+  "id": "3904380",
+  "slug": "columbus",
+  "name": "Columbus City School District"
+ },
+ "count": 90,
+ "schools": [
+  {
+   "name": "Alpine Elementary",
+   "level": "PR",
+   "address": "1590 Alpine Dr, Columbus, OH, 43229",
+   "url": "https://alpineES.ccsoh.us/"
+  },
+  {
+   "name": "Avalon Elementary",
+   "level": "PR",
+   "address": "5220 Avalon Ave, Columbus, OH, 43229",
+   "url": "https://www.ccsoh.us/AvalonES"
+  },
+  {
+   "name": "Avondale Elementary",
+   "level": "ES",
+   "address": "141 Hawkes Ave, Columbus, OH, 43222",
+   "url": "https://www.ccsoh.us/AvondaleES"
+  },
+  {
+   "name": "Binns Elementary",
+   "level": "ES",
+   "address": "1080 Binns Blvd, Columbus, OH, 43204",
+   "url": "https://www.ccsoh.us/BinnsES"
+  },
+  {
+   "name": "Burroughs Elementary",
+   "level": "ES",
+   "address": "551 S Richardson Ave, Columbus, OH, 43204",
+   "url": "https://www.ccsoh.us/BurroughsES"
+  },
+  {
+   "name": "Cassady Elementary",
+   "level": "ES",
+   "address": "2500 N Cassady Ave, Columbus, OH, 43219",
+   "url": "https://www.ccsoh.us/CassadyES"
+  },
+  {
+   "name": "Cedarwood Elementary",
+   "level": "ES",
+   "address": "775 Bartfield Dr, Columbus, OH, 43207",
+   "url": "https://www.ccsoh.us/CedarwoodES"
+  },
+  {
+   "name": "Clinton Elementary",
+   "level": "ES",
+   "address": "10 Clinton Heights Ave, Columbus, OH, 43202",
+   "url": "https://www.ccsoh.us/ClintonES"
+  },
+  {
+   "name": "Colerain Elementary",
+   "level": "ES",
+   "address": "499 E Weisheimer Rd, Columbus, OH, 43214",
+   "url": "https://www.ccsoh.us/ColerainES"
+  },
+  {
+   "name": "Como Elementary",
+   "level": "ES",
+   "address": "2989 Reis Ave, Columbus, OH, 43224",
+   "url": "https://www.ccsoh.us/ComoES"
+  },
+  {
+   "name": "Cranbrook Elementary",
+   "level": "ES",
+   "address": "908 Bricker Blvd, Columbus, OH, 43221",
+   "url": "https://www.ccsoh.us/CranbrookES"
+  },
+  {
+   "name": "Devonshire Elementary",
+   "level": "ES",
+   "address": "6286 Ambleside Dr, Columbus, OH, 43229",
+   "url": "https://www.ccsoh.us/DevonshireES"
+  },
+  {
+   "name": "Eakin Elementary",
+   "level": "ES",
+   "address": "3774 Eakin Rd, Columbus, OH, 43228",
+   "url": "https://www.ccsoh.us/EakinES"
+  },
+  {
+   "name": "East Columbus Elementary",
+   "level": "ES",
+   "address": "3100 E 7th Ave, Columbus, OH, 43219",
+   "url": "https://www.ccsoh.us/EastColumbusES"
+  },
+  {
+   "name": "East Linden Elementary",
+   "level": "ES",
+   "address": "2505 Brentnell Ave, Columbus, OH, 43211",
+   "url": "https://www.ccsoh.us/EastLindenES"
+  },
+  {
+   "name": "Eastgate Elementary",
+   "level": "ES",
+   "address": "1925 Stratford Way, Columbus, OH, 43219",
+   "url": "https://www.ccsoh.us/EastgateES"
+  },
+  {
+   "name": "Easthaven Elementary",
+   "level": "ES",
+   "address": "2360 Garnet Pl, Columbus, OH, 43232",
+   "url": "https://www.ccsoh.us/EasthavenES"
+  },
+  {
+   "name": "Fairmoor Elementary",
+   "level": "ES",
+   "address": "3281 Mayfair Park Pl, Columbus, OH, 43213",
+   "url": "https://www.ccsoh.us/FairmoorES"
+  },
+  {
+   "name": "Forest Park Elementary",
+   "level": "ES",
+   "address": "5535 Sandalwood Blvd, Columbus, OH, 43229",
+   "url": "https://www.ccsoh.us/ForestParkES"
+  },
+  {
+   "name": "Gables Elementary",
+   "level": "ES",
+   "address": "1680 Becket Ave, Columbus, OH, 43235",
+   "url": "https://www.ccsoh.us/GablesES"
+  },
+  {
+   "name": "Georgian Heights Elem",
+   "level": "ES",
+   "address": "784 Georgian Dr, Columbus, OH, 43228",
+   "url": "https://www.ccsoh.us/GeorgianHeightsES"
+  },
+  {
+   "name": "Hamilton PK 6",
+   "level": "ES",
+   "address": "2047 Hamilton Ave, Columbus, OH, 43211",
+   "url": "https://www.ccsoh.us/HamiltonSTEMAcademy"
+  },
+  {
+   "name": "Highland Elementary",
+   "level": "ES",
+   "address": "40 S Highland Ave, Columbus, OH, 43223",
+   "url": "https://www.ccsoh.us/HighlandES"
+  },
+  {
+   "name": "Hubbard Elementary",
+   "level": "ES",
+   "address": "104 W Hubbard Ave, Columbus, OH, 43215",
+   "url": "https://www.ccsoh.us/HubbardMasterySchool"
+  },
+  {
+   "name": "Huy Elementary",
+   "level": "ES",
+   "address": "1545 Huy Rd, Columbus, OH, 43224",
+   "url": "https://www.ccsoh.us/HuyES"
+  },
+  {
+   "name": "Indian Springs Elementary",
+   "level": "ES",
+   "address": "50 E Henderson Rd, Columbus, OH, 43214",
+   "url": "https://www.ccsoh.us/IndianSpringsES"
+  },
+  {
+   "name": "Innis Elementary",
+   "level": "ES",
+   "address": "3399 Kohr Blvd, Columbus, OH, 43224",
+   "url": "https://www.ccsoh.us/InnisES"
+  },
+  {
+   "name": "Leawood Elementary",
+   "level": "ES",
+   "address": "1677 S Hamilton Rd, Columbus, OH, 43227",
+   "url": "https://www.ccsoh.us/LeawoodES"
+  },
+  {
+   "name": "Liberty Elementary",
+   "level": "ES",
+   "address": "2949 Whitlow Rd, Columbus, OH, 43232",
+   "url": "https://www.ccsoh.us/LibertyES"
+  },
+  {
+   "name": "Lincoln Park Elementary",
+   "level": "ES",
+   "address": "579 E Markison Ave, Columbus, OH, 43207",
+   "url": "https://www.ccsoh.us/LincolnParkES"
+  },
+  {
+   "name": "Lindbergh Elementary",
+   "level": "ES",
+   "address": "2541 Lindbergh Dr, Columbus, OH, 43223",
+   "url": "https://www.ccsoh.us/LindberghES"
+  },
+  {
+   "name": "Linden STEM",
+   "level": "ES",
+   "address": "2626 Cleveland Ave, Columbus, OH, 43211",
+   "url": "https://www.ccsoh.us/LindenSTEMAcademy"
+  },
+  {
+   "name": "Livingston Elementary",
+   "level": "ES",
+   "address": "825 E Livingston Ave, Columbus, OH, 43205",
+   "url": "https://www.ccsoh.us/LivingstonES"
+  },
+  {
+   "name": "Maize Elementary",
+   "level": "ES",
+   "address": "4360 Maize Rd, Columbus, OH, 43224",
+   "url": "https://www.ccsoh.us/MaizeES"
+  },
+  {
+   "name": "North Linden Elementary",
+   "level": "ES",
+   "address": "1718 E Cooke Rd, Columbus, OH, 43224",
+   "url": "https://www.ccsoh.us/NorthLindenES"
+  },
+  {
+   "name": "Northtowne Elementary",
+   "level": "ES",
+   "address": "4767 Northtowne Blvd, Columbus, OH, 43229",
+   "url": "https://www.ccsoh.us/NorthtowneES"
+  },
+  {
+   "name": "Oakmont Elementary",
+   "level": "ES",
+   "address": "5666 Oakmont Dr, Columbus, OH, 43232",
+   "url": "https://www.ccsoh.us/OakmontES"
+  },
+  {
+   "name": "Ohio Elementary",
+   "level": "ES",
+   "address": "505 S Ohio Ave, Columbus, OH, 43205",
+   "url": "https://www.ccsoh.us/OhioAvenueES"
+  },
+  {
+   "name": "Olde Orchard Elementary",
+   "level": "ES",
+   "address": "800 Mcnaughten Rd, Columbus, OH, 43213",
+   "url": "https://www.ccsoh.us/OldeOrchardES"
+  },
+  {
+   "name": "Parkmoor Elementary",
+   "level": "ES",
+   "address": "1711 Penworth Dr, Columbus, OH, 43229",
+   "url": "https://www.ccsoh.us/ParkmoorES"
+  },
+  {
+   "name": "Parsons Elementary",
+   "level": "ES",
+   "address": "3231 Lee Ellen Pl, Columbus, OH, 43207",
+   "url": "https://www.ccsoh.us/ParsonsES"
+  },
+  {
+   "name": "Salem Elementary",
+   "level": "ES",
+   "address": "1040 Garvey Rd, Columbus, OH, 43229",
+   "url": "https://www.ccsoh.us/SalemES"
+  },
+  {
+   "name": "Scottwood Elementary",
+   "level": "ES",
+   "address": "3392 Scottwood Rd, Columbus, OH, 43227",
+   "url": "https://www.ccsoh.us/ScottwoodES"
+  },
+  {
+   "name": "Shady Lane Elementary",
+   "level": "ES",
+   "address": "1444 Shady Lane Rd, Columbus, OH, 43227",
+   "url": "https://www.ccsoh.us/ShadyLaneES"
+  },
+  {
+   "name": "Siebert Elementary",
+   "level": "ES",
+   "address": "385 Reinhard Ave, Columbus, OH, 43206",
+   "url": "https://www.ccsoh.us/SiebertES"
+  },
+  {
+   "name": "South Mifflin PK 6",
+   "level": "ES",
+   "address": "2365 Middlehurst Dr, Columbus, OH, 43219",
+   "url": "https://www.ccsoh.us/SouthMifflinSTEMAcademy"
+  },
+  {
+   "name": "Southwood Elementary",
+   "level": "ES",
+   "address": "1500 S 4th St, Columbus, OH, 43207",
+   "url": "https://www.ccsoh.us/SouthwoodES"
+  },
+  {
+   "name": "Stewart Alternative",
+   "level": "ES",
+   "address": "40 Stewart Ave, Columbus, OH, 43206",
+   "url": "https://www.ccsoh.us/StewartAlternativeES"
+  },
+  {
+   "name": "Sullivant Elementary",
+   "level": "ES",
+   "address": "791 Griggs Ave, Columbus, OH, 43223",
+   "url": "https://www.ccsoh.us/SullivantES"
+  },
+  {
+   "name": "Trevitt Elementary",
+   "level": "ES",
+   "address": "519 Trevitt St, Columbus, OH, 43203",
+   "url": "https://www.ccsoh.us/TrevittES"
+  },
+  {
+   "name": "Valley Forge Elementary",
+   "level": "ES",
+   "address": "1321 Urban Dr, Columbus, OH, 43229",
+   "url": "https://www.ccsoh.us/ValleyForgeES"
+  },
+  {
+   "name": "Valleyview Elementary",
+   "level": "ES",
+   "address": "2989 Valleyview Dr, Columbus, OH, 43204",
+   "url": "https://www.ccsoh.us/ValleyviewES"
+  },
+  {
+   "name": "Watkins Elementary",
+   "level": "ES",
+   "address": "1520 Watkins Rd, Columbus, OH, 43207",
+   "url": "https://www.ccsoh.us/WatkinsES"
+  },
+  {
+   "name": "Weinland Park ES",
+   "level": "ES",
+   "address": "211 E 7th Ave, Columbus, OH, 43201",
+   "url": "https://www.ccsoh.us/WeinlandParkES"
+  },
+  {
+   "name": "West Broad Elementary",
+   "level": "ES",
+   "address": "2744 W Broad St, Columbus, OH, 43204",
+   "url": "https://www.ccsoh.us/WestBroadES"
+  },
+  {
+   "name": "West Mound Elementary",
+   "level": "ES",
+   "address": "2051 W Mound St, Columbus, OH, 43223",
+   "url": "https://www.ccsoh.us/WestMoundES"
+  },
+  {
+   "name": "Westgate Elementary",
+   "level": "ES",
+   "address": "3080 Wicklow Rd, Columbus, OH, 43204",
+   "url": "https://www.ccsoh.us/WestgateES"
+  },
+  {
+   "name": "Windsor PK 6",
+   "level": "ES",
+   "address": "1219 E 12th Ave, Columbus, OH, 43211",
+   "url": "https://www.ccsoh.us/WindsorSTEMAcademy"
+  },
+  {
+   "name": "Winterset Elementary",
+   "level": "ES",
+   "address": "4776 Winterset Dr, Columbus, OH, 43220",
+   "url": "https://www.ccsoh.us/WintersetES"
+  },
+  {
+   "name": "Woodcrest Elementary",
+   "level": "ES",
+   "address": "5321 E Livingston Ave, Columbus, OH, 43232",
+   "url": "https://www.ccsoh.us/WoodcrestES"
+  },
+  {
+   "name": "Berwick Alternative",
+   "level": "K8",
+   "address": "2655 Scottwood Rd, Columbus, OH, 43209",
+   "url": "https://www.ccsoh.us/BerwickES"
+  },
+  {
+   "name": "Starling K-8",
+   "level": "K8",
+   "address": "145 S Central Ave, Columbus, OH, 43222",
+   "url": "https://starlingk8.ccsoh.us/"
+  },
+  {
+   "name": "Northgate Intermediate",
+   "level": "IN",
+   "address": "6655 Sharon Woods Blvd, Columbus, OH, 43229",
+   "url": "https://northgateis.ccsoh.us/"
+  },
+  {
+   "name": "Woodward Park Walden",
+   "level": "IN",
+   "address": "1860 Walden Dr, Columbus, OH, 43229",
+   "url": "https://www.ccsoh.us/woodwardparkms"
+  },
+  {
+   "name": "Buckeye Middle",
+   "level": "MS",
+   "address": "2950 Parsons Ave, Columbus, OH, 43207",
+   "url": "https://www.ccsoh.us/BuckeyeMS"
+  },
+  {
+   "name": "Champion Middle",
+   "level": "MS",
+   "address": "284 N 22nd St, Columbus, OH, 43203",
+   "url": "https://www.ccsoh.us/ChampionMS"
+  },
+  {
+   "name": "Dominion Middle",
+   "level": "MS",
+   "address": "100 E Arcadia Ave, Columbus, OH, 43202",
+   "url": "https://www.ccsoh.us/DominionMS"
+  },
+  {
+   "name": "Hilltonia Middle",
+   "level": "MS",
+   "address": "2345 W Mound St, Columbus, OH, 43204",
+   "url": "https://www.ccsoh.us/HilltoniaMS"
+  },
+  {
+   "name": "Johnson Park Middle",
+   "level": "MS",
+   "address": "1130 S Waverly St, Columbus, OH, 43227",
+   "url": "https://www.ccsoh.us/JohnsonParkMS"
+  },
+  {
+   "name": "Medina Middle",
+   "level": "MS",
+   "address": "1425 Huy Rd, Columbus, OH, 43224",
+   "url": "https://www.ccsoh.us/MedinaMS"
+  },
+  {
+   "name": "Mifflin Middle",
+   "level": "MS",
+   "address": "3000 Agler Rd, Columbus, OH, 43219",
+   "url": "https://www.ccsoh.us/MifflinMS"
+  },
+  {
+   "name": "Ridgeview Middle",
+   "level": "MS",
+   "address": "4241 Rudy Rd, Columbus, OH, 43214",
+   "url": "https://ridgeviewms.ccsoh.us/"
+  },
+  {
+   "name": "Sherwood Middle",
+   "level": "MS",
+   "address": "1400 Shady Lane Rd, Columbus, OH, 43227",
+   "url": "https://sherwoodms.ccsoh.us/"
+  },
+  {
+   "name": "Wedgewood Middle",
+   "level": "MS",
+   "address": "3800 Briggs Rd, Columbus, OH, 43228",
+   "url": "https://www.ccsoh.us/wedgewoodms"
+  },
+  {
+   "name": "Westmoor Middle",
+   "level": "MS",
+   "address": "3001 Valleyview Dr, Columbus, OH, 43204",
+   "url": "https://www.ccsoh.us/WestmoorMS"
+  },
+  {
+   "name": "Woodward Park Middle",
+   "level": "MS",
+   "address": "5151 Karl Rd, Columbus, OH, 43229",
+   "url": "https://www.ccsoh.us/WoodwardParkMS"
+  },
+  {
+   "name": "Yorktown Middle",
+   "level": "MS",
+   "address": "5600 E Livingston Ave, Columbus, OH, 43232",
+   "url": "https://www.ccsoh.us/YorktownMS"
+  },
+  {
+   "name": "Beechcroft High",
+   "level": "HS",
+   "address": "6100 Beechcroft Rd, Columbus, OH, 43229",
+   "url": "https://www.ccsoh.us/BeechcroftHS"
+  },
+  {
+   "name": "Briggs High",
+   "level": "HS",
+   "address": "2555 Briggs Rd, Columbus, OH, 43223",
+   "url": "https://www.ccsoh.us/BriggsHS"
+  },
+  {
+   "name": "Centennial High",
+   "level": "HS",
+   "address": "1441 Bethel Rd, Columbus, OH, 43220",
+   "url": "https://www.ccsoh.us/CentennialHS"
+  },
+  {
+   "name": "East High",
+   "level": "HS",
+   "address": "1500 E Broad St, Columbus, OH, 43205",
+   "url": "https://www.ccsoh.us/EastHS"
+  },
+  {
+   "name": "Independence High",
+   "level": "HS",
+   "address": "5175 Refugee Rd, Columbus, OH, 43232",
+   "url": "https://www.ccsoh.us/IndependenceHS"
+  },
+  {
+   "name": "Linden-McKinley STEM",
+   "level": "HS",
+   "address": "1320 Duxberry Ave, Columbus, OH, 43211",
+   "url": "https://www.ccsoh.us/LMSA"
+  },
+  {
+   "name": "Marion-Franklin High",
+   "level": "HS",
+   "address": "1265 Koebel Rd, Columbus, OH, 43207",
+   "url": "https://www.ccsoh.us/MarionFranklinHS"
+  },
+  {
+   "name": "Mifflin High",
+   "level": "HS",
+   "address": "3245 Oak Spring St, Columbus, OH, 43219",
+   "url": "https://www.ccsoh.us/MifflinHS"
+  },
+  {
+   "name": "Northland High",
+   "level": "HS",
+   "address": "1919 Northcliff Dr, Columbus, OH, 43229",
+   "url": "https://www.ccsoh.us/NorthlandHS"
+  },
+  {
+   "name": "South High",
+   "level": "HS",
+   "address": "1160 Ann St, Columbus, OH, 43206",
+   "url": "https://www.ccsoh.us/SouthHS"
+  },
+  {
+   "name": "Walnut Ridge High",
+   "level": "HS",
+   "address": "4841 E Livingston Ave, Columbus, OH, 43227",
+   "url": "https://www.ccsoh.us/WalnutRidgeHS"
+  },
+  {
+   "name": "West High",
+   "level": "HS",
+   "address": "179 S Powell Ave, Columbus, OH, 43204",
+   "url": "https://www.ccsoh.us/WestHS"
+  },
+  {
+   "name": "Whetstone High",
+   "level": "HS",
+   "address": "4405 Scenic Dr, Columbus, OH, 43214",
+   "url": "https://www.ccsoh.us/WhetstoneHS"
+  }
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

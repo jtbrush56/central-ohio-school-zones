@@ -1,0 +1,727 @@
+{
+ "count": 49,
+ "districts": [
+  {
+   "id": "3904684",
+   "slug": null,
+   "name": "Amanda-Clearcreek Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904685",
+   "slug": null,
+   "name": "Berne Union Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904362",
+   "slug": null,
+   "name": "Bexley City School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904674",
+   "slug": null,
+   "name": "Big Walnut Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904686",
+   "slug": null,
+   "name": "Bloom-Carroll Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904675",
+   "slug": null,
+   "name": "Buckeye Valley Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904694",
+   "slug": null,
+   "name": "Canal Winchester Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904376",
+   "slug": null,
+   "name": "Circleville City School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904380",
+   "slug": "columbus",
+   "name": "Columbus City School District",
+   "short": "Columbus",
+   "county": "Franklin",
+   "zone_type": "zoned",
+   "levels": [
+    "PR",
+    "ES",
+    "K8",
+    "IN",
+    "MS",
+    "HS"
+   ],
+   "school_count": 90,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {
+    "self": "/api/v1/districts/columbus.json",
+    "schools": "/api/v1/districts/columbus/schools.json",
+    "zones": "/api/v1/districts/columbus/zones.geojson"
+   }
+  },
+  {
+   "id": "3904387",
+   "slug": null,
+   "name": "Delaware City School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904702",
+   "slug": "dublin",
+   "name": "Dublin City School District",
+   "short": "Dublin",
+   "county": "Franklin",
+   "zone_type": "zoned",
+   "levels": [
+    "ES",
+    "MS",
+    "HS"
+   ],
+   "school_count": 21,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {
+    "self": "/api/v1/districts/dublin.json",
+    "schools": "/api/v1/districts/dublin/schools.json",
+    "zones": "/api/v1/districts/dublin/zones.geojson"
+   }
+  },
+  {
+   "id": "3905032",
+   "slug": null,
+   "name": "Fairbanks Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904687",
+   "slug": null,
+   "name": "Fairfield Union Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904696",
+   "slug": "gahanna-jefferson",
+   "name": "Gahanna-Jefferson City School District",
+   "short": "Gahanna-Jefferson",
+   "county": "Franklin",
+   "zone_type": "zoned",
+   "levels": [
+    "ES",
+    "MS"
+   ],
+   "school_count": 10,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {
+    "self": "/api/v1/districts/gahanna-jefferson.json",
+    "schools": "/api/v1/districts/gahanna-jefferson/schools.json",
+    "zones": "/api/v1/districts/gahanna-jefferson/zones.geojson"
+   }
+  },
+  {
+   "id": "3904407",
+   "slug": "grandview-heights",
+   "name": "Grandview Heights City School District",
+   "short": "Grandview Heights",
+   "county": "Franklin",
+   "zone_type": "single-campus",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {
+    "self": "/api/v1/districts/grandview-heights.json"
+   }
+  },
+  {
+   "id": "3904539",
+   "slug": null,
+   "name": "Granville Exempted Village School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904697",
+   "slug": null,
+   "name": "Groveport Madison Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904695",
+   "slug": null,
+   "name": "Hamilton Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904411",
+   "slug": null,
+   "name": "Heath City School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904701",
+   "slug": "hilliard",
+   "name": "Hilliard City School District",
+   "short": "Hilliard",
+   "county": "Franklin",
+   "zone_type": "zoned",
+   "levels": [
+    "PR",
+    "ES",
+    "IN",
+    "MS",
+    "HS"
+   ],
+   "school_count": 20,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {
+    "self": "/api/v1/districts/hilliard.json",
+    "schools": "/api/v1/districts/hilliard/schools.json",
+    "zones": "/api/v1/districts/hilliard/zones.geojson"
+   }
+  },
+  {
+   "id": "3904825",
+   "slug": null,
+   "name": "Jefferson Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904798",
+   "slug": null,
+   "name": "Johnstown-Monroe Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904826",
+   "slug": null,
+   "name": "Jonathan Alder Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904799",
+   "slug": null,
+   "name": "Lakewood Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904420",
+   "slug": null,
+   "name": "Lancaster City School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904688",
+   "slug": null,
+   "name": "Liberty Union-Thurston Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904800",
+   "slug": null,
+   "name": "Licking Heights Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904801",
+   "slug": null,
+   "name": "Licking Valley Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904908",
+   "slug": null,
+   "name": "Logan Elm Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904425",
+   "slug": null,
+   "name": "London City School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904827",
+   "slug": null,
+   "name": "Madison-Plains Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904547",
+   "slug": null,
+   "name": "Marysville Exempted Village School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904699",
+   "slug": "new-albany",
+   "name": "New Albany-Plain Local School District",
+   "short": "New Albany-Plain",
+   "county": "Franklin",
+   "zone_type": "single-campus",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {
+    "self": "/api/v1/districts/new-albany.json"
+   }
+  },
+  {
+   "id": "3904445",
+   "slug": null,
+   "name": "Newark City School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904802",
+   "slug": null,
+   "name": "North Fork Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3905033",
+   "slug": null,
+   "name": "North Union Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904803",
+   "slug": null,
+   "name": "Northridge Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904676",
+   "slug": null,
+   "name": "Olentangy Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904689",
+   "slug": "pickerington",
+   "name": "Pickerington Local School District",
+   "short": "Pickerington",
+   "county": "Fairfield",
+   "zone_type": "zoned",
+   "levels": [
+    "ES",
+    "IN",
+    "MS",
+    "HS"
+   ],
+   "school_count": 14,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {
+    "self": "/api/v1/districts/pickerington.json",
+    "schools": "/api/v1/districts/pickerington/schools.json",
+    "zones": "/api/v1/districts/pickerington/zones.geojson"
+   }
+  },
+  {
+   "id": "3904700",
+   "slug": "reynoldsburg",
+   "name": "Reynoldsburg City School District",
+   "short": "Reynoldsburg",
+   "county": "Franklin",
+   "zone_type": "zoned",
+   "levels": [
+    "ES"
+   ],
+   "school_count": 7,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {
+    "self": "/api/v1/districts/reynoldsburg.json",
+    "schools": "/api/v1/districts/reynoldsburg/schools.json",
+    "zones": "/api/v1/districts/reynoldsburg/zones.geojson"
+   }
+  },
+  {
+   "id": "3904480",
+   "slug": "south-western",
+   "name": "South-Western City School District",
+   "short": "South-Western",
+   "county": "Franklin",
+   "zone_type": "zoned",
+   "levels": [
+    "ES",
+    "MS"
+   ],
+   "school_count": 21,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {
+    "self": "/api/v1/districts/south-western.json",
+    "schools": "/api/v1/districts/south-western/schools.json",
+    "zones": "/api/v1/districts/south-western/zones.geojson"
+   }
+  },
+  {
+   "id": "3904804",
+   "slug": null,
+   "name": "Southwest Licking Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904909",
+   "slug": null,
+   "name": "Teays Valley Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904493",
+   "slug": "upper-arlington",
+   "name": "Upper Arlington City School District",
+   "short": "Upper Arlington",
+   "county": "Franklin",
+   "zone_type": "zoned",
+   "levels": [
+    "ES"
+   ],
+   "school_count": 4,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {
+    "self": "/api/v1/districts/upper-arlington.json",
+    "schools": "/api/v1/districts/upper-arlington/schools.json",
+    "zones": "/api/v1/districts/upper-arlington/zones.geojson"
+   }
+  },
+  {
+   "id": "3904690",
+   "slug": null,
+   "name": "Walnut Township Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904504",
+   "slug": "westerville",
+   "name": "Westerville City School District",
+   "short": "Westerville",
+   "county": "Franklin",
+   "zone_type": "zoned",
+   "levels": [
+    "ES",
+    "MS",
+    "HS"
+   ],
+   "school_count": 21,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {
+    "self": "/api/v1/districts/westerville.json",
+    "schools": "/api/v1/districts/westerville/schools.json",
+    "zones": "/api/v1/districts/westerville/zones.geojson"
+   }
+  },
+  {
+   "id": "3904910",
+   "slug": null,
+   "name": "Westfall Local School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904507",
+   "slug": null,
+   "name": "Whitehall City School District",
+   "short": null,
+   "county": null,
+   "zone_type": "outline-only",
+   "levels": [],
+   "school_count": 0,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {}
+  },
+  {
+   "id": "3904513",
+   "slug": "worthington",
+   "name": "Worthington City School District",
+   "short": "Worthington",
+   "county": "Franklin",
+   "zone_type": "zoned",
+   "levels": [
+    "ES",
+    "MS",
+    "HS"
+   ],
+   "school_count": 16,
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "links": {
+    "self": "/api/v1/districts/worthington.json",
+    "schools": "/api/v1/districts/worthington/schools.json",
+    "zones": "/api/v1/districts/worthington/zones.geojson"
+   }
+  }
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

@@ -56,6 +56,9 @@ self.addEventListener('fetch', e => {
     return;
   }
 
+  // The public API and its docs (api/) are not part of the app shell: always straight from the network.
+  if (url.pathname.startsWith(new URL('api/', self.registration.scope).pathname)) return;
+
   e.respondWith((async () => {
     const m = await loadManifest();
     const cache = await caches.open(PREFIX + m.version);

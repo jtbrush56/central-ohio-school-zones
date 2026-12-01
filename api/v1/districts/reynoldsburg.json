@@ -1,0 +1,29 @@
+{
+ "id": "3904700",
+ "slug": "reynoldsburg",
+ "name": "Reynoldsburg City School District",
+ "short": "Reynoldsburg",
+ "county": "Franklin",
+ "zone_type": "zoned",
+ "levels": [
+  "ES"
+ ],
+ "school_count": 7,
+ "pulled": "2026-11-30",
+ "last_checked": "2026-11-30",
+ "links": {
+  "self": "/api/v1/districts/reynoldsburg.json",
+  "schools": "/api/v1/districts/reynoldsburg/schools.json",
+  "zones": "/api/v1/districts/reynoldsburg/zones.geojson"
+ },
+ "note": "Only elementary zones are loaded. Middle and high school zones are not in a live layer yet; confirm them with the district.",
+ "note_html": "Only <b>elementary</b> zones are loaded. Middle and high school zones are not in a live layer yet; confirm them with the district.",
+ "source": {
+  "name": "Reynoldsburg City Schools K-5 attendance areas 2025-26 (district ArcGIS Online, updated June 2025)",
+  "url": "https://services6.arcgis.com/tuxY7TQIaDhLWARO/arcgis/rest/services/Proposed_ES_attendance_areas_202324/FeatureServer",
+  "layer": "Proposed_ES_attendance_areas_202324/FeatureServer/0 (item title: RCSD K-5 attendance areas 2025-26; data last edited 2025-07-03)"
+ },
+ "tolerance_m": 2,
+ "neighbors": [],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

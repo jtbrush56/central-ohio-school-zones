@@ -1,0 +1,31 @@
+{
+ "id": "3904513",
+ "slug": "worthington",
+ "name": "Worthington City School District",
+ "short": "Worthington",
+ "county": "Franklin",
+ "zone_type": "zoned",
+ "levels": [
+  "ES",
+  "MS",
+  "HS"
+ ],
+ "school_count": 16,
+ "pulled": "2026-11-30",
+ "last_checked": "2026-11-30",
+ "links": {
+  "self": "/api/v1/districts/worthington.json",
+  "schools": "/api/v1/districts/worthington/schools.json",
+  "zones": "/api/v1/districts/worthington/zones.geojson"
+ },
+ "note": "Check these zones with the district. They come from a facility master plan map last edited in February 2021, not from a district-run lookup.",
+ "note_html": "<b>Check these zones with the district.</b> They come from a facility master plan map last edited in February 2021, not from a district-run lookup.",
+ "source": {
+  "name": "Worthington City Schools Facility Master Plan Phase 2 map (ArcGIS Online, hosted by the planning consultant)",
+  "url": "https://services6.arcgis.com/PMWrutZbguUxJYz7/arcgis/rest/services/WCS_Map/FeatureServer",
+  "layer": "WCS_Map/FeatureServer layers 6 (Elementary Boundaries), 7 (Middle School Boundaries), 8 (High School Boundaries); data last edited 2021-02-17"
+ },
+ "tolerance_m": 2,
+ "neighbors": [],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

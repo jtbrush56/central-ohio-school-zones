@@ -5,10 +5,12 @@
   "description": "Data pipeline for the Central Ohio school zones map",
   "scripts": {
     "data": "node scripts/build-data.js",
+    "api": "node scripts/build-api.js",
     "test": "node --test test/*.test.js"
   },
   "engines": { "node": ">=22" },
   "devDependencies": {
-    "polygon-clipping": "0.15.7"
+    "polygon-clipping": "0.15.7",
+    "swagger-ui-dist": "5.36.0"
   }
 }

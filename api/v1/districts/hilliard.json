@@ -1,0 +1,33 @@
+{
+ "id": "3904701",
+ "slug": "hilliard",
+ "name": "Hilliard City School District",
+ "short": "Hilliard",
+ "county": "Franklin",
+ "zone_type": "zoned",
+ "levels": [
+  "PR",
+  "ES",
+  "IN",
+  "MS",
+  "HS"
+ ],
+ "school_count": 20,
+ "pulled": "2026-11-30",
+ "last_checked": "2026-11-30",
+ "links": {
+  "self": "/api/v1/districts/hilliard.json",
+  "schools": "/api/v1/districts/hilliard/schools.json",
+  "zones": "/api/v1/districts/hilliard/zones.geojson"
+ },
+ "note": "Check these zones with the district. They come from a September 2023 test copy of the district's boundaries hosted by a mapping consultant. How Hilliard splits its grades: elementary is K-5, 6th grade has its own schools (listed here under Intermediate), 7th and 8th grade go to a middle school (listed here under Middle schools), and high school is 9-12. Two campuses split elementary: Alton Darby Creek and Britton-Norwich teach K-2 in one building (listed here under Primary) and 3-5 in another (Darby Creek and Norwich). The layer has no separate 3-5 zones, so those campus zones appear to cover both buildings.",
+ "note_html": "<b>Check these zones with the district.</b> They come from a September 2023 test copy of the district's boundaries hosted by a mapping consultant. How Hilliard splits its grades: <b>elementary</b> is K-5, <b>6th grade</b> has its own schools (listed here under Intermediate), <b>7th and 8th grade</b> go to a middle school (listed here under Middle schools), and <b>high school</b> is 9-12. Two campuses split elementary: Alton Darby Creek and Britton-Norwich teach K-2 in one building (listed here under Primary) and 3-5 in another (Darby Creek and Norwich). The layer has no separate 3-5 zones, so those campus zones appear to cover both buildings.",
+ "source": {
+  "name": "Hilliard City Schools school points and attendance boundaries (ArcGIS Online, \"HCS_EB_Test\", hosted by a mapping consultant)",
+  "url": "https://services6.arcgis.com/PMWrutZbguUxJYz7/arcgis/rest/services/HCS_EB_Test/FeatureServer",
+  "layer": "HCS_EB_Test/FeatureServer layers 1 (K-5 and K-2), 2 (6th grade), 3 (7-8), 4 (9-12); data last edited 2023-09-12"
+ },
+ "tolerance_m": 2,
+ "neighbors": [],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}
