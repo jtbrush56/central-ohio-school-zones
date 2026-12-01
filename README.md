@@ -33,6 +33,25 @@ Zone boundaries come from each district's own or consultant-hosted ArcGIS layers
 
 Address lookup uses the U.S. Census Bureau geocoder (called via JSONP, since it sends no CORS headers), falling back to OpenStreetMap Nominatim; see `geocode.js`. Basemaps: OpenStreetMap, CARTO, Esri.
 
+## Disclaimer and licenses
+
+**Confirm with the district before enrolling or buying a home.** These maps are an informal convenience, built from public data that can be out of date or wrong near boundaries. They are not official, and this project is not affiliated with any school district. No warranty of any kind.
+
+**Code** is released under the [MIT License](LICENSE).
+
+**Data** is not covered by that license. Boundary data belongs to the organizations that publish it and keeps their terms; this repo only republishes simplified copies for lookup, with credit. Each district's source link is shown in the app and listed in `data/sources.json`.
+
+| Data | Publisher | Terms |
+| --- | --- | --- |
+| District zone boundaries (Westerville, South-Western) | Cropper GIS, for the districts | Published by the districts; no explicit license found. Contact the district for reuse beyond this site. |
+| District zone boundaries (Dublin, Upper Arlington) | City of Dublin, City of Upper Arlington (ArcGIS Online) | Published by the cities; no explicit license found. |
+| District zone boundaries (Reynoldsburg, Gahanna-Jefferson, Worthington, Pickerington, Hilliard, Columbus) | District or consultant-hosted ArcGIS Online layers | No explicit license found. Contact the publisher for reuse. |
+| District outlines, Grandview Heights, New Albany-Plain | U.S. Census Bureau TIGERweb | U.S. government work, public domain |
+| Address search | U.S. Census Bureau geocoder; OpenStreetMap Nominatim | Census: public domain. Nominatim: [usage policy](https://operations.osmfoundation.org/policies/nominatim/), data © OpenStreetMap contributors (ODbL) |
+| Basemaps | OpenStreetMap; CARTO; Esri World Imagery | © OpenStreetMap contributors (ODbL); © CARTO; Imagery © Esri. Each used under its provider's terms |
+
+If you publish a boundary and want it changed or removed, open an issue.
+
 ## Structure
 
 - `index.html`, `app.js`, `style.css`: one app. Phone layout is a full-screen map with a bottom sheet (search, school list); desktop uses a left panel. After a lookup the URL gains `?q=<address>&ll=<lat,lng>` so results can be shared (Share button). A badge shows when boundaries were last checked. Design notes: `docs/ui-direction.md`.
