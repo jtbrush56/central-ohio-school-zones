@@ -41,7 +41,7 @@ export async function buildZones(manifest, d) {
       throw new ValidationError(`${plabel}: got ${features.length} features, expected at least ${part.min_features}`);
     }
     rows.push(...normalizeFeatures(features, {
-      districtId: d.id, fieldMap: part.fields, levelMap: part.level_map, levelDefault: part.level_default,
+      districtId: d.id, fieldMap: part.fields, levelMap: part.level_map, levelDefault: part.level_default, schoolMap: part.school_map,
       levels: src.levels, label: plabel,
     }));
   }
