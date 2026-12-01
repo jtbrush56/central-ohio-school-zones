@@ -1,0 +1,23 @@
+{
+ "district": {
+  "id": "3904826",
+  "slug": "jonathan-alder",
+  "name": "Jonathan Alder Local School District"
+ },
+ "count": 2,
+ "schools": [
+  {
+   "name": "Monroe ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Plain City ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  }
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

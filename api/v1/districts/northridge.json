@@ -1,0 +1,32 @@
+{
+ "id": "3904803",
+ "slug": "northridge",
+ "name": "Northridge Local School District",
+ "short": "Northridge",
+ "county": "Licking",
+ "zone_type": "single-campus",
+ "levels": [],
+ "school_count": 0,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/northridge.json"
+ },
+ "note": "No attendance zones inside Northridge. Every home in the district attends the same schools on one campus: Northridge Elementary, Northridge Middle School and Northridge High School. A \"Johnstown\" mailing address does not guarantee the district.",
+ "note_html": "<b>No attendance zones inside Northridge.</b> Every home in the district attends the same schools on one campus: Northridge Elementary, Northridge Middle School and Northridge High School. A \"Johnstown\" mailing address does not guarantee the district.",
+ "source": {
+  "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+  "layer": "TIGERweb/School/MapServer/0"
+ },
+ "tolerance_m": 0,
+ "neighbors": [
+  "3904539",
+  "3904674",
+  "3904798",
+  "3904800",
+  "3904802",
+  "3904804"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

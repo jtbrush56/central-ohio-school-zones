@@ -1,0 +1,35 @@
+{
+ "district": {
+  "id": "3904674",
+  "slug": "big-walnut",
+  "name": "Big Walnut Local School District"
+ },
+ "count": 4,
+ "schools": [
+  {
+   "name": "Big Walnut ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "General Rosecrans ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Hylen Souders ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Prairie Run ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  }
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

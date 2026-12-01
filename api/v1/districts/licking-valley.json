@@ -1,0 +1,30 @@
+{
+ "id": "3904801",
+ "slug": "licking-valley",
+ "name": "Licking Valley Local School District",
+ "short": "Licking Valley",
+ "county": "Licking",
+ "zone_type": "single-campus",
+ "levels": [],
+ "school_count": 0,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/licking-valley.json"
+ },
+ "note": "No attendance zones inside Licking Valley. Every home in the district attends the same schools, by grade: Licking Valley Primary (K-2) and Licking Valley Intermediate (3-5) on one campus, Licking Valley Middle School (6-8) and Licking Valley High School (9-12). A \"Newark\" mailing address does not guarantee the district.",
+ "note_html": "<b>No attendance zones inside Licking Valley.</b> Every home in the district attends the same schools, by grade: Licking Valley Primary (K&ndash;2) and Licking Valley Intermediate (3&ndash;5) on one campus, Licking Valley Middle School (6&ndash;8) and Licking Valley High School (9&ndash;12). A \"Newark\" mailing address does not guarantee the district.",
+ "source": {
+  "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+  "layer": "TIGERweb/School/MapServer/0"
+ },
+ "tolerance_m": 0,
+ "neighbors": [
+  "3904411",
+  "3904445",
+  "3904799",
+  "3904802"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

@@ -1,0 +1,29 @@
+{
+ "id": "3904376",
+ "slug": "circleville",
+ "name": "Circleville City School District",
+ "short": "Circleville",
+ "county": "Pickaway",
+ "zone_type": "single-campus",
+ "levels": [],
+ "school_count": 0,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/circleville.json"
+ },
+ "note": "No attendance zones inside Circleville. Every home in the district attends the same schools, by grade: Circleville Elementary (preschool-5), Circleville Middle School (6-8) and Circleville High School (9-12). A mailing address does not guarantee the district.",
+ "note_html": "<b>No attendance zones inside Circleville.</b> Every home in the district attends the same schools, by grade: Circleville Elementary (preschool&ndash;5), Circleville Middle School (6&ndash;8) and Circleville High School (9&ndash;12). A mailing address does not guarantee the district.",
+ "source": {
+  "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+  "layer": "TIGERweb/School/MapServer/0"
+ },
+ "tolerance_m": 0,
+ "neighbors": [
+  "3904908",
+  "3904909",
+  "3904910"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

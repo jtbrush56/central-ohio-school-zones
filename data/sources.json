@@ -25,13 +25,28 @@
         "fields": {
           "school": "NAME",
           "level": "Type",
-          "school_address": ["Street", "ZIP"],
+          "school_address": [
+            "Street",
+            "ZIP"
+          ],
           "school_url": "Website"
         },
-        "levels": ["ES", "MS", "HS"],
+        "levels": [
+          "ES",
+          "MS",
+          "HS"
+        ],
         "min_schools": 20,
         "known_overlaps": [
-          { "level": "MS", "schools": ["Heritage MS", "Minerva Park MS"], "max_area_m2": 60000, "note": "Overlap present in the district's own layer (about 13 acres)." }
+          {
+            "level": "MS",
+            "schools": [
+              "Heritage MS",
+              "Minerva Park MS"
+            ],
+            "max_area_m2": 60000,
+            "note": "Overlap present in the district's own layer (about 13 acres)."
+          }
         ]
       },
       "pulled": "2026-11-30",
@@ -144,7 +159,10 @@
         "known_overlaps": [
           {
             "level": "ES",
-            "schools": ["Rose Hill ES", "Waggoner Road ES"],
+            "schools": [
+              "Rose Hill ES",
+              "Waggoner Road ES"
+            ],
             "max_area_m2": 1500,
             "note": "Sliver overlap present in the district's own layer (about 700 m2)."
           }
@@ -499,7 +517,10 @@
         "known_overlaps": [
           {
             "level": "IN",
-            "schools": ["Northgate Intermediate", "Woodward Park Walden"],
+            "schools": [
+              "Northgate Intermediate",
+              "Woodward Park Walden"
+            ],
             "max_area_m2": 20000000,
             "note": "Grade-split schools (4-5 and 6th grade) serving the same Woodward Park area; the district draws both zones over the same ground."
           }
@@ -603,14 +624,942 @@
       "pulled": "2026-11-30",
       "last_checked": "2026-11-30",
       "tolerance_m": 0,
-      "neighbors": ["3904504", "3904696", "3904380", "3904800", "3904798", "3904803", "3904674"]
+      "neighbors": [
+        "3904504",
+        "3904696",
+        "3904380",
+        "3904800",
+        "3904798",
+        "3904803",
+        "3904674"
+      ]
+    },
+    {
+      "id": "3904684",
+      "slug": "amanda-clearcreek",
+      "name": "Amanda-Clearcreek Local School District",
+      "short": "Amanda-Clearcreek",
+      "county": "Fairfield",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Amanda-Clearcreek.</b> Every home in the district attends the same schools, by grade, on two sites in Amanda: Primary School (preschool&ndash;2) on N. School St., and the Elementary (3&ndash;5), Middle (6&ndash;8) and High School (9&ndash;12) at 328 E. Main St. The district also reaches into Pickaway, Madison and Hocking townships; confirm your address with the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904420",
+        "3904685",
+        "3904686",
+        "3904908",
+        "3904909"
+      ]
+    },
+    {
+      "id": "3904685",
+      "slug": "berne-union",
+      "name": "Berne Union Local School District",
+      "short": "Berne Union",
+      "county": "Fairfield",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Berne Union.</b> Every home in the district attends the same schools, by grade, in Sugar Grove: Berne Union Elementary (kindergarten&ndash;6) and Berne Union High School (7&ndash;12), plus a district preschool.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904420",
+        "3904684",
+        "3904687"
+      ]
+    },
+    {
+      "id": "3904686",
+      "slug": "bloom-carroll",
+      "name": "Bloom-Carroll Local School District",
+      "short": "Bloom-Carroll",
+      "county": "Fairfield",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Bloom-Carroll.</b> Every home in the district attends the same schools, by grade: Bloom-Carroll Elementary (K&ndash;5), Middle School (6&ndash;8) and High School (9&ndash;12). A \"Lithopolis\" or \"Carroll\" mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904420",
+        "3904684",
+        "3904687",
+        "3904688",
+        "3904689",
+        "3904694",
+        "3904909"
+      ]
+    },
+    {
+      "id": "3904694",
+      "slug": "canal-winchester",
+      "name": "Canal Winchester Local School District",
+      "short": "Canal Winchester",
+      "county": "Franklin",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Canal Winchester.</b> Every home in the district attends the same schools, by grade: Indian Trail Elementary (preschool&ndash;2) and Winchester Trail Elementary (3&ndash;5) side by side on Gender Rd, Canal Winchester Middle School (6&ndash;8) and Canal Winchester High School (9&ndash;12). The district spans Franklin and Fairfield counties; a \"Canal Winchester\" mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904380",
+        "3904686",
+        "3904689",
+        "3904697",
+        "3904909"
+      ]
+    },
+    {
+      "id": "3904376",
+      "slug": "circleville",
+      "name": "Circleville City School District",
+      "short": "Circleville",
+      "county": "Pickaway",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Circleville.</b> Every home in the district attends the same schools, by grade: Circleville Elementary (preschool&ndash;5), Circleville Middle School (6&ndash;8) and Circleville High School (9&ndash;12). A mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904908",
+        "3904909",
+        "3904910"
+      ]
+    },
+    {
+      "id": "3905032",
+      "slug": "fairbanks",
+      "name": "Fairbanks Local School District",
+      "short": "Fairbanks",
+      "county": "Union",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Fairbanks.</b> Every home in the district attends the same schools, by grade: Fairbanks Elementary (K&ndash;5), Fairbanks Middle School (6&ndash;8) and Fairbanks High School (9&ndash;12), on one campus. A mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904547",
+        "3904675",
+        "3904702",
+        "3904826"
+      ]
+    },
+    {
+      "id": "3904539",
+      "slug": "granville",
+      "name": "Granville Exempted Village School District",
+      "short": "Granville",
+      "county": "Licking",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Granville.</b> Every home in the district attends the same schools, by grade, one building each: Granville Elementary School (K&ndash;3), Granville Intermediate School (4&ndash;6), Granville Middle School (7&ndash;8) and Granville High School (9&ndash;12). A \"Granville\" mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904411",
+        "3904445",
+        "3904799",
+        "3904802",
+        "3904803",
+        "3904804"
+      ]
+    },
+    {
+      "id": "3904695",
+      "slug": "hamilton-local",
+      "name": "Hamilton Local School District",
+      "short": "Hamilton Local",
+      "county": "Franklin",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Hamilton Local.</b> Every home in the district attends the same schools, by grade, all on the Rathmell Road campus: Hamilton Elementary (K&ndash;3), Hamilton Intermediate (4&ndash;6), Hamilton Middle School (7&ndash;8) and Hamilton Township High School (9&ndash;12). Preschool is at Hamilton Preschool. A \"Columbus\" mailing address does not guarantee the district; it also serves Obetz, Lockbourne, Reese and Shadeville.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904380",
+        "3904480",
+        "3904697",
+        "3904909"
+      ]
+    },
+    {
+      "id": "3904411",
+      "slug": "heath",
+      "name": "Heath City School District",
+      "short": "Heath",
+      "county": "Licking",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Heath.</b> Every home in the district attends the same schools, by grade, one building each: Garfield Elementary (K&ndash;2), Stevenson Elementary (3&ndash;5), Heath Middle School (6&ndash;8) and Heath High School (9&ndash;12). A \"Heath\" or \"Newark\" mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904445",
+        "3904539",
+        "3904799",
+        "3904801"
+      ]
+    },
+    {
+      "id": "3904825",
+      "slug": "jefferson",
+      "name": "Jefferson Local School District",
+      "short": "Jefferson",
+      "county": "Madison",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Jefferson.</b> Every home in the district attends the same schools, by grade: Norwood Elementary (K&ndash;5), West Jefferson Middle School (6&ndash;8) and West Jefferson High School (9&ndash;12). A mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904425",
+        "3904480",
+        "3904701",
+        "3904826",
+        "3904827"
+      ]
+    },
+    {
+      "id": "3904798",
+      "slug": "johnstown-monroe",
+      "name": "Johnstown-Monroe Local School District",
+      "short": "Johnstown-Monroe",
+      "county": "Licking",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Johnstown-Monroe.</b> Every home in the district attends the same schools, by grade, one building each: Johnstown Elementary (K&ndash;3), Johnstown Intermediate (4&ndash;5), Johnstown Middle School (6&ndash;8) and Johnstown High School (9&ndash;12). A \"Johnstown\" mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904674",
+        "3904699",
+        "3904800",
+        "3904803"
+      ]
+    },
+    {
+      "id": "3904799",
+      "slug": "lakewood",
+      "name": "Lakewood Local School District",
+      "short": "Lakewood",
+      "county": "Licking",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Lakewood.</b> Every home in the district attends the same schools, by grade, one building each: Lakewood Elementary (preschool&ndash;2), Jackson Intermediate (3&ndash;5), Lakewood Middle School (6&ndash;8) and Lakewood High School (9&ndash;12). A \"Hebron\" mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904411",
+        "3904539",
+        "3904690",
+        "3904801",
+        "3904804"
+      ]
+    },
+    {
+      "id": "3904688",
+      "slug": "liberty-union-thurston",
+      "name": "Liberty Union-Thurston Local School District",
+      "short": "Liberty Union-Thurston",
+      "county": "Fairfield",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Liberty Union-Thurston.</b> Every home in the district attends the same schools, by grade, in Baltimore: Liberty Union Elementary (K&ndash;4), Middle School (5&ndash;8) and High School (9&ndash;12).",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904686",
+        "3904687",
+        "3904689",
+        "3904690",
+        "3904804"
+      ]
+    },
+    {
+      "id": "3904800",
+      "slug": "licking-heights",
+      "name": "Licking Heights Local School District",
+      "short": "Licking Heights",
+      "county": "Licking",
+      "zone_type": "zoned",
+      "zones_file": "data/zones/3904800.geojson",
+      "note": "Only <b>elementary</b> (K-4) zones are loaded. Everyone in the district attends the same <b>Summit Station Intermediate</b> (5&ndash;6), <b>Licking Heights Middle School</b> (7&ndash;8) and <b>Licking Heights High School</b> (9&ndash;12). Zones are the 2026-27 elementary boundaries from the district's Attendance Boundary Locator, including the new Lima Ridge Elementary; confirm assignments with the district.",
+      "source": {
+        "name": "Licking Heights Local School District Attendance Boundary Locator, 2026/2027 (Woolpert-hosted ArcGIS Online, web map \"Lickingheights_Locator\")",
+        "url": "https://woolpertinc.maps.arcgis.com/apps/instant/lookup/index.html?appid=685413ae6b7f4fabac2b8ffa4240bfe9",
+        "layer": "Lickingheights_Locator_WFL1/FeatureServer/1 (Elementary School Boundaries, field Opt2b); web map modified 2026-08-24, layer data last edited 2024-05-01",
+        "type": "arcgis",
+        "query": {
+          "service_url": "https://services3.arcgis.com/KkgpUIloCxkczPwY/arcgis/rest/services/Lickingheights_Locator_WFL1/FeatureServer/1",
+          "where": "1=1",
+          "order_by": "FID",
+          "page_size": 1000
+        },
+        "fields": {
+          "school": "Opt2b"
+        },
+        "level_default": "ES",
+        "levels": [
+          "ES"
+        ],
+        "min_schools": 3,
+        "school_map": {
+          "Broad Peak Elementary (South)": "Broad Peak ES",
+          "Everest Elementary (West)": "Everest ES",
+          "Lima Ridge Elementary (New)": "Lima Ridge ES"
+        }
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 2,
+      "neighbors": [
+        "3904380",
+        "3904696",
+        "3904699",
+        "3904700",
+        "3904798",
+        "3904803",
+        "3904804"
+      ]
+    },
+    {
+      "id": "3904801",
+      "slug": "licking-valley",
+      "name": "Licking Valley Local School District",
+      "short": "Licking Valley",
+      "county": "Licking",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Licking Valley.</b> Every home in the district attends the same schools, by grade: Licking Valley Primary (K&ndash;2) and Licking Valley Intermediate (3&ndash;5) on one campus, Licking Valley Middle School (6&ndash;8) and Licking Valley High School (9&ndash;12). A \"Newark\" mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904411",
+        "3904445",
+        "3904799",
+        "3904802"
+      ]
+    },
+    {
+      "id": "3904908",
+      "slug": "logan-elm",
+      "name": "Logan Elm Local School District",
+      "short": "Logan Elm",
+      "county": "Pickaway",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Logan Elm.</b> Every home in the district attends the same schools, by grade: Logan Elm Elementary, Logan Elm Middle School and Logan Elm High School, all in one PK&ndash;12 building on Tarlton Road that replaced the old Laurelville, Pickaway and Washington elementary schools. A mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904376",
+        "3904684",
+        "3904909"
+      ]
+    },
+    {
+      "id": "3904425",
+      "slug": "london",
+      "name": "London City School District",
+      "short": "London",
+      "county": "Madison",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside London.</b> Every home in the district attends the same schools, by grade: London Elementary (K&ndash;5), London Middle School (6&ndash;8) and London High School (9&ndash;12). A mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904825",
+        "3904826",
+        "3904827"
+      ]
+    },
+    {
+      "id": "3904827",
+      "slug": "madison-plains",
+      "name": "Madison-Plains Local School District",
+      "short": "Madison-Plains",
+      "county": "Madison",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Madison-Plains.</b> Every home in the district attends the same schools, by grade: Madison-Plains Elementary (K&ndash;3), Intermediate (4&ndash;6), Junior High (7&ndash;8) and High School (9&ndash;12). A mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904425",
+        "3904480",
+        "3904825",
+        "3904910"
+      ]
+    },
+    {
+      "id": "3905033",
+      "slug": "north-union",
+      "name": "North Union Local School District",
+      "short": "North Union",
+      "county": "Union",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside North Union.</b> Every home in the district attends the same schools, by grade: North Union Elementary (preschool&ndash;5), Middle School (6&ndash;8) and High School (9&ndash;12). A mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904547",
+        "3904675"
+      ]
+    },
+    {
+      "id": "3904803",
+      "slug": "northridge",
+      "name": "Northridge Local School District",
+      "short": "Northridge",
+      "county": "Licking",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Northridge.</b> Every home in the district attends the same schools on one campus: Northridge Elementary, Northridge Middle School and Northridge High School. A \"Johnstown\" mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904539",
+        "3904674",
+        "3904798",
+        "3904800",
+        "3904802",
+        "3904804"
+      ]
+    },
+    {
+      "id": "3904676",
+      "slug": "olentangy",
+      "name": "Olentangy Local School District",
+      "short": "Olentangy",
+      "county": "Delaware",
+      "zone_type": "zoned",
+      "zones_file": "data/zones/3904676.geojson",
+      "note": "Zones are the district's <b>current 2026-27</b> boundaries. The district is redistricting for 2027-28 (new Deer Haven Elementary; Hyatts High School opens 2028-29) and plans to announce the new boundaries on <b>December 10, 2026</b>, so these zones will change. Confirm with the district before enrolling.",
+      "source": {
+        "name": "Olentangy Local School District boundary locator (Woolpert-hosted ArcGIS Online, \"OLSD Locator\"; layers labeled Current Boundaries 2026-27)",
+        "url": "https://woolpertinc.maps.arcgis.com/apps/instant/lookup/index.html?appid=abeae43bd68848ceb051b4218723adbd",
+        "layer": "OLSD_Locator_WFL1/FeatureServer layers 2 (Current Elementary 2026-27), 3 (Current Middle 2026-27), 4 (Current High 2026-27); service edited 2026-10-15",
+        "type": "arcgis",
+        "layers": [
+          {
+            "query": {
+              "service_url": "https://services3.arcgis.com/KkgpUIloCxkczPwY/arcgis/rest/services/OLSD_Locator_WFL1/FeatureServer/2",
+              "where": "1=1",
+              "order_by": "FID",
+              "page_size": 1000
+            },
+            "fields": {
+              "school": "May2024"
+            },
+            "level_default": "ES",
+            "min_features": 15
+          },
+          {
+            "query": {
+              "service_url": "https://services3.arcgis.com/KkgpUIloCxkczPwY/arcgis/rest/services/OLSD_Locator_WFL1/FeatureServer/3",
+              "where": "1=1",
+              "order_by": "FID",
+              "page_size": 1000
+            },
+            "fields": {
+              "school": "Rec_MS"
+            },
+            "level_default": "MS",
+            "min_features": 5
+          },
+          {
+            "query": {
+              "service_url": "https://services3.arcgis.com/KkgpUIloCxkczPwY/arcgis/rest/services/OLSD_Locator_WFL1/FeatureServer/4",
+              "where": "1=1",
+              "order_by": "FID",
+              "page_size": 1000
+            },
+            "fields": {
+              "school": "HS_Rec"
+            },
+            "level_default": "HS",
+            "min_features": 4
+          }
+        ],
+        "levels": [
+          "ES",
+          "MS",
+          "HS"
+        ],
+        "min_schools": 27
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 2,
+      "neighbors": [
+        "3904380",
+        "3904387",
+        "3904504",
+        "3904513",
+        "3904674",
+        "3904675",
+        "3904702"
+      ]
+    },
+    {
+      "id": "3904804",
+      "slug": "southwest-licking",
+      "name": "Southwest Licking Local School District",
+      "short": "Southwest Licking",
+      "county": "Licking",
+      "zone_type": "zoned",
+      "zones_file": "data/zones/3904804.geojson",
+      "note": "Only <b>elementary</b> (K&ndash;3) has attendance zones. Every home attends the same schools after that: Watkins Intermediate (4&ndash;5), Watkins Middle School (6&ndash;8) and Watkins Memorial High School (9&ndash;12), so no zones are drawn for them. Zones are the 2026-27 boundaries from the district's Attendance Boundary Locator; confirm with the district.",
+      "source": {
+        "name": "Southwest Licking Local Schools Attendance Boundary Locator (Woolpert-hosted ArcGIS Online, web map \"SWL_ProposedBnds_Locator1\", layer \"2026-27 Elementary Boundaries\")",
+        "url": "https://woolpertinc.maps.arcgis.com/apps/instant/lookup/index.html?appid=ff587fec4b724f328039afac5fdb2209",
+        "layer": "SWL_ProposedBnds_Locator_WFL1/FeatureServer/2 (titled 2026-27 Elementary Boundaries in the locator's web map, modified 2026-08-17; layer data last edited 2025-05-23)",
+        "type": "arcgis",
+        "query": {
+          "service_url": "https://services3.arcgis.com/KkgpUIloCxkczPwY/arcgis/rest/services/SWL_ProposedBnds_Locator_WFL1/FeatureServer/2",
+          "where": "1=1",
+          "order_by": "FID",
+          "page_size": 1000
+        },
+        "fields": {
+          "school": "Opt1a"
+        },
+        "level_default": "ES",
+        "levels": [
+          "ES"
+        ],
+        "min_schools": 3
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 2,
+      "neighbors": [
+        "3904539",
+        "3904688",
+        "3904689",
+        "3904690",
+        "3904700",
+        "3904799",
+        "3904800",
+        "3904803"
+      ]
+    },
+    {
+      "id": "3904909",
+      "slug": "teays-valley",
+      "name": "Teays Valley Local School District",
+      "short": "Teays Valley",
+      "county": "Pickaway",
+      "zone_type": "zoned",
+      "zones_file": "data/zones/3904909.geojson",
+      "note": "<b>One high school.</b> Teays Valley High School serves every home in the district, so there are no high school zones. Elementary and middle zones are the district's final 2024-25 redistricting recommendation (the layer behind its Cropper GIS address lookup). The board approved moving two new developments from Ashville to Walnut Elementary for 2026-27; confirm your assignment with the district.",
+      "source": {
+        "name": "Teays Valley Local Schools redistricting map (Cropper GIS)",
+        "url": "https://croppermap.com/teays_valley_oh/",
+        "layer": "Teay_Valley/TVLSD_Query/MapServer/0 (planning blocks; fields ESFinalRec, MSFinalRec), dissolved by school",
+        "type": "arcgis",
+        "dissolve": true,
+        "layers": [
+          {
+            "query": {
+              "service_url": "https://maps1webserver2.croppermap.com/server/rest/services/Teay_Valley/TVLSD_Query/MapServer/0",
+              "where": "ESFinalRec <> ' '",
+              "order_by": "OBJECTID",
+              "page_size": 2000
+            },
+            "fields": {
+              "school": "ESFinalRec",
+              "school_url": "ESDraftWEB"
+            },
+            "level_default": "ES",
+            "min_features": 50
+          },
+          {
+            "query": {
+              "service_url": "https://maps1webserver2.croppermap.com/server/rest/services/Teay_Valley/TVLSD_Query/MapServer/0",
+              "where": "MSFinalRec <> ' '",
+              "order_by": "OBJECTID",
+              "page_size": 2000
+            },
+            "fields": {
+              "school": "MSFinalRec",
+              "school_url": "MSDraftWEB"
+            },
+            "level_default": "MS",
+            "min_features": 50
+          }
+        ],
+        "levels": [
+          "ES",
+          "MS"
+        ],
+        "min_schools": 6
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 2,
+      "neighbors": [
+        "3904376",
+        "3904480",
+        "3904684",
+        "3904686",
+        "3904694",
+        "3904695",
+        "3904697",
+        "3904908",
+        "3904910"
+      ]
+    },
+    {
+      "id": "3904690",
+      "slug": "walnut-township",
+      "name": "Walnut Township Local School District",
+      "short": "Walnut Township",
+      "county": "Fairfield",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Walnut Township.</b> Every home in the district attends the same two schools, both at 11850 Lancaster St. in Millersport: Millersport Elementary (K&ndash;5) and Millersport Jr/Sr High School (6&ndash;12).",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904687",
+        "3904688",
+        "3904799",
+        "3904804"
+      ]
+    },
+    {
+      "id": "3904910",
+      "slug": "westfall",
+      "name": "Westfall Local School District",
+      "short": "Westfall",
+      "county": "Pickaway",
+      "zone_type": "single-campus",
+      "note": "<b>No attendance zones inside Westfall.</b> Every home in the district attends the same schools, by grade: Westfall Elementary (preschool&ndash;5), Westfall Middle School (6&ndash;8) and Westfall High School (9&ndash;12). A mailing address does not guarantee the district.",
+      "source": {
+        "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+        "layer": "TIGERweb/School/MapServer/0",
+        "type": "tigerweb"
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 0,
+      "neighbors": [
+        "3904376",
+        "3904480",
+        "3904827",
+        "3904909"
+      ]
+    },
+    {
+      "id": "3904674",
+      "slug": "big-walnut",
+      "name": "Big Walnut Local School District",
+      "short": "Big Walnut",
+      "county": "Delaware",
+      "zone_type": "zoned",
+      "zones_file": "data/zones/3904674.geojson",
+      "note": "<b>Elementary zones only.</b> The district's Elementary Boundary Map (effective 2025-26) is a Google My Maps file, not a live GIS layer, so these zones were converted from it by hand and do not refresh automatically. Intermediate, middle and high school have no zones. The district advises families on or near a boundary line to contact the central office (740-965-3010).",
+      "source": {
+        "name": "Big Walnut Local Schools Elementary Boundary Map, 2025-26 (Google My Maps)",
+        "url": "https://www.google.com/maps/d/viewer?mid=1QNI7gOshaTCQav1vFTgD0oANhzIJk3k",
+        "layer": "KML export converted to GeoJSON (data/static/3904674.source.geojson; original in data/static/3904674.source.kml)",
+        "type": "static",
+        "static_file": "data/static/3904674.source.geojson",
+        "fields": {
+          "school": "school",
+          "level": "level"
+        },
+        "school_map": {
+          "Big Walnut Elementary": "Big Walnut ES",
+          "General Rosecrans Elementary": "General Rosecrans ES",
+          "Hylen Souders Elementary": "Hylen Souders ES",
+          "Prairie Run Elementary": "Prairie Run ES"
+        },
+        "levels": [
+          "ES"
+        ],
+        "min_schools": 4,
+        "known_overlaps": [
+          {
+            "level": "ES",
+            "schools": [
+              "Big Walnut ES",
+              "Hylen Souders ES"
+            ],
+            "max_area_m2": 9000,
+            "note": "Thin sliver (about 5 m wide) where the hand-drawn My Maps polygons meet."
+          },
+          {
+            "level": "ES",
+            "schools": [
+              "Big Walnut ES",
+              "Prairie Run ES"
+            ],
+            "max_area_m2": 7000,
+            "note": "Thin sliver (about 7 m wide) where the hand-drawn My Maps polygons meet."
+          }
+        ]
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 2,
+      "neighbors": []
+    },
+    {
+      "id": "3904826",
+      "slug": "jonathan-alder",
+      "name": "Jonathan Alder Local School District",
+      "short": "Jonathan Alder",
+      "county": "Madison",
+      "zone_type": "zoned",
+      "zones_file": "data/zones/3904826.geojson",
+      "note": "<b>Elementary zones only, traced from a PDF.</b> Jonathan Alder publishes its Monroe Elementary / Plain City Elementary split only as a printed boundary map (a May 2025 Mapping Solutions PDF, no live GIS layer). These zones were traced from the district boundary lines drawn on that PDF (the lines follow Guy Ave, Kaufman Rd, Kilbury Huber Rd, Amity Pike and Big Darby Creek) and do not refresh automatically. Accuracy is about 5 m where the line runs along a road and looser along the creek; addresses on either side of a boundary road, or near the line, can be on the wrong side, so confirm with the district. Canaan Middle, Jonathan Alder Junior High and Jonathan Alder High School are one building each, so they have no zones.",
+      "source": {
+        "name": "Jonathan Alder Local Schools Boundary Map, May 2025 (Mapping Solutions PDF)",
+        "url": "https://drive.google.com/file/d/1WXtcbeFji1ymUNOOsjllrQu1czYyQQj-/view",
+        "layer": "Georeferenced vector PDF; Monroe / Plain City elementary boundary lines traced and used to split the district outline (data/static/3904826.source.geojson)",
+        "type": "static",
+        "static_file": "data/static/3904826.source.geojson",
+        "fields": {
+          "school": "school",
+          "level": "level"
+        },
+        "school_map": {
+          "Monroe Elementary": "Monroe ES",
+          "Plain City Elementary": "Plain City ES"
+        },
+        "levels": [
+          "ES"
+        ],
+        "min_schools": 2
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 2,
+      "neighbors": []
+    },
+    {
+      "id": "3904445",
+      "slug": "newark",
+      "name": "Newark City School District",
+      "short": "Newark",
+      "county": "Licking",
+      "zone_type": "zoned",
+      "zones_file": "data/zones/3904445.geojson",
+      "note": "<b>Elementary (K&ndash;5) and middle school (6&ndash;8) zones, traced from the district's PDF maps.</b> Newark publishes attendance boundaries only as PDFs (no GIS layer), so these polygons were traced from the district's August 2024 elementary and middle school maps and placed on the street map by matching the maps' street lines to Census road data (about 10 m accuracy). They do not refresh automatically. Boundaries run along parcel lines, so a home within a block of a line can land on the wrong side. The district's 2026 attendance-by-street list agreed with the traced zones for about 97% of the addresses checked, and the few misses were within about 50 m of a line. A few small, mostly rural pieces of the district outline that the district's maps leave blank have no zone. Newark has one high school (Newark High), so there are no high school zones. Confirm every address with the district, which says to check with its Transportation Department.",
+      "source": {
+        "name": "Newark City Schools, Elementary and Middle School Attendance Maps (PDF, August 2024) and Attendance by Street (PDF, July 2026)",
+        "url": "https://www.newarkcityschools.org/enrollment/attendance-boundary-maps",
+        "layer": "Traced from the vector PDFs and georeferenced to Census TIGER roads (data/static/3904445.source.geojson); not an official GIS layer",
+        "type": "static",
+        "static_file": "data/static/3904445.source.geojson",
+        "fields": {
+          "school": "school",
+          "level": "level",
+          "school_address": "school_address"
+        },
+        "levels": [
+          "ES",
+          "MS"
+        ],
+        "min_schools": 10
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 2,
+      "neighbors": [
+        "3904411"
+      ]
     }
   ],
   "outlines": {
     "file": "data/outlines.geojson",
     "count": 49,
-    "district_ids": ["3904362", "3904376", "3904380", "3904387", "3904407", "3904411", "3904420", "3904425", "3904445", "3904480", "3904493", "3904504", "3904507", "3904513", "3904539", "3904547", "3904674", "3904675", "3904676", "3904684", "3904685", "3904686", "3904687", "3904688", "3904689", "3904690", "3904694", "3904695", "3904696", "3904697", "3904699", "3904700", "3904701", "3904702", "3904798", "3904799", "3904800", "3904801", "3904802", "3904803", "3904804", "3904825", "3904826", "3904827", "3904908", "3904909", "3904910", "3905032", "3905033"],
-    "counties": ["Franklin", "Delaware", "Licking", "Fairfield", "Pickaway", "Madison", "Union"],
+    "district_ids": [
+      "3904362",
+      "3904376",
+      "3904380",
+      "3904387",
+      "3904407",
+      "3904411",
+      "3904420",
+      "3904425",
+      "3904445",
+      "3904480",
+      "3904493",
+      "3904504",
+      "3904507",
+      "3904513",
+      "3904539",
+      "3904547",
+      "3904674",
+      "3904675",
+      "3904676",
+      "3904684",
+      "3904685",
+      "3904686",
+      "3904687",
+      "3904688",
+      "3904689",
+      "3904690",
+      "3904694",
+      "3904695",
+      "3904696",
+      "3904697",
+      "3904699",
+      "3904700",
+      "3904701",
+      "3904702",
+      "3904798",
+      "3904799",
+      "3904800",
+      "3904801",
+      "3904802",
+      "3904803",
+      "3904804",
+      "3904825",
+      "3904826",
+      "3904827",
+      "3904908",
+      "3904909",
+      "3904910",
+      "3905032",
+      "3905033"
+    ],
+    "counties": [
+      "Franklin",
+      "Delaware",
+      "Licking",
+      "Fairfield",
+      "Pickaway",
+      "Madison",
+      "Union"
+    ],
     "selection": "Ohio unified districts with at least half their area inside the seven counties",
     "script": "scripts/fetch_outlines.mjs (selection only; ids frozen in district_ids)",
     "source": {

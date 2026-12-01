@@ -1,0 +1,5 @@
+# Marysville Exempted Village (3904547): decision C (no usable public layer)
+- The district enrollment page (https://www.marysville.k12.oh.us/our-district/enrollment) links "Elementary Mapping Tool for Finding Residential Building": https://mevsd.gisllcmaps.com ("Find My School", Geographic Information Solutions LLC). It loads its map through a vendor session proxy (gisp.gisllcmaps.com/init), not a public ArcGIS REST layer. I did not call that proxy: a request to it was blocked as unauthorized access and I did not retry; no public REST endpoint was found.
+- Structure (NCES 2022-23): five elementaries Edgewood, Mill Valley, Navin, Northwood, Raymond (PK/K-4), Creekview Intermediate 5-6, Bunsold Middle 7-8, Marysville HS 9-12 (single HS; Early College HS is separate). Elementary zones exist; MS/IN/HS likely single-building.
+- Human decision: ask the district or GIS LLC for the zone data / permission, or leave outline-only. Cases: marysville.cases.json (3 plain outline cases).
+- README Notes: outline only; the district's Find My School tool is vendor-hosted with no public data

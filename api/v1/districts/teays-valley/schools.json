@@ -1,0 +1,47 @@
+{
+ "district": {
+  "id": "3904909",
+  "slug": "teays-valley",
+  "name": "Teays Valley Local School District"
+ },
+ "count": 6,
+ "schools": [
+  {
+   "name": "Ashville",
+   "level": "ES",
+   "address": null,
+   "url": "https://www.tvsd.us/o/ashville"
+  },
+  {
+   "name": "Scioto",
+   "level": "ES",
+   "address": null,
+   "url": "https://www.tvsd.us/o/scioto"
+  },
+  {
+   "name": "South Bloomfield",
+   "level": "ES",
+   "address": null,
+   "url": "https://www.tvsd.us/o/south-bloomfield"
+  },
+  {
+   "name": "Walnut",
+   "level": "ES",
+   "address": null,
+   "url": "https://www.tvsd.us/o/walnut"
+  },
+  {
+   "name": "Teays Valley East",
+   "level": "MS",
+   "address": null,
+   "url": "https://www.tvsd.us/o/tvems"
+  },
+  {
+   "name": "Teays Valley West",
+   "level": "MS",
+   "address": null,
+   "url": "https://www.tvsd.us/o/tvwms"
+  }
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

@@ -1,0 +1,173 @@
+{
+ "district": {
+  "id": "3904676",
+  "slug": "olentangy",
+  "name": "Olentangy Local School District"
+ },
+ "count": 27,
+ "schools": [
+  {
+   "name": "Alum Creek ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Arrowhead ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Cheshire ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Freedom Trail ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Glen Oak ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Heritage ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Indian Springs ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Johnnycake Corners ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Liberty Tree ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Oak Creek ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Olentangy Meadows ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Peachblow Crossing ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Scioto Ridge ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Shale Meadows ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Tyler Run ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Walnut Creek ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Wyandot Run ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Berkshire MS",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Berlin MS",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Hyatts MS",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Liberty MS",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Orange MS",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Shanahan MS",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Berlin HS",
+   "level": "HS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Liberty HS",
+   "level": "HS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Olentangy HS",
+   "level": "HS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Orange HS",
+   "level": "HS",
+   "address": null,
+   "url": null
+  }
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

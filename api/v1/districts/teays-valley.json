@@ -1,0 +1,40 @@
+{
+ "id": "3904909",
+ "slug": "teays-valley",
+ "name": "Teays Valley Local School District",
+ "short": "Teays Valley",
+ "county": "Pickaway",
+ "zone_type": "zoned",
+ "levels": [
+  "ES",
+  "MS"
+ ],
+ "school_count": 6,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/teays-valley.json",
+  "schools": "/api/v1/districts/teays-valley/schools.json",
+  "zones": "/api/v1/districts/teays-valley/zones.geojson"
+ },
+ "note": "One high school. Teays Valley High School serves every home in the district, so there are no high school zones. Elementary and middle zones are the district's final 2024-25 redistricting recommendation (the layer behind its Cropper GIS address lookup). The board approved moving two new developments from Ashville to Walnut Elementary for 2026-27; confirm your assignment with the district.",
+ "note_html": "<b>One high school.</b> Teays Valley High School serves every home in the district, so there are no high school zones. Elementary and middle zones are the district's final 2024-25 redistricting recommendation (the layer behind its Cropper GIS address lookup). The board approved moving two new developments from Ashville to Walnut Elementary for 2026-27; confirm your assignment with the district.",
+ "source": {
+  "name": "Teays Valley Local Schools redistricting map (Cropper GIS)",
+  "url": "https://croppermap.com/teays_valley_oh/",
+  "layer": "Teay_Valley/TVLSD_Query/MapServer/0 (planning blocks; fields ESFinalRec, MSFinalRec), dissolved by school"
+ },
+ "tolerance_m": 2,
+ "neighbors": [
+  "3904376",
+  "3904480",
+  "3904684",
+  "3904686",
+  "3904694",
+  "3904695",
+  "3904697",
+  "3904908",
+  "3904910"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

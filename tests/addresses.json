@@ -196,8 +196,12 @@
       "lat": 40.01647,
       "lng": -82.866665,
       "schools": {
-        "ES": ["Lincoln ES"],
-        "MS": ["South MS"]
+        "ES": [
+          "Lincoln ES"
+        ],
+        "MS": [
+          "South MS"
+        ]
       },
       "verified": false,
       "source": "Gahanna-Jefferson boundary locator layers (GJPS_Boundaries_26_27_WFL1 layers 4 and 5) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
@@ -211,24 +215,20 @@
       "lat": 39.961036,
       "lng": -82.993017,
       "schools": {
-        "ES": ["Ohio Elementary"],
-        "MS": ["Champion Middle"],
-        "HS": ["East High"]
+        "ES": [
+          "Ohio Elementary"
+        ],
+        "MS": [
+          "Champion Middle"
+        ],
+        "HS": [
+          "East High"
+        ]
       },
       "verified": false,
       "source": "Columbus City Schools School Finder layer (Boundary_School_View/FeatureServer/1) point query at the same coordinates, 2026-11-30. Not checked against the district's own address lookup.",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
       "note": "Columbus City Schools headquarters."
-    },
-    {
-      "id": "neighbor-licking-heights",
-      "district_id": "3904800",
-      "address": "6539 Summit Rd, Pataskala, OH 43062",
-      "lat": 39.995354,
-      "lng": -82.75201,
-      "verified": false,
-      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
-      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
     },
     {
       "id": "neighbor-big-walnut",
@@ -237,8 +237,15 @@
       "lat": 40.242921,
       "lng": -82.856853,
       "verified": false,
-      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
-      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+      "source": "District's own 2025-26 Elementary Boundary Map (Google My Maps, the same file the zones were converted from); the district has no independent lookup",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "schools": {
+        "ES": [
+          "Prairie Run ES"
+        ]
+      },
+      "edge": true,
+      "note": "About 8 m north of the Big Walnut / Prairie Run line on Cherry St, 2026-12-01 check."
     },
     {
       "id": "neighbor-johnstown-monroe",
@@ -1276,6 +1283,1299 @@
       "source": "TIGERweb School/MapServer/0 point query (federal boundary file, not a district lookup), 2026-11-30",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
       "note": "Stevenson Elementary. Columbus mailing address inside Grandview Heights City Schools; single-campus district, so no school expectations."
+    },
+    {
+      "id": "amanda-clearcreek-main-st-campus",
+      "district_id": "3904684",
+      "address": "328 E Main St, Amanda, OH 43102",
+      "lat": 39.648815,
+      "lng": -82.739158,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 district outline point containment (federal boundary file, not a district lookup); building is on the district's own website, 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Amanda-Clearcreek Elementary, Middle and High School building."
+    },
+    {
+      "id": "amanda-clearcreek-primary",
+      "district_id": "3904684",
+      "address": "414 N School St, Amanda, OH 43102",
+      "lat": 39.651558,
+      "lng": -82.741283,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 district outline point containment (federal boundary file, not a district lookup); building is on the district's own website, 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Amanda-Clearcreek Primary School."
+    },
+    {
+      "id": "berne-union-campus",
+      "district_id": "3904685",
+      "address": "506 N Main St, Sugar Grove, OH 43155",
+      "lat": 39.628874,
+      "lng": -82.548056,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 district outline point containment (federal boundary file, not a district lookup); building is on the district's own website, 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Berne Union school campus."
+    },
+    {
+      "id": "bloom-carroll-high-school",
+      "district_id": "3904686",
+      "address": "5240 Plum Rd, Carroll, OH 43112",
+      "lat": 39.791317,
+      "lng": -82.695361,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 district outline point containment (federal boundary file, not a district lookup); building is on the district's own website, 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Bloom-Carroll High School."
+    },
+    {
+      "id": "canal-winchester-education-center",
+      "district_id": "3904694",
+      "address": "100 Washington St, Canal Winchester, OH 43110",
+      "lat": 39.8409,
+      "lng": -82.80893,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 district outline point containment (federal boundary file, not a district lookup); building is on the district's own website, 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Canal Winchester Schools Education Center."
+    },
+    {
+      "id": "canal-winchester-middle-school",
+      "district_id": "3904694",
+      "address": "7155 Parkview Dr, Canal Winchester, OH 43110",
+      "lat": 39.832442,
+      "lng": -82.841536,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 district outline point containment (federal boundary file, not a district lookup); building is on the district's own website, 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Canal Winchester Middle School."
+    },
+    {
+      "id": "circleville-high-school",
+      "district_id": "3904376",
+      "address": "380 Clark Dr, Circleville, OH 43113",
+      "lat": 39.60711,
+      "lng": -82.927625,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Circleville High School campus."
+    },
+    {
+      "id": "circleville-middle-school",
+      "district_id": "3904376",
+      "address": "360 Clark Dr, Circleville, OH 43113",
+      "lat": 39.60713,
+      "lng": -82.927862,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Circleville Middle School campus."
+    },
+    {
+      "id": "circleville-downtown",
+      "district_id": "3904376",
+      "address": "150 S Court St, Circleville, OH 43113",
+      "lat": 39.601336,
+      "lng": -82.945278,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Downtown Circleville."
+    },
+    {
+      "id": "fairbanks-high-school",
+      "district_id": "3905032",
+      "address": "11158 State Route 38, Milford Center, OH 43045",
+      "lat": 40.162768,
+      "lng": -83.393077,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Fairbanks High/Middle School."
+    },
+    {
+      "id": "fairbanks-district-office",
+      "district_id": "3905032",
+      "address": "9681 State Route 38, Milford Center, OH 43045",
+      "lat": 40.14029,
+      "lng": -83.38615,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Fairbanks Local district office."
+    },
+    {
+      "id": "granville-elementary-school",
+      "district_id": "3904539",
+      "address": "310 N Granger St, Granville, OH 43023",
+      "lat": 40.070164,
+      "lng": -82.51448,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Granville Elementary School."
+    },
+    {
+      "id": "granville-broadway",
+      "district_id": "3904539",
+      "address": "128 E Broadway, Granville, OH 43023",
+      "lat": 40.067989,
+      "lng": -82.519346,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01"
+    },
+    {
+      "id": "hamilton-local-district-office",
+      "district_id": "3904695",
+      "address": "775 Rathmell Rd, Columbus, OH 43207",
+      "lat": 39.861725,
+      "lng": -82.983136,
+      "verified": false,
+      "source": "Point is inside the TIGERweb Unified School Districts outline for Hamilton Local (federal boundary file, not a district lookup); district office address from hamilton-local.k12.oh.us, 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Hamilton Local district office, on the Rathmell Road campus."
+    },
+    {
+      "id": "hamilton-local-high-school",
+      "district_id": "3904695",
+      "address": "1105 Rathmell Rd, Columbus, OH 43207",
+      "lat": 39.861326,
+      "lng": -82.97485,
+      "verified": false,
+      "source": "Point is inside the TIGERweb Unified School Districts outline for Hamilton Local (federal boundary file, not a district lookup); school address from hamilton-local.k12.oh.us/schools, 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Hamilton Township High School."
+    },
+    {
+      "id": "heath-high-school",
+      "district_id": "3904411",
+      "address": "300 Licking View Dr, Heath, OH 43056",
+      "lat": 40.02547,
+      "lng": -82.435278,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Heath High School and Middle School campus."
+    },
+    {
+      "id": "heath-stevenson",
+      "district_id": "3904411",
+      "address": "152 Cynthia St, Heath, OH 43056",
+      "lat": 40.03736,
+      "lng": -82.448979,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Stevenson Elementary (grades 3-5)."
+    },
+    {
+      "id": "jefferson-norwood-elementary",
+      "district_id": "3904825",
+      "address": "899 Norwood Dr, West Jefferson, OH 43162",
+      "lat": 39.940834,
+      "lng": -83.291712,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Norwood Elementary."
+    },
+    {
+      "id": "jefferson-district-office",
+      "district_id": "3904825",
+      "address": "906 W Main St, West Jefferson, OH 43162",
+      "lat": 39.943528,
+      "lng": -83.293941,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Jefferson Local district office."
+    },
+    {
+      "id": "johnstown-monroe-main-st",
+      "district_id": "3904798",
+      "address": "445 S Main St, Johnstown, OH 43031",
+      "lat": 40.146913,
+      "lng": -82.678277,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01"
+    },
+    {
+      "id": "johnstown-monroe-intermediate",
+      "district_id": "3904798",
+      "address": "85 W Douglas Ave, Johnstown, OH 43031",
+      "lat": 40.148032,
+      "lng": -82.681211,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Johnstown Intermediate School."
+    },
+    {
+      "id": "lakewood-high-school",
+      "district_id": "3904799",
+      "address": "9331 Lancers Rd, Hebron, OH 43025",
+      "lat": 39.959856,
+      "lng": -82.437665,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Lakewood High School campus."
+    },
+    {
+      "id": "lakewood-main-st",
+      "district_id": "3904799",
+      "address": "100 W Main St, Hebron, OH 43025",
+      "lat": 39.961562,
+      "lng": -82.492072,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01"
+    },
+    {
+      "id": "liberty-union-thurston-elementary",
+      "district_id": "3904688",
+      "address": "1000 S Main St, Baltimore, OH 43105",
+      "lat": 39.836723,
+      "lng": -82.605154,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 district outline point containment (federal boundary file, not a district lookup); building is on the district's own website, 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Liberty Union Elementary."
+    },
+    {
+      "id": "licking-heights-interior-broad-peak",
+      "district_id": "3904800",
+      "address": "90 Belz-Warner Blvd, Pataskala, OH 43068",
+      "lat": 39.991547,
+      "lng": -82.765914,
+      "schools": {
+        "ES": [
+          "Broad Peak ES"
+        ]
+      },
+      "verified": false,
+      "source": "Licking Heights Attendance Boundary Locator layer Lickingheights_Locator_WFL1/FeatureServer/1 queried by point at the same coordinates (district's own locator service; same layer the zone file is built from, so not an independent check)",
+      "geocoder": "U.S. Census Bureau geocoder (Public_AR_Current)",
+      "note": "Interior of the south (Broad Peak) zone, about 760 m from any zone line."
+    },
+    {
+      "id": "licking-heights-interior-lima-ridge",
+      "district_id": "3904800",
+      "address": "4315 Columbia Rd SW, Pataskala, OH 43062",
+      "lat": 40.011459,
+      "lng": -82.725617,
+      "schools": {
+        "ES": [
+          "Lima Ridge ES"
+        ]
+      },
+      "verified": false,
+      "source": "Licking Heights Attendance Boundary Locator layer Lickingheights_Locator_WFL1/FeatureServer/1 queried by point at the same coordinates (district's own locator service; same layer the zone file is built from, so not an independent check)",
+      "geocoder": "U.S. Census Bureau geocoder (Public_AR_Current)",
+      "note": "Interior of the new Lima Ridge zone."
+    },
+    {
+      "id": "licking-heights-interior-everest",
+      "district_id": "3904800",
+      "address": "7764 Jefferson Run, Blacklick, OH 43004",
+      "lat": 40.01095,
+      "lng": -82.786424,
+      "schools": {
+        "ES": [
+          "Everest ES"
+        ]
+      },
+      "verified": false,
+      "source": "Licking Heights Attendance Boundary Locator layer Lickingheights_Locator_WFL1/FeatureServer/1 queried by point at the same coordinates (district's own locator service; same layer the zone file is built from, so not an independent check)",
+      "geocoder": "U.S. Census Bureau geocoder (Public_AR_Current)",
+      "note": "Interior of the west (Everest) zone; Blacklick mailing city in Jefferson Township."
+    },
+    {
+      "id": "licking-heights-edge-broad-st-broad-peak",
+      "district_id": "3904800",
+      "address": "11069 Broad St SW, Pataskala, OH 43062",
+      "lat": 39.999394,
+      "lng": -82.697197,
+      "schools": {
+        "ES": [
+          "Broad Peak ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Licking Heights Attendance Boundary Locator layer Lickingheights_Locator_WFL1/FeatureServer/1 queried by point at the same coordinates (district's own locator service; same layer the zone file is built from, so not an independent check)",
+      "geocoder": "U.S. Census Bureau geocoder (Public_AR_Current)",
+      "note": "Same street as the next case, a few doors apart, on the Broad Peak side of the Broad Peak / Lima Ridge line (about 4 m from it)."
+    },
+    {
+      "id": "licking-heights-edge-broad-st-lima-ridge",
+      "district_id": "3904800",
+      "address": "11072 Broad St SW, Pataskala, OH 43062",
+      "lat": 39.999526,
+      "lng": -82.697117,
+      "schools": {
+        "ES": [
+          "Lima Ridge ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Licking Heights Attendance Boundary Locator layer Lickingheights_Locator_WFL1/FeatureServer/1 queried by point at the same coordinates (district's own locator service; same layer the zone file is built from, so not an independent check)",
+      "geocoder": "U.S. Census Bureau geocoder (Public_AR_Current)",
+      "note": "Across the Broad Peak / Lima Ridge line from 11069 Broad St SW (about 8 m from it)."
+    },
+    {
+      "id": "licking-valley-primary-intermediate-campus",
+      "district_id": "3904801",
+      "address": "1510 Licking Valley Rd NE, Newark, OH 43055",
+      "lat": 40.078654,
+      "lng": -82.275879,
+      "verified": false,
+      "source": "District outline only (U.S. Census TIGERweb); no zone data loaded, so no schools asserted.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Licking Valley Primary and Intermediate campus; Newark mailing address inside the district."
+    },
+    {
+      "id": "licking-valley-middle-school",
+      "district_id": "3904801",
+      "address": "1379 Licking Valley Rd NE, Newark, OH 43055",
+      "lat": 40.077263,
+      "lng": -82.290369,
+      "verified": false,
+      "source": "District outline only (U.S. Census TIGERweb); no zone data loaded, so no schools asserted.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Licking Valley Middle School site."
+    },
+    {
+      "id": "logan-elm-campus",
+      "district_id": "3904908",
+      "address": "9579 Tarlton Rd, Circleville, OH 43113",
+      "lat": 39.561876,
+      "lng": -82.851094,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Logan Elm PK-12 campus."
+    },
+    {
+      "id": "logan-elm-laurelville",
+      "district_id": "3904908",
+      "address": "16138 Pike St, Laurelville, OH 43135",
+      "lat": 39.471608,
+      "lng": -82.737749,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Laurelville (former elementary site); a Laurelville address inside Logan Elm."
+    },
+    {
+      "id": "london-middle-school",
+      "district_id": "3904425",
+      "address": "270 E Keny Blvd, London, OH 43140",
+      "lat": 39.905529,
+      "lng": -83.454011,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "London Middle School."
+    },
+    {
+      "id": "london-downtown",
+      "district_id": "3904425",
+      "address": "1 S Main St, London, OH 43140",
+      "lat": 39.886268,
+      "lng": -83.448584,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Downtown London."
+    },
+    {
+      "id": "madison-plains-elementary",
+      "district_id": "3904827",
+      "address": "47 Linson Rd, London, OH 43140",
+      "lat": 39.7894,
+      "lng": -83.475981,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Madison-Plains Elementary (London mailing address)."
+    },
+    {
+      "id": "madison-plains-district-office",
+      "district_id": "3904827",
+      "address": "55 Linson Rd, London, OH 43140",
+      "lat": 39.78941,
+      "lng": -83.476209,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Madison-Plains campus (London mailing address)."
+    },
+    {
+      "id": "madison-plains-junior-high",
+      "district_id": "3904827",
+      "address": "803 Linson Rd, London, OH 43140",
+      "lat": 39.790536,
+      "lng": -83.498628,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Madison-Plains Junior High."
+    },
+    {
+      "id": "north-union-elementary",
+      "district_id": "3905033",
+      "address": "420 Grove St, Richwood, OH 43344",
+      "lat": 40.434339,
+      "lng": -83.303252,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "North Union Elementary."
+    },
+    {
+      "id": "north-union-high-school",
+      "district_id": "3905033",
+      "address": "401 N Franklin St, Richwood, OH 43344",
+      "lat": 40.435877,
+      "lng": -83.296304,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "North Union High School."
+    },
+    {
+      "id": "northridge-campus",
+      "district_id": "3904803",
+      "address": "6097 Johnstown-Utica Rd, Johnstown, OH 43031",
+      "lat": 40.188256,
+      "lng": -82.610271,
+      "verified": false,
+      "source": "District outline only (U.S. Census TIGERweb); no zone data loaded, so no schools asserted.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Northridge unified campus (elementary, middle, high school, district office)."
+    },
+    {
+      "id": "northridge-alexandria",
+      "district_id": "3904803",
+      "address": "100 W Main St, Alexandria, OH 43001",
+      "lat": 40.089959,
+      "lng": -82.613991,
+      "verified": false,
+      "source": "District outline only (U.S. Census TIGERweb); no zone data loaded, so no schools asserted.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Alexandria village inside Northridge LSD."
+    },
+    {
+      "id": "olentangy-interior-lewis-center",
+      "district_id": "3904676",
+      "address": "1600 Franklin St, Lewis Center, OH, 43035",
+      "lat": 40.198298,
+      "lng": -83.00825,
+      "schools": {
+        "ES": [
+          "Arrowhead ES"
+        ],
+        "MS": [
+          "Shanahan MS"
+        ],
+        "HS": [
+          "Olentangy HS"
+        ]
+      },
+      "verified": false,
+      "source": "Point query of the district's own Woolpert-hosted locator layers (OLSD_Locator_WFL1/FeatureServer layers 2, 3, 4: Current Elementary/Middle/High 2026-27) at the same coordinates, 2026-12-01. This is the same service our zone data is built from, not an independent lookup; the district's public Find My School site (olentangy.gisllcmaps.com) has no queryable API, so the case is unverified.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Interior of Arrowhead ES / Shanahan MS / Olentangy HS."
+    },
+    {
+      "id": "olentangy-interior-galena",
+      "district_id": "3904676",
+      "address": "5600 Grand Oak Blvd, Galena, OH, 43021",
+      "lat": 40.184099,
+      "lng": -82.937579,
+      "schools": {
+        "ES": [
+          "Walnut Creek ES"
+        ],
+        "MS": [
+          "Berkshire MS"
+        ],
+        "HS": [
+          "Orange HS"
+        ]
+      },
+      "verified": false,
+      "source": "Point query of the district's own Woolpert-hosted locator layers (OLSD_Locator_WFL1/FeatureServer layers 2, 3, 4: Current Elementary/Middle/High 2026-27) at the same coordinates, 2026-12-01. This is the same service our zone data is built from, not an independent lookup; the district's public Find My School site (olentangy.gisllcmaps.com) has no queryable API, so the case is unverified.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Walnut Creek ES address; Berkshire MS but Orange HS (east side)."
+    },
+    {
+      "id": "olentangy-interior-powell",
+      "district_id": "3904676",
+      "address": "8715 Big Bear Ave, Powell, OH, 43065",
+      "lat": 40.162547,
+      "lng": -83.085544,
+      "schools": {
+        "ES": [
+          "Scioto Ridge ES"
+        ],
+        "MS": [
+          "Liberty MS"
+        ],
+        "HS": [
+          "Liberty HS"
+        ]
+      },
+      "verified": false,
+      "source": "Point query of the district's own Woolpert-hosted locator layers (OLSD_Locator_WFL1/FeatureServer layers 2, 3, 4: Current Elementary/Middle/High 2026-27) at the same coordinates, 2026-12-01. This is the same service our zone data is built from, not an independent lookup; the district's public Find My School site (olentangy.gisllcmaps.com) has no queryable API, so the case is unverified.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Scioto Ridge ES address; Liberty MS / Liberty HS."
+    },
+    {
+      "id": "olentangy-edge-columbus-pike",
+      "district_id": "3904676",
+      "address": "9151 Columbus Pike, Lewis Center, OH, 43035",
+      "lat": 40.157068,
+      "lng": -83.018442,
+      "schools": {
+        "ES": [
+          "Glen Oak ES"
+        ],
+        "MS": [
+          "Shanahan MS"
+        ],
+        "HS": [
+          "Olentangy HS"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Point query of the district's own Woolpert-hosted locator layers (OLSD_Locator_WFL1/FeatureServer layers 2, 3, 4: Current Elementary/Middle/High 2026-27) at the same coordinates, 2026-12-01. This is the same service our zone data is built from, not an independent lookup; the district's public Find My School site (olentangy.gisllcmaps.com) has no queryable API, so the case is unverified.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "About 19 m from a zone boundary in our data (Columbus Pike). Across the line, 21 E Powell Rd is Olentangy Meadows ES / Orange MS / Orange HS."
+    },
+    {
+      "id": "olentangy-edge-windrift",
+      "district_id": "3904676",
+      "address": "5698 Windrift Dr, Powell, OH, 43065",
+      "lat": 40.140024,
+      "lng": -83.097319,
+      "schools": {
+        "ES": [
+          "Tyler Run ES"
+        ],
+        "MS": [
+          "Liberty MS"
+        ],
+        "HS": [
+          "Liberty HS"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Point query of the district's own Woolpert-hosted locator layers (OLSD_Locator_WFL1/FeatureServer layers 2, 3, 4: Current Elementary/Middle/High 2026-27) at the same coordinates, 2026-12-01. This is the same service our zone data is built from, not an independent lookup; the district's public Find My School site (olentangy.gisllcmaps.com) has no queryable API, so the case is unverified.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "About 26 m from a zone boundary in our data; Trails End Dr just south is in Dublin City SD."
+    },
+    {
+      "id": "southwest-licking-etna-interior",
+      "district_id": "3904804",
+      "address": "256 Glen Crossing Dr, Pataskala, OH 43062",
+      "lat": 39.962336,
+      "lng": -82.703422,
+      "schools": {
+        "ES": [
+          "Etna Elementary"
+        ]
+      },
+      "verified": false,
+      "source": "Query of the 'Locator' layer (SWL_ProposedBnds_Locator_WFL1/FeatureServer/3, the layer the district's Attendance Boundary Locator at woolpertinc.maps.arcgis.com/apps/instant/lookup appid ff587fec... uses for lookups) at the same coordinates, field Opt1a, 2026-12-01. Same ArcGIS service as the zone file, so not an independent source.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Interior of Etna Elementary zone."
+    },
+    {
+      "id": "southwest-licking-kirkersville-interior",
+      "district_id": "3904804",
+      "address": "100 W Main St, Kirkersville, OH 43033",
+      "lat": 39.95916,
+      "lng": -82.59924,
+      "schools": {
+        "ES": [
+          "Kirkersville Elementary"
+        ]
+      },
+      "verified": false,
+      "source": "Query of the 'Locator' layer (SWL_ProposedBnds_Locator_WFL1/FeatureServer/3, the layer the district's Attendance Boundary Locator at woolpertinc.maps.arcgis.com/apps/instant/lookup appid ff587fec... uses for lookups) at the same coordinates, field Opt1a, 2026-12-01. Same ArcGIS service as the zone file, so not an independent source.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Interior of Kirkersville Elementary zone."
+    },
+    {
+      "id": "southwest-licking-south-fork-interior",
+      "district_id": "3904804",
+      "address": "111 Cosmos Ln SW, Pataskala, OH 43062",
+      "lat": 39.963066,
+      "lng": -82.640531,
+      "schools": {
+        "ES": [
+          "Pataskala-South Fork Elementary"
+        ]
+      },
+      "verified": false,
+      "source": "Query of the 'Locator' layer (SWL_ProposedBnds_Locator_WFL1/FeatureServer/3, the layer the district's Attendance Boundary Locator at woolpertinc.maps.arcgis.com/apps/instant/lookup appid ff587fec... uses for lookups) at the same coordinates, field Opt1a, 2026-12-01. Same ArcGIS service as the zone file, so not an independent source.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Interior of Pataskala-South Fork zone; the district's old (2023-24) layer put this home in Etna Elementary."
+    },
+    {
+      "id": "southwest-licking-edge-smoke-rd-etna",
+      "district_id": "3904804",
+      "address": "8552 Smoke Rd SW, Pataskala, OH 43062",
+      "lat": 39.962319,
+      "lng": -82.666269,
+      "schools": {
+        "ES": [
+          "Etna Elementary"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Query of the 'Locator' layer (SWL_ProposedBnds_Locator_WFL1/FeatureServer/3, the layer the district's Attendance Boundary Locator at woolpertinc.maps.arcgis.com/apps/instant/lookup appid ff587fec... uses for lookups) at the same coordinates, field Opt1a, 2026-12-01. Same ArcGIS service as the zone file, so not an independent source.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "About 46 m from the Etna / Pataskala-South Fork line; pair with the 8961 Smoke Rd SW case, 80 m north on the same road."
+    },
+    {
+      "id": "southwest-licking-edge-smoke-rd-south-fork",
+      "district_id": "3904804",
+      "address": "8961 Smoke Rd SW, Pataskala, OH 43062",
+      "lat": 39.96304,
+      "lng": -82.666312,
+      "schools": {
+        "ES": [
+          "Pataskala-South Fork Elementary"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Query of the 'Locator' layer (SWL_ProposedBnds_Locator_WFL1/FeatureServer/3, the layer the district's Attendance Boundary Locator at woolpertinc.maps.arcgis.com/apps/instant/lookup appid ff587fec... uses for lookups) at the same coordinates, field Opt1a, 2026-12-01. Same ArcGIS service as the zone file, so not an independent source.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "About 33 m from the Etna / Pataskala-South Fork line, opposite side from 8552 Smoke Rd SW."
+    },
+    {
+      "id": "teays-valley-walnut-elementary",
+      "district_id": "3904909",
+      "address": "7150 Ashville Fairfield Rd, Ashville, OH 43103",
+      "lat": 39.68958,
+      "lng": -82.889352,
+      "schools": {
+        "ES": [
+          "Walnut"
+        ],
+        "MS": [
+          "Teays Valley East"
+        ]
+      },
+      "verified": true,
+      "source": "Cropper GIS Teay_Valley/TVLSD_Query/MapServer/0 point query at the same coordinates (the layer behind croppermap.com/teays_valley_oh; fields ESFinalRec, MSFinalRec, as its Identify popup shows), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Interior; Walnut Elementary campus."
+    },
+    {
+      "id": "teays-valley-scioto-elementary",
+      "district_id": "3904909",
+      "address": "20 W Scioto St, Commercial Point, OH 43116",
+      "lat": 39.766314,
+      "lng": -83.063123,
+      "schools": {
+        "ES": [
+          "Scioto"
+        ],
+        "MS": [
+          "Teays Valley West"
+        ]
+      },
+      "verified": true,
+      "source": "Cropper GIS Teay_Valley/TVLSD_Query/MapServer/0 point query at the same coordinates (the layer behind croppermap.com/teays_valley_oh; fields ESFinalRec, MSFinalRec, as its Identify popup shows), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Interior; Scioto Elementary campus."
+    },
+    {
+      "id": "teays-valley-south-bloomfield-elementary",
+      "district_id": "3904909",
+      "address": "194 Dowler Dr, South Bloomfield, OH 43103",
+      "lat": 39.707627,
+      "lng": -82.993741,
+      "schools": {
+        "ES": [
+          "South Bloomfield"
+        ],
+        "MS": [
+          "Teays Valley East"
+        ]
+      },
+      "verified": true,
+      "source": "Cropper GIS Teay_Valley/TVLSD_Query/MapServer/0 point query at the same coordinates (the layer behind croppermap.com/teays_valley_oh; fields ESFinalRec, MSFinalRec, as its Identify popup shows), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "South Bloomfield Elementary campus."
+    },
+    {
+      "id": "teays-valley-edge-walnut-st-5030",
+      "district_id": "3904909",
+      "address": "5030 Walnut St N, Ashville, OH 43103",
+      "lat": 39.718649,
+      "lng": -82.98664,
+      "schools": {
+        "ES": [
+          "Ashville"
+        ],
+        "MS": [
+          "Teays Valley East"
+        ]
+      },
+      "edge": true,
+      "verified": true,
+      "source": "Cropper GIS Teay_Valley/TVLSD_Query/MapServer/0 point query at the same coordinates (the layer behind croppermap.com/teays_valley_oh; fields ESFinalRec, MSFinalRec, as its Identify popup shows), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "About 10 m from an elementary and middle school boundary; pairs with 5029 Walnut St N across the street, which has different ES and MS."
+    },
+    {
+      "id": "teays-valley-edge-walnut-st-5029",
+      "district_id": "3904909",
+      "address": "5029 Walnut St N, Ashville, OH 43103",
+      "lat": 39.718694,
+      "lng": -82.986786,
+      "schools": {
+        "ES": [
+          "South Bloomfield"
+        ],
+        "MS": [
+          "Teays Valley West"
+        ]
+      },
+      "edge": true,
+      "verified": true,
+      "source": "Cropper GIS Teay_Valley/TVLSD_Query/MapServer/0 point query at the same coordinates (the layer behind croppermap.com/teays_valley_oh; fields ESFinalRec, MSFinalRec, as its Identify popup shows), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Opposite side of Walnut St N from 5030 (about 10 m from the same boundary)."
+    },
+    {
+      "id": "teays-valley-edge-river-bend",
+      "district_id": "3904909",
+      "address": "5085 River Bend Dr, Ashville, OH 43103",
+      "lat": 39.715488,
+      "lng": -82.999578,
+      "schools": {
+        "ES": [
+          "South Bloomfield"
+        ],
+        "MS": [
+          "Teays Valley West"
+        ]
+      },
+      "edge": true,
+      "verified": true,
+      "source": "Cropper GIS Teay_Valley/TVLSD_Query/MapServer/0 point query at the same coordinates (the layer behind croppermap.com/teays_valley_oh; fields ESFinalRec, MSFinalRec, as its Identify popup shows), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "About 40 m from an elementary and middle school boundary (South Bloomfield ES / Teays Valley West MS)."
+    },
+    {
+      "id": "walnut-township-millersport-campus",
+      "district_id": "3904690",
+      "address": "11850 Lancaster St, Millersport, OH 43046",
+      "lat": 39.897086,
+      "lng": -82.534944,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 district outline point containment (federal boundary file, not a district lookup); building is on the district's own website, 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Walnut Township school campus (Millersport)."
+    },
+    {
+      "id": "westfall-elementary",
+      "district_id": "3904910",
+      "address": "9391 State Route 56, Williamsport, OH 43164",
+      "lat": 39.65856,
+      "lng": -83.124092,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Westfall Elementary School."
+    },
+    {
+      "id": "westfall-high-school",
+      "district_id": "3904910",
+      "address": "19463 Pherson Pike, Williamsport, OH 43164",
+      "lat": 39.655026,
+      "lng": -83.119957,
+      "verified": false,
+      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Westfall High School campus."
+    },
+    {
+      "id": "big-walnut-bwes",
+      "district_id": "3904674",
+      "address": "940 S Old 3C Hwy, Sunbury, OH 43074",
+      "lat": 40.231316,
+      "lng": -82.866078,
+      "schools": {
+        "ES": [
+          "Big Walnut ES"
+        ]
+      },
+      "verified": false,
+      "source": "District's own 2025-26 Elementary Boundary Map (Google My Maps, the same file the zones were converted from); the district has no independent lookup",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Big Walnut Elementary's own building."
+    },
+    {
+      "id": "big-walnut-hylen-souders",
+      "district_id": "3904674",
+      "address": "4121 Miller-Paul Rd, Galena, OH 43021",
+      "lat": 40.169016,
+      "lng": -82.826146,
+      "schools": {
+        "ES": [
+          "Hylen Souders ES"
+        ]
+      },
+      "verified": false,
+      "source": "District's own 2025-26 Elementary Boundary Map (Google My Maps, the same file the zones were converted from); the district has no independent lookup",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Hylen Souders Elementary's own building."
+    },
+    {
+      "id": "big-walnut-prairie-run",
+      "district_id": "3904674",
+      "address": "701 Kintner Pkwy, Sunbury, OH 43074",
+      "lat": 40.258168,
+      "lng": -82.872385,
+      "schools": {
+        "ES": [
+          "Prairie Run ES"
+        ]
+      },
+      "verified": false,
+      "source": "District's own 2025-26 Elementary Boundary Map (Google My Maps, the same file the zones were converted from); the district has no independent lookup",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Prairie Run Elementary's own building."
+    },
+    {
+      "id": "big-walnut-edge-vernon",
+      "district_id": "3904674",
+      "address": "34 Vernon St, Sunbury, OH 43074",
+      "lat": 40.24212,
+      "lng": -82.858297,
+      "schools": {
+        "ES": [
+          "Big Walnut ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "District's own 2025-26 Elementary Boundary Map (Google My Maps, the same file the zones were converted from); the district has no independent lookup",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "About 14 m from the Big Walnut / Prairie Run line (SR 37 / Cherry St corridor); district advises families near a line to call the central office."
+    },
+    {
+      "id": "jonathan-alder-monroe-elementary",
+      "district_id": "3904826",
+      "address": "5000 State Route 38 NW, London, OH 43140",
+      "lat": 40.009042,
+      "lng": -83.416762,
+      "schools": {
+        "ES": [
+          "Monroe ES"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 9234 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Monroe Elementary; London mailing address inside Jonathan Alder."
+    },
+    {
+      "id": "jonathan-alder-sr38-london",
+      "district_id": "3904826",
+      "address": "5200 State Route 38 NW, London, OH 43140",
+      "lat": 40.012404,
+      "lng": -83.41692,
+      "schools": {
+        "ES": [
+          "Monroe ES"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 9005 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "London mailing address in the southwest, well inside the Monroe zone."
+    },
+    {
+      "id": "jonathan-alder-aw-wilson",
+      "district_id": "3904826",
+      "address": "5800 A W Wilson Rd, Plain City, OH 43064",
+      "lat": 40.021874,
+      "lng": -83.312474,
+      "schools": {
+        "ES": [
+          "Monroe ES"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 4610 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Interior, south-central; Monroe zone."
+    },
+    {
+      "id": "jonathan-alder-price-hilliards",
+      "district_id": "3904826",
+      "address": "5500 Price-Hilliards Rd, Plain City, OH 43064",
+      "lat": 40.045615,
+      "lng": -83.321554,
+      "schools": {
+        "ES": [
+          "Monroe ES"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 2020 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Interior, about 2 km south of the Kilbury Huber boundary; Monroe zone."
+    },
+    {
+      "id": "jonathan-alder-main-st-100",
+      "district_id": "3904826",
+      "address": "100 W Main St, Plain City, OH 43064",
+      "lat": 40.10799,
+      "lng": -83.267089,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 3630 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Downtown Plain City; Plain City zone."
+    },
+    {
+      "id": "jonathan-alder-main-st-200",
+      "district_id": "3904826",
+      "address": "200 W Main St, Plain City, OH 43064",
+      "lat": 40.108076,
+      "lng": -83.268233,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 3628 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Downtown Plain City; Plain City zone."
+    },
+    {
+      "id": "jonathan-alder-pcg-rd-9500",
+      "district_id": "3904826",
+      "address": "9500 Plain City Georgesville Rd NE, Plain City, OH 43064",
+      "lat": 40.082789,
+      "lng": -83.253174,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 1185 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "East side of the district, north of the Amity Pike line; Plain City zone."
+    },
+    {
+      "id": "jonathan-alder-edge-amity-8800",
+      "district_id": "3904826",
+      "address": "8800 Amity Pike, Plain City, OH 43064",
+      "lat": 40.071321,
+      "lng": -83.245715,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 19 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "About 19 m from the traced line near the Darby Creek end; the line follows the creek here, the least certain stretch."
+    },
+    {
+      "id": "jonathan-alder-edge-amity-7285",
+      "district_id": "3904826",
+      "address": "7285 Amity Pike, Plain City, OH 43064",
+      "lat": 40.075525,
+      "lng": -83.272771,
+      "schools": {
+        "ES": [
+          "Monroe ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 7 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Boundary road: the line runs along Amity Pike, about 7 m from this geocoded point (south side, Monroe)."
+    },
+    {
+      "id": "jonathan-alder-edge-amity-7350",
+      "district_id": "3904826",
+      "address": "7350 Amity Pike, Plain City, OH 43064",
+      "lat": 40.075827,
+      "lng": -83.274977,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 6 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Opposite side of Amity Pike from 7285 (north side, Plain City); both are within a few metres of the traced line, so the geocoder's side matters."
+    },
+    {
+      "id": "jonathan-alder-edge-kilbury-5020",
+      "district_id": "3904826",
+      "address": "5020 Killbury-Huber Rd, Plain City, OH 43064",
+      "lat": 40.063656,
+      "lng": -83.316938,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 7 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "On the Kilbury Huber Rd boundary (north side, Plain City); about 7 m from the traced line."
+    },
+    {
+      "id": "jonathan-alder-edge-kaufman-4525",
+      "district_id": "3904826",
+      "address": "4525 Kaufman Rd, Plain City, OH 43064",
+      "lat": 40.076151,
+      "lng": -83.333376,
+      "schools": {
+        "ES": [
+          "Monroe ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 6 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "On the Kaufman Rd boundary stretch; about 6 m from the traced line (south side, Monroe)."
+    },
+    {
+      "id": "jonathan-alder-edge-guy-3200",
+      "district_id": "3904826",
+      "address": "3200 Guy Ave, Plain City, OH 43064",
+      "lat": 40.078221,
+      "lng": -83.351829,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 10 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "On the Guy Ave boundary stretch; about 10 m from the traced line (north side, Plain City)."
+    },
+    {
+      "id": "jonathan-alder-high-school",
+      "district_id": "3904826",
+      "address": "9200 US Route 42 S, Plain City, OH 43064",
+      "lat": 40.077048,
+      "lng": -83.286767,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 10 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Jonathan Alder High School, about 10 m from the traced line near Amity Pike and US 42."
+    },
+    {
+      "id": "newark-w-church-1513-clem-liberty",
+      "district_id": "3904445",
+      "address": "1513 W Church St, Newark, OH 43055",
+      "lat": 40.057799,
+      "lng": -82.450868,
+      "schools": {
+        "ES": [
+          "John Clem ES"
+        ],
+        "MS": [
+          "Liberty MS"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Newark City Schools \"Attendance by Street\" PDF (dated 07/29/26): W Church St 1500-1635 is Clem / Liberty. The traced polygons were not tuned to this address. Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "West-side Church St address; interior of John Clem / Liberty, about 46 m from the nearest zone line."
+    },
+    {
+      "id": "newark-w-main-1041-cherry-valley",
+      "district_id": "3904445",
+      "address": "1041 W Main St, Newark, OH 43055",
+      "lat": 40.048914,
+      "lng": -82.44154,
+      "schools": {
+        "ES": [
+          "Cherry Valley ES"
+        ],
+        "MS": [
+          "Wilson MS"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Newark City Schools \"Attendance by Street\" PDF (dated 07/29/26): W Main St 920-2135 is Cherry Valley / Wilson. Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Cherry Valley Elementary stands at 1040 W Main St; interior of its zone."
+    },
+    {
+      "id": "newark-e-main-88-ben-heritage",
+      "district_id": "3904445",
+      "address": "88 E Main St, Newark, OH 43055",
+      "lat": 40.058706,
+      "lng": -82.399237,
+      "schools": {
+        "ES": [
+          "Ben Franklin ES"
+        ],
+        "MS": [
+          "Heritage MS"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Newark City Schools \"Attendance by Street\" PDF (dated 07/29/26): E Main St 58-364 is Ben / Heritage. Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Downtown Newark, east of the Square."
+    },
+    {
+      "id": "newark-edge-w-main-178-ben-heritage",
+      "district_id": "3904445",
+      "address": "178 W Main St, Newark, OH 43055",
+      "lat": 40.056181,
+      "lng": -82.408783,
+      "schools": {
+        "ES": [
+          "Ben Franklin ES"
+        ],
+        "MS": [
+          "Heritage MS"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Newark City Schools \"Attendance by Street\" PDF (dated 07/29/26): W Main St 10-197 is Ben / Heritage (202-915 is McGuffey / Wilson). Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Edge pair with 211 W Main St: the 2026 street list splits W Main St between 197 and 202, and the traced zone line falls between these two addresses (27 m and 7 m from it). Geocoder interpolation can move either by a few tens of metres, so treat a failure here as \"check the address\" as well as \"check the data\"."
+    },
+    {
+      "id": "newark-edge-w-main-211-mcguffey-wilson",
+      "district_id": "3904445",
+      "address": "211 W Main St, Newark, OH 43055",
+      "lat": 40.055756,
+      "lng": -82.410655,
+      "schools": {
+        "ES": [
+          "McGuffey ES"
+        ],
+        "MS": [
+          "Wilson MS"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Newark City Schools \"Attendance by Street\" PDF (dated 07/29/26): W Main St 202-915 is McGuffey / Wilson (10-197 is Ben / Heritage). Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Other half of the W Main St edge pair with 178 W Main St, about 7 m from the zone line."
+    },
+    {
+      "id": "newark-legend-elementary-evans-blvd",
+      "district_id": "3904445",
+      "address": "1075 Evans Blvd, Newark, OH 43055",
+      "lat": 40.078471,
+      "lng": -82.441747,
+      "schools": {
+        "ES": [
+          "Legend ES"
+        ],
+        "MS": [
+          "Liberty MS"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Newark City Schools Elementary and Middle School Attendance Maps (PDF, Aug 2024): Legend Elementary stands at 1075 Evans Blvd (Liberty Middle is at 1055 Evans Blvd); Evans Blvd is not split in the 2026 street list. Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "School site inside its own zone; north-west Newark."
+    },
+    {
+      "id": "newark-carson-elementary-e-main",
+      "district_id": "3904445",
+      "address": "549 E Main St, Newark, OH 43055",
+      "lat": 40.059223,
+      "lng": -82.379139,
+      "schools": {
+        "ES": [
+          "Carson ES"
+        ],
+        "MS": [
+          "Heritage MS"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Newark City Schools \"Attendance by Street\" PDF (dated 07/29/26): E Main St 373-City limits is Carson / Heritage; Carson Elementary stands at 549 E Main St. Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "East-side school site inside its own zone."
+    },
+    {
+      "id": "newark-hillview-elementary-horns-hill",
+      "district_id": "3904445",
+      "address": "1927 Horns Hill Rd, Newark, OH 43055",
+      "lat": 40.106228,
+      "lng": -82.407261,
+      "schools": {
+        "ES": [
+          "Hillview ES"
+        ],
+        "MS": [
+          "Heritage MS"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Newark City Schools \"Attendance by Street\" PDF (dated 07/29/26): Horns Hill Rd 1502-3385 is Hillview / Heritage; Hillview Elementary stands at 1927 Horns Hill Rd. Not confirmed with the district's own lookup (none exists); expected answer is from the street list and the traced polygons agree.",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Northern Newark; geocoded point is about 7 m inside the Hillview zone edge, so a failure may just be the geocoder."
     }
   ]
 }

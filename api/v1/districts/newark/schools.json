@@ -1,0 +1,71 @@
+{
+ "district": {
+  "id": "3904445",
+  "slug": "newark",
+  "name": "Newark City School District"
+ },
+ "count": 10,
+ "schools": [
+  {
+   "name": "Ben Franklin ES",
+   "level": "ES",
+   "address": "533 Beacon Rd, Newark, OH 43055",
+   "url": null
+  },
+  {
+   "name": "Carson ES",
+   "level": "ES",
+   "address": "549 E Main St, Newark, OH 43055",
+   "url": null
+  },
+  {
+   "name": "Cherry Valley ES",
+   "level": "ES",
+   "address": "1040 W Main St, Newark, OH 43055",
+   "url": null
+  },
+  {
+   "name": "Hillview ES",
+   "level": "ES",
+   "address": "1927 Horns Hill Rd, Newark, OH 43055",
+   "url": null
+  },
+  {
+   "name": "John Clem ES",
+   "level": "ES",
+   "address": "475 Jefferson Rd, Newark, OH 43055",
+   "url": null
+  },
+  {
+   "name": "Legend ES",
+   "level": "ES",
+   "address": "1075 Evans Blvd, Newark, OH 43055",
+   "url": null
+  },
+  {
+   "name": "McGuffey ES",
+   "level": "ES",
+   "address": "130 Green Wave Dr, Newark, OH 43055",
+   "url": null
+  },
+  {
+   "name": "Heritage MS",
+   "level": "MS",
+   "address": "600 Arlington Ave, Newark, OH 43055",
+   "url": null
+  },
+  {
+   "name": "Liberty MS",
+   "level": "MS",
+   "address": "1055 Evans Blvd, Newark, OH 43055",
+   "url": null
+  },
+  {
+   "name": "Wilson MS",
+   "level": "MS",
+   "address": "805 W Church St, Newark, OH 43055",
+   "url": null
+  }
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

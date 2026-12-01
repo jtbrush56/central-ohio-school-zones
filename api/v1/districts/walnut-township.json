@@ -1,0 +1,30 @@
+{
+ "id": "3904690",
+ "slug": "walnut-township",
+ "name": "Walnut Township Local School District",
+ "short": "Walnut Township",
+ "county": "Fairfield",
+ "zone_type": "single-campus",
+ "levels": [],
+ "school_count": 0,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/walnut-township.json"
+ },
+ "note": "No attendance zones inside Walnut Township. Every home in the district attends the same two schools, both at 11850 Lancaster St. in Millersport: Millersport Elementary (K-5) and Millersport Jr/Sr High School (6-12).",
+ "note_html": "<b>No attendance zones inside Walnut Township.</b> Every home in the district attends the same two schools, both at 11850 Lancaster St. in Millersport: Millersport Elementary (K&ndash;5) and Millersport Jr/Sr High School (6&ndash;12).",
+ "source": {
+  "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+  "layer": "TIGERweb/School/MapServer/0"
+ },
+ "tolerance_m": 0,
+ "neighbors": [
+  "3904687",
+  "3904688",
+  "3904799",
+  "3904804"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}
