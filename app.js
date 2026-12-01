@@ -7,14 +7,42 @@ const getJSON = async u => { const r = await fetch(u); if(!r.ok) throw new Error
 // to separate zones from each other. Colors come from one categorical palette and are assigned
 // greedily so zones whose bounds touch avoid sharing a color.
 const LEVELS = [
-  {t:'HS', label:'HS',  name:'High schools',       on:true,  weight:4,   dash:null,       bs:'solid'},
-  {t:'MS', label:'MS',  name:'Middle schools',     on:false, weight:3,   dash:'10 6',     bs:'dashed'},
-  {t:'IN', label:'IN',  name:'Intermediate (grades 3-6)', on:false, weight:3, dash:'16 5 3 5', bs:'dashed'},
-  {t:'ES', label:'ES',  name:'Elementary schools', on:false, weight:3,   dash:'1 6',      bs:'dotted'},
-  {t:'PR', label:'PR',  name:'Primary (grades K-2)', on:false, weight:3, dash:'1 6',      bs:'dotted'},
-  {t:'K8', label:'K-8', name:'K-8 schools',        on:false, weight:3,   dash:'14 5 2 5', bs:'double'}
+  {t:'HS', label:'HS',  name:'High schools',       on:true,  weight:4,   dash:null,       bs:'solid', hatch:null},
+  {t:'MS', label:'MS',  name:'Middle schools',     on:false, weight:3,   dash:'10 6',     bs:'dashed', hatch:'slash'},
+  {t:'IN', label:'IN',  name:'Intermediate (grades 3-6)', on:false, weight:3, dash:'16 5 3 5', bs:'dashed', hatch:'back'},
+  {t:'ES', label:'ES',  name:'Elementary schools', on:false, weight:3,   dash:'1 6',      bs:'dotted', hatch:'dots'},
+  {t:'PR', label:'PR',  name:'Primary (grades K-2)', on:false, weight:3, dash:'1 6',      bs:'dotted', hatch:'horiz'},
+  {t:'K8', label:'K-8', name:'K-8 schools',        on:false, weight:3,   dash:'14 5 2 5', bs:'double', hatch:'cross'}
 ];
 const PALETTE = ['#e6194b','#3cb44b','#4363d8','#f58231','#911eb4','#00a0b0','#b8a100','#f032e6','#7a5230','#5c7c0e','#808000','#000075'];
+// Hatched fill is a second level cue: SVG <pattern> per (hatch, color), mirrored in CSS for sidebar swatches.
+const HATCH_SVG = {
+  slash:'<path d="M-2,2L2,-2M0,8L8,0M6,10L10,6"/>',
+  back:'<path d="M-2,6L2,10M0,0L8,8M6,-2L10,2"/>',
+  dots:'<circle cx="4" cy="4" r="1.5" stroke="none" fill="COLOR"/>',
+  horiz:'<path d="M0,4H8"/>',
+  cross:'<path d="M0,4H8M4,0V8"/>'
+};
+const HATCH_CSS = {
+  slash:'repeating-linear-gradient(45deg,var(--c) 0 2px,transparent 2px 5px)',
+  back:'repeating-linear-gradient(-45deg,var(--c) 0 2px,transparent 2px 5px)',
+  dots:'radial-gradient(var(--c) 1.4px,transparent 1.8px) 0 0/5px 5px',
+  horiz:'repeating-linear-gradient(0deg,var(--c) 0 2px,transparent 2px 5px)',
+  cross:'repeating-linear-gradient(0deg,var(--c) 0 1.5px,transparent 1.5px 5px),repeating-linear-gradient(90deg,var(--c) 0 1.5px,transparent 1.5px 5px)'
+};
+const patternSVG = (id, hatch, color) => '<pattern id="'+id+'" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="'+color+'" fill-opacity=".08"/><g stroke="'+color+'" stroke-width="1.4" fill="none">'+HATCH_SVG[hatch].replace(/COLOR/g,color)+'</g></pattern>';
+let hatchDefs = null; const hatchSeen = new Set();
+function hatchFill(hatch, color){
+  if(!hatch) return null;
+  if(!hatchDefs){
+    const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+    svg.setAttribute('width','0'); svg.setAttribute('height','0'); svg.style.cssText = 'position:absolute;pointer-events:none'; svg.setAttribute('aria-hidden','true');
+    hatchDefs = document.createElementNS('http://www.w3.org/2000/svg','defs'); svg.appendChild(hatchDefs); document.body.appendChild(svg);
+  }
+  const id = 'h-'+hatch+'-'+color.slice(1);
+  if(!hatchSeen.has(id)){ hatchSeen.add(id); const t = document.createElementNS('http://www.w3.org/2000/svg','g'); t.innerHTML = patternSVG(id, hatch, color); hatchDefs.appendChild(t.firstChild); }
+  return 'url(#'+id+')';
+}
 function pickColor(bounds, placed){
   const used = new Map();
   for(const p of placed) if(bounds.pad(0.02).intersects(p.bounds)) used.set(p.color, (used.get(p.color)||0)+1);
@@ -121,9 +149,9 @@ function group(name, items, build){
   groups.push(g); groupsEl.appendChild(sec);
   return mine;
 }
-function rowFor(label, color, on, bs){
+function rowFor(label, color, on, bs, hatch){
   const row = document.createElement('label'); row.className = 'row';
-  row.innerHTML = '<input type="checkbox"'+(on?' checked':'')+'><span class="sw" style="--c:'+color+(bs?';--bs:'+bs:'')+'"></span><span class="nm">'+esc(label)+'</span><button class="zoom" type="button" aria-label="Zoom to '+esc(label)+'">Zoom</button>';
+  row.innerHTML = '<input type="checkbox"'+(on?' checked':'')+'><span class="sw" '+(hatch?' data-h':'')+' style="--c:'+color+(bs?';--bs:'+bs:'')+(hatch?';--hatch:'+HATCH_CSS[hatch]:'')+'"></span><span class="nm">'+esc(label)+'</span><button class="zoom" type="button" aria-label="Zoom to '+esc(label)+'">Zoom</button>';
   return row;
 }
 function zoomTo(e){
@@ -172,10 +200,11 @@ if(zoned){
       const color = pickColor(layer.getBounds(), placed);
       placed.push({bounds: layer.getBounds(), color});
       layer.setStyle({color, weight: lv.weight, dashArray: lv.dash, lineCap: lv.bs === 'dotted' ? 'round' : 'butt', fillColor:color, fillOpacity:0.18});
+      const hf = hatchFill(lv.hatch, color); if(hf) layer.setStyle({fillColor:hf, fillOpacity:1});
       const site = p.school_url ? '<br><a href="'+esc(p.school_url)+'" target="_blank" rel="noopener">School website</a>' : '';
       layer.bindPopup('<b>'+esc(p.school)+'</b><br>'+esc(p.school_address)+site);
       layer.bindTooltip(p.school, {sticky:true, className:'zl'});
-      return wire({f, layer, lv, row: rowFor(p.school, color, lv.on, lv.bs)}, lv.on);
+      return wire({f, layer, lv, row: rowFor(p.school, color, lv.on, lv.bs, lv.hatch)}, lv.on);
     });
   }
   const all = L.featureGroup(entries.map(e => e.layer));
@@ -190,7 +219,11 @@ if(zoned){
     el.hidden = !shown.length;
     el.innerHTML = shown.map(lv => {
       const d = lv.dash ? ' stroke-dasharray="'+lv.dash+'"' : '';
-      return '<div><svg width="38" height="10" aria-hidden="true"><line x1="2" y1="5" x2="36" y2="5" stroke="currentColor" stroke-width="'+lv.weight+'"'+d+' stroke-linecap="'+(lv.bs==='dotted'?'round':'butt')+'"/></svg>'+esc(lv.name.replace(/ \(.*\)/,''))+'</div>';
+      const pid = 'lg-'+lv.t;
+      const defs = lv.hatch ? '<defs>'+patternSVG(pid, lv.hatch, 'currentColor')+'</defs>' : '';
+      const fill = lv.hatch ? 'url(#'+pid+')' : 'currentColor';
+      const fo = lv.hatch ? '1' : '.18';
+      return '<div><svg width="44" height="16" aria-hidden="true">'+defs+'<rect x="1.5" y="1.5" width="41" height="13" rx="2" fill="'+fill+'" fill-opacity="'+fo+'" stroke="currentColor" stroke-width="'+lv.weight+'"'+d+' stroke-linecap="'+(lv.bs==='dotted'?'round':'butt')+'"/></svg>'+esc(lv.name.replace(/ \(.*\)/,''))+'</div>';
     }).join('');
   };
   map.on('layeradd layerremove', drawLegend); drawLegend();
