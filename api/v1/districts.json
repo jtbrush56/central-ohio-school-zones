@@ -3,29 +3,33 @@
  "districts": [
   {
    "id": "3904684",
-   "slug": null,
+   "slug": "amanda-clearcreek",
    "name": "Amanda-Clearcreek Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Amanda-Clearcreek",
+   "county": "Fairfield",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/amanda-clearcreek.json"
+   }
   },
   {
    "id": "3904685",
-   "slug": null,
+   "slug": "berne-union",
    "name": "Berne Union Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Berne Union",
+   "county": "Fairfield",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/berne-union.json"
+   }
   },
   {
    "id": "3904362",
@@ -55,16 +59,18 @@
   },
   {
    "id": "3904686",
-   "slug": null,
+   "slug": "bloom-carroll",
    "name": "Bloom-Carroll Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Bloom-Carroll",
+   "county": "Fairfield",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/bloom-carroll.json"
+   }
   },
   {
    "id": "3904675",
@@ -81,29 +87,33 @@
   },
   {
    "id": "3904694",
-   "slug": null,
+   "slug": "canal-winchester",
    "name": "Canal Winchester Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Canal Winchester",
+   "county": "Franklin",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/canal-winchester.json"
+   }
   },
   {
    "id": "3904376",
-   "slug": null,
+   "slug": "circleville",
    "name": "Circleville City School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Circleville",
+   "county": "Pickaway",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/circleville.json"
+   }
   },
   {
    "id": "3904380",
@@ -165,16 +175,18 @@
   },
   {
    "id": "3905032",
-   "slug": null,
+   "slug": "fairbanks",
    "name": "Fairbanks Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Fairbanks",
+   "county": "Union",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/fairbanks.json"
+   }
   },
   {
    "id": "3904687",
@@ -226,16 +238,18 @@
   },
   {
    "id": "3904539",
-   "slug": null,
+   "slug": "granville",
    "name": "Granville Exempted Village School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Granville",
+   "county": "Licking",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/granville.json"
+   }
   },
   {
    "id": "3904697",
@@ -252,29 +266,33 @@
   },
   {
    "id": "3904695",
-   "slug": null,
+   "slug": "hamilton-local",
    "name": "Hamilton Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Hamilton Local",
+   "county": "Franklin",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/hamilton-local.json"
+   }
   },
   {
    "id": "3904411",
-   "slug": null,
+   "slug": "heath",
    "name": "Heath City School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Heath",
+   "county": "Licking",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/heath.json"
+   }
   },
   {
    "id": "3904701",
@@ -301,29 +319,33 @@
   },
   {
    "id": "3904825",
-   "slug": null,
+   "slug": "jefferson",
    "name": "Jefferson Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Jefferson",
+   "county": "Madison",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/jefferson.json"
+   }
   },
   {
    "id": "3904798",
-   "slug": null,
+   "slug": "johnstown-monroe",
    "name": "Johnstown-Monroe Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Johnstown-Monroe",
+   "county": "Licking",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/johnstown-monroe.json"
+   }
   },
   {
    "id": "3904826",
@@ -340,16 +362,18 @@
   },
   {
    "id": "3904799",
-   "slug": null,
+   "slug": "lakewood",
    "name": "Lakewood Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Lakewood",
+   "county": "Licking",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/lakewood.json"
+   }
   },
   {
    "id": "3904420",
@@ -366,81 +390,97 @@
   },
   {
    "id": "3904688",
-   "slug": null,
+   "slug": "liberty-union-thurston",
    "name": "Liberty Union-Thurston Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Liberty Union-Thurston",
+   "county": "Fairfield",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/liberty-union-thurston.json"
+   }
   },
   {
    "id": "3904800",
-   "slug": null,
+   "slug": "licking-heights",
    "name": "Licking Heights Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
-   "levels": [],
-   "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "short": "Licking Heights",
+   "county": "Licking",
+   "zone_type": "zoned",
+   "levels": [
+    "ES"
+   ],
+   "school_count": 3,
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/licking-heights.json",
+    "schools": "/api/v1/districts/licking-heights/schools.json",
+    "zones": "/api/v1/districts/licking-heights/zones.geojson"
+   }
   },
   {
    "id": "3904801",
-   "slug": null,
+   "slug": "licking-valley",
    "name": "Licking Valley Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Licking Valley",
+   "county": "Licking",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/licking-valley.json"
+   }
   },
   {
    "id": "3904908",
-   "slug": null,
+   "slug": "logan-elm",
    "name": "Logan Elm Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Logan Elm",
+   "county": "Pickaway",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/logan-elm.json"
+   }
   },
   {
    "id": "3904425",
-   "slug": null,
+   "slug": "london",
    "name": "London City School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "London",
+   "county": "Madison",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/london.json"
+   }
   },
   {
    "id": "3904827",
-   "slug": null,
+   "slug": "madison-plains",
    "name": "Madison-Plains Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Madison-Plains",
+   "county": "Madison",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/madison-plains.json"
+   }
   },
   {
    "id": "3904547",
@@ -498,42 +538,54 @@
   },
   {
    "id": "3905033",
-   "slug": null,
+   "slug": "north-union",
    "name": "North Union Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "North Union",
+   "county": "Union",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/north-union.json"
+   }
   },
   {
    "id": "3904803",
-   "slug": null,
+   "slug": "northridge",
    "name": "Northridge Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Northridge",
+   "county": "Licking",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/northridge.json"
+   }
   },
   {
    "id": "3904676",
-   "slug": null,
+   "slug": "olentangy",
    "name": "Olentangy Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
-   "levels": [],
-   "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "short": "Olentangy",
+   "county": "Delaware",
+   "zone_type": "zoned",
+   "levels": [
+    "ES",
+    "MS",
+    "HS"
+   ],
+   "school_count": 27,
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/olentangy.json",
+    "schools": "/api/v1/districts/olentangy/schools.json",
+    "zones": "/api/v1/districts/olentangy/zones.geojson"
+   }
   },
   {
    "id": "3904689",
@@ -598,29 +650,42 @@
   },
   {
    "id": "3904804",
-   "slug": null,
+   "slug": "southwest-licking",
    "name": "Southwest Licking Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
-   "levels": [],
-   "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "short": "Southwest Licking",
+   "county": "Licking",
+   "zone_type": "zoned",
+   "levels": [
+    "ES"
+   ],
+   "school_count": 3,
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/southwest-licking.json",
+    "schools": "/api/v1/districts/southwest-licking/schools.json",
+    "zones": "/api/v1/districts/southwest-licking/zones.geojson"
+   }
   },
   {
    "id": "3904909",
-   "slug": null,
+   "slug": "teays-valley",
    "name": "Teays Valley Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
-   "levels": [],
-   "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "short": "Teays Valley",
+   "county": "Pickaway",
+   "zone_type": "zoned",
+   "levels": [
+    "ES",
+    "MS"
+   ],
+   "school_count": 6,
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/teays-valley.json",
+    "schools": "/api/v1/districts/teays-valley/schools.json",
+    "zones": "/api/v1/districts/teays-valley/zones.geojson"
+   }
   },
   {
    "id": "3904493",
@@ -643,16 +708,18 @@
   },
   {
    "id": "3904690",
-   "slug": null,
+   "slug": "walnut-township",
    "name": "Walnut Township Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Walnut Township",
+   "county": "Fairfield",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/walnut-township.json"
+   }
   },
   {
    "id": "3904504",
@@ -677,16 +744,18 @@
   },
   {
    "id": "3904910",
-   "slug": null,
+   "slug": "westfall",
    "name": "Westfall Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
+   "short": "Westfall",
+   "county": "Pickaway",
+   "zone_type": "single-campus",
    "levels": [],
    "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/westfall.json"
+   }
   },
   {
    "id": "3904507",

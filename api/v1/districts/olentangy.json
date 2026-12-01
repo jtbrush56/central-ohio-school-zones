@@ -1,0 +1,39 @@
+{
+ "id": "3904676",
+ "slug": "olentangy",
+ "name": "Olentangy Local School District",
+ "short": "Olentangy",
+ "county": "Delaware",
+ "zone_type": "zoned",
+ "levels": [
+  "ES",
+  "MS",
+  "HS"
+ ],
+ "school_count": 27,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/olentangy.json",
+  "schools": "/api/v1/districts/olentangy/schools.json",
+  "zones": "/api/v1/districts/olentangy/zones.geojson"
+ },
+ "note": "Zones are the district's current 2026-27 boundaries. The district is redistricting for 2027-28 (new Deer Haven Elementary; Hyatts High School opens 2028-29) and plans to announce the new boundaries on December 10, 2026, so these zones will change. Confirm with the district before enrolling.",
+ "note_html": "Zones are the district's <b>current 2026-27</b> boundaries. The district is redistricting for 2027-28 (new Deer Haven Elementary; Hyatts High School opens 2028-29) and plans to announce the new boundaries on <b>December 10, 2026</b>, so these zones will change. Confirm with the district before enrolling.",
+ "source": {
+  "name": "Olentangy Local School District boundary locator (Woolpert-hosted ArcGIS Online, \"OLSD Locator\"; layers labeled Current Boundaries 2026-27)",
+  "url": "https://woolpertinc.maps.arcgis.com/apps/instant/lookup/index.html?appid=abeae43bd68848ceb051b4218723adbd",
+  "layer": "OLSD_Locator_WFL1/FeatureServer layers 2 (Current Elementary 2026-27), 3 (Current Middle 2026-27), 4 (Current High 2026-27); service edited 2026-10-15"
+ },
+ "tolerance_m": 2,
+ "neighbors": [
+  "3904380",
+  "3904387",
+  "3904504",
+  "3904513",
+  "3904674",
+  "3904675",
+  "3904702"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

@@ -1,0 +1,31 @@
+{
+ "id": "3904688",
+ "slug": "liberty-union-thurston",
+ "name": "Liberty Union-Thurston Local School District",
+ "short": "Liberty Union-Thurston",
+ "county": "Fairfield",
+ "zone_type": "single-campus",
+ "levels": [],
+ "school_count": 0,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/liberty-union-thurston.json"
+ },
+ "note": "No attendance zones inside Liberty Union-Thurston. Every home in the district attends the same schools, by grade, in Baltimore: Liberty Union Elementary (K-4), Middle School (5-8) and High School (9-12).",
+ "note_html": "<b>No attendance zones inside Liberty Union-Thurston.</b> Every home in the district attends the same schools, by grade, in Baltimore: Liberty Union Elementary (K&ndash;4), Middle School (5&ndash;8) and High School (9&ndash;12).",
+ "source": {
+  "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+  "layer": "TIGERweb/School/MapServer/0"
+ },
+ "tolerance_m": 0,
+ "neighbors": [
+  "3904686",
+  "3904687",
+  "3904689",
+  "3904690",
+  "3904804"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

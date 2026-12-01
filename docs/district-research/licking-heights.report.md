@@ -1,0 +1,10 @@
+# Licking Heights (3904800): A, zoned (elementary only)
+- Source: district Attendance Boundary Locator "for school years 2026/2027" (Woolpert-hosted; app https://woolpertinc.maps.arcgis.com/apps/instant/lookup/index.html?appid=685413ae6b7f4fabac2b8ffa4240bfe9, web map modified 2026-08-24). Layer https://services3.arcgis.com/KkgpUIloCxkczPwY/arcgis/rest/services/Lickingheights_Locator_WFL1/FeatureServer/1 ("Elementary School Boundaries", field Opt2b, 3 polygons; data last edited 2024-05-01 but the 2026-27 locator uses it).
+- Grades (lhschools.org directory): Broad Peak, Everest, Lima Ridge K-4; Summit Station Intermediate 5-6; Middle 7-8; High 9-12. Only ES zones exist; later grades are district-wide (said in note).
+- Files: licking-heights.entry.json, 3904800.geojson (3 schools, builds clean, no overlaps), licking-heights.cases.json (5 cases, 2 edge, all pass lib/geo.js).
+- Coverage: ES zones cover 99.7% of the outline (96.7 km2); 0.33 km2 of zone falls outside the outline.
+- NEEDS A CODE CHANGE: layer names are "Broad Peak Elementary (South)", "Everest Elementary (West)", "Lima Ridge Elementary (New)". The manifest cannot rename. The entry has `source.school_map` {raw: clean}; the pipeline ignores it today. Add in scripts/lib/normalize.js normalizeFeatures: `const school = (schoolMap && schoolMap[raw]) || raw;` (pass `schoolMap: part.school_map` from buildZones). The zones geojson in out/ already uses the clean names ("Broad Peak ES", "Everest ES", "Lima Ridge ES", matching the district's school-point layer). Alternative: accept the raw names and edit cases.
+- Cases are verified:false: the only point-queryable district service is the same layer (agrees at all 5 points). Census geocode is interpolated; edge pair 11069/11072 Broad St SW is 4 m / 8 m from the line.
+- No school address/url in the layer (empty strings).
+- Neighbors (touching outlines): 3904380, 3904696, 3904700, 3904798, 3904803, 3904804 (suggest, not done).
+- README Notes: "ES only (K-4), 2026-27 boundaries from the district's locator; intermediate, middle and high are district-wide"

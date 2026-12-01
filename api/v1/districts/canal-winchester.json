@@ -1,0 +1,31 @@
+{
+ "id": "3904694",
+ "slug": "canal-winchester",
+ "name": "Canal Winchester Local School District",
+ "short": "Canal Winchester",
+ "county": "Franklin",
+ "zone_type": "single-campus",
+ "levels": [],
+ "school_count": 0,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/canal-winchester.json"
+ },
+ "note": "No attendance zones inside Canal Winchester. Every home in the district attends the same schools, by grade: Indian Trail Elementary (preschool-2) and Winchester Trail Elementary (3-5) side by side on Gender Rd, Canal Winchester Middle School (6-8) and Canal Winchester High School (9-12). The district spans Franklin and Fairfield counties; a \"Canal Winchester\" mailing address does not guarantee the district.",
+ "note_html": "<b>No attendance zones inside Canal Winchester.</b> Every home in the district attends the same schools, by grade: Indian Trail Elementary (preschool&ndash;2) and Winchester Trail Elementary (3&ndash;5) side by side on Gender Rd, Canal Winchester Middle School (6&ndash;8) and Canal Winchester High School (9&ndash;12). The district spans Franklin and Fairfield counties; a \"Canal Winchester\" mailing address does not guarantee the district.",
+ "source": {
+  "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+  "layer": "TIGERweb/School/MapServer/0"
+ },
+ "tolerance_m": 0,
+ "neighbors": [
+  "3904380",
+  "3904686",
+  "3904689",
+  "3904697",
+  "3904909"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

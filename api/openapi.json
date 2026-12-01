@@ -96,7 +96,32 @@
         "columbus",
         "south-western",
         "grandview-heights",
-        "new-albany"
+        "new-albany",
+        "amanda-clearcreek",
+        "berne-union",
+        "bloom-carroll",
+        "canal-winchester",
+        "circleville",
+        "fairbanks",
+        "granville",
+        "hamilton-local",
+        "heath",
+        "jefferson",
+        "johnstown-monroe",
+        "lakewood",
+        "liberty-union-thurston",
+        "licking-heights",
+        "licking-valley",
+        "logan-elm",
+        "london",
+        "madison-plains",
+        "north-union",
+        "northridge",
+        "olentangy",
+        "southwest-licking",
+        "teays-valley",
+        "walnut-township",
+        "westfall"
        ]
       },
       "example": "westerville"
@@ -176,7 +201,11 @@
         "pickerington",
         "hilliard",
         "columbus",
-        "south-western"
+        "south-western",
+        "licking-heights",
+        "olentangy",
+        "southwest-licking",
+        "teays-valley"
        ]
       },
       "example": "westerville"
@@ -248,7 +277,11 @@
         "pickerington",
         "hilliard",
         "columbus",
-        "south-western"
+        "south-western",
+        "licking-heights",
+        "olentangy",
+        "southwest-licking",
+        "teays-valley"
        ]
       },
       "example": "westerville"

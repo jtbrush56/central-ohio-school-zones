@@ -1,0 +1,30 @@
+{
+ "id": "3904827",
+ "slug": "madison-plains",
+ "name": "Madison-Plains Local School District",
+ "short": "Madison-Plains",
+ "county": "Madison",
+ "zone_type": "single-campus",
+ "levels": [],
+ "school_count": 0,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/madison-plains.json"
+ },
+ "note": "No attendance zones inside Madison-Plains. Every home in the district attends the same schools, by grade: Madison-Plains Elementary (K-3), Intermediate (4-6), Junior High (7-8) and High School (9-12). A mailing address does not guarantee the district.",
+ "note_html": "<b>No attendance zones inside Madison-Plains.</b> Every home in the district attends the same schools, by grade: Madison-Plains Elementary (K&ndash;3), Intermediate (4&ndash;6), Junior High (7&ndash;8) and High School (9&ndash;12). A mailing address does not guarantee the district.",
+ "source": {
+  "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+  "layer": "TIGERweb/School/MapServer/0"
+ },
+ "tolerance_m": 0,
+ "neighbors": [
+  "3904425",
+  "3904480",
+  "3904825",
+  "3904910"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

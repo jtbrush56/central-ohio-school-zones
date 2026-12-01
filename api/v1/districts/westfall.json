@@ -1,0 +1,30 @@
+{
+ "id": "3904910",
+ "slug": "westfall",
+ "name": "Westfall Local School District",
+ "short": "Westfall",
+ "county": "Pickaway",
+ "zone_type": "single-campus",
+ "levels": [],
+ "school_count": 0,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/westfall.json"
+ },
+ "note": "No attendance zones inside Westfall. Every home in the district attends the same schools, by grade: Westfall Elementary (preschool-5), Westfall Middle School (6-8) and Westfall High School (9-12). A mailing address does not guarantee the district.",
+ "note_html": "<b>No attendance zones inside Westfall.</b> Every home in the district attends the same schools, by grade: Westfall Elementary (preschool&ndash;5), Westfall Middle School (6&ndash;8) and Westfall High School (9&ndash;12). A mailing address does not guarantee the district.",
+ "source": {
+  "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+  "layer": "TIGERweb/School/MapServer/0"
+ },
+ "tolerance_m": 0,
+ "neighbors": [
+  "3904376",
+  "3904480",
+  "3904827",
+  "3904909"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

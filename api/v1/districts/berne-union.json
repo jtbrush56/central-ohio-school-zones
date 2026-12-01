@@ -1,0 +1,29 @@
+{
+ "id": "3904685",
+ "slug": "berne-union",
+ "name": "Berne Union Local School District",
+ "short": "Berne Union",
+ "county": "Fairfield",
+ "zone_type": "single-campus",
+ "levels": [],
+ "school_count": 0,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/berne-union.json"
+ },
+ "note": "No attendance zones inside Berne Union. Every home in the district attends the same schools, by grade, in Sugar Grove: Berne Union Elementary (kindergarten-6) and Berne Union High School (7-12), plus a district preschool.",
+ "note_html": "<b>No attendance zones inside Berne Union.</b> Every home in the district attends the same schools, by grade, in Sugar Grove: Berne Union Elementary (kindergarten&ndash;6) and Berne Union High School (7&ndash;12), plus a district preschool.",
+ "source": {
+  "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+  "layer": "TIGERweb/School/MapServer/0"
+ },
+ "tolerance_m": 0,
+ "neighbors": [
+  "3904420",
+  "3904684",
+  "3904687"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

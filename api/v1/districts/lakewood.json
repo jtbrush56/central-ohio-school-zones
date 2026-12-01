@@ -1,0 +1,31 @@
+{
+ "id": "3904799",
+ "slug": "lakewood",
+ "name": "Lakewood Local School District",
+ "short": "Lakewood",
+ "county": "Licking",
+ "zone_type": "single-campus",
+ "levels": [],
+ "school_count": 0,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/lakewood.json"
+ },
+ "note": "No attendance zones inside Lakewood. Every home in the district attends the same schools, by grade, one building each: Lakewood Elementary (preschool-2), Jackson Intermediate (3-5), Lakewood Middle School (6-8) and Lakewood High School (9-12). A \"Hebron\" mailing address does not guarantee the district.",
+ "note_html": "<b>No attendance zones inside Lakewood.</b> Every home in the district attends the same schools, by grade, one building each: Lakewood Elementary (preschool&ndash;2), Jackson Intermediate (3&ndash;5), Lakewood Middle School (6&ndash;8) and Lakewood High School (9&ndash;12). A \"Hebron\" mailing address does not guarantee the district.",
+ "source": {
+  "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+  "layer": "TIGERweb/School/MapServer/0"
+ },
+ "tolerance_m": 0,
+ "neighbors": [
+  "3904411",
+  "3904539",
+  "3904690",
+  "3904801",
+  "3904804"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

@@ -1,0 +1,29 @@
+{
+ "id": "3904908",
+ "slug": "logan-elm",
+ "name": "Logan Elm Local School District",
+ "short": "Logan Elm",
+ "county": "Pickaway",
+ "zone_type": "single-campus",
+ "levels": [],
+ "school_count": 0,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/logan-elm.json"
+ },
+ "note": "No attendance zones inside Logan Elm. Every home in the district attends the same schools, by grade: Logan Elm Elementary, Logan Elm Middle School and Logan Elm High School, all in one PK-12 building on Tarlton Road that replaced the old Laurelville, Pickaway and Washington elementary schools. A mailing address does not guarantee the district.",
+ "note_html": "<b>No attendance zones inside Logan Elm.</b> Every home in the district attends the same schools, by grade: Logan Elm Elementary, Logan Elm Middle School and Logan Elm High School, all in one PK&ndash;12 building on Tarlton Road that replaced the old Laurelville, Pickaway and Washington elementary schools. A mailing address does not guarantee the district.",
+ "source": {
+  "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+  "layer": "TIGERweb/School/MapServer/0"
+ },
+ "tolerance_m": 0,
+ "neighbors": [
+  "3904376",
+  "3904684",
+  "3904909"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

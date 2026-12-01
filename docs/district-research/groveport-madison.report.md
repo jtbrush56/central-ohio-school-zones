@@ -1,0 +1,5 @@
+# Groveport Madison (3904697): decision C, no usable GIS (outline only)
+- Official site gocruisers.org. Elementary (Asbury, Dunloe, Glendening, Groveport, Madison, Sedalia; Lil' Cruiser preschool), Middle (Central, North, South), HS (Groveport Madison HS). Elementary and middle ARE zoned.
+- Only data: the district's "Street Directory", a 35-page PDF mapping street + number range + ZIP to elementary and middle school (https://www.gocruisers.org/fs/resource-manager/view/6c27785d-5669-4d83-869a-5ea606593e7d, text-extractable, ~970 lines). Contains special cases (WALK, "< 3334", Columbus City Schools addresses, house ranges). No polygons, no map, no ArcGIS layer found (arcgis.com searches empty). Enrollment page (/support-services/enrollment) notes the home school may be overflowed to another school when at capacity.
+- Needs human decision: could be used for address-based tests only (not polygons) or the lead could ask the district for GIS. I did NOT convert it to zones. Grade spans not stated on site (implied elem K-5/6, MS 7-8; unconfirmed).
+- No entry/cases written.

@@ -1,0 +1,31 @@
+{
+ "id": "3904684",
+ "slug": "amanda-clearcreek",
+ "name": "Amanda-Clearcreek Local School District",
+ "short": "Amanda-Clearcreek",
+ "county": "Fairfield",
+ "zone_type": "single-campus",
+ "levels": [],
+ "school_count": 0,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/amanda-clearcreek.json"
+ },
+ "note": "No attendance zones inside Amanda-Clearcreek. Every home in the district attends the same schools, by grade, on two sites in Amanda: Primary School (preschool-2) on N. School St., and the Elementary (3-5), Middle (6-8) and High School (9-12) at 328 E. Main St. The district also reaches into Pickaway, Madison and Hocking townships; confirm your address with the district.",
+ "note_html": "<b>No attendance zones inside Amanda-Clearcreek.</b> Every home in the district attends the same schools, by grade, on two sites in Amanda: Primary School (preschool&ndash;2) on N. School St., and the Elementary (3&ndash;5), Middle (6&ndash;8) and High School (9&ndash;12) at 328 E. Main St. The district also reaches into Pickaway, Madison and Hocking townships; confirm your address with the district.",
+ "source": {
+  "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+  "layer": "TIGERweb/School/MapServer/0"
+ },
+ "tolerance_m": 0,
+ "neighbors": [
+  "3904420",
+  "3904685",
+  "3904686",
+  "3904908",
+  "3904909"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

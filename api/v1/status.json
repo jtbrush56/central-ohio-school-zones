@@ -89,6 +89,181 @@
    "zone_type": "single-campus",
    "pulled": "2026-11-30",
    "last_checked": "2026-11-30"
+  },
+  {
+   "id": "3904684",
+   "slug": "amanda-clearcreek",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904685",
+   "slug": "berne-union",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904686",
+   "slug": "bloom-carroll",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904694",
+   "slug": "canal-winchester",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904376",
+   "slug": "circleville",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3905032",
+   "slug": "fairbanks",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904539",
+   "slug": "granville",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904695",
+   "slug": "hamilton-local",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904411",
+   "slug": "heath",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904825",
+   "slug": "jefferson",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904798",
+   "slug": "johnstown-monroe",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904799",
+   "slug": "lakewood",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904688",
+   "slug": "liberty-union-thurston",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904800",
+   "slug": "licking-heights",
+   "zone_type": "zoned",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904801",
+   "slug": "licking-valley",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904908",
+   "slug": "logan-elm",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904425",
+   "slug": "london",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904827",
+   "slug": "madison-plains",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3905033",
+   "slug": "north-union",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904803",
+   "slug": "northridge",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904676",
+   "slug": "olentangy",
+   "zone_type": "zoned",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904804",
+   "slug": "southwest-licking",
+   "zone_type": "zoned",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904909",
+   "slug": "teays-valley",
+   "zone_type": "zoned",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904690",
+   "slug": "walnut-township",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904910",
+   "slug": "westfall",
+   "zone_type": "single-campus",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
   }
  ]
 }

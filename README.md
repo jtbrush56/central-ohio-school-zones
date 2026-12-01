@@ -22,10 +22,16 @@ With no `?d=`, the page shows all 49 district outlines in Franklin, Delaware, Li
 | Hilliard | `hilliard` | zoned | PR, ES, IN, MS, HS from a 2023 test copy; check with the district |
 | Columbus | `columbus` | zoned | All levels, from the district's School Finder (edited July 2026) |
 | South-Western | `south-western` | zoned | ES and MS only, 2024-25 boundaries |
+| Olentangy | `olentangy` | zoned | ES, MS, HS from the district's locator (2026-27); 2027-28 boundaries are announced Dec 10, 2026, so re-pull then |
+| Teays Valley | `teays-valley` | zoned | ES and MS from the district's Cropper GIS map ("final recommendation" fields); confirm currency with the district |
+| Licking Heights | `licking-heights` | zoned | Elementary (K-4) only, 2026-27 locator; intermediate, middle and high are district-wide |
+| Southwest Licking | `southwest-licking` | zoned | Elementary (K-3) only, 2026-27 locator; later grades are district-wide |
 | Grandview Heights | `grandview-heights` | single-campus | No internal zones; every home attends the same schools |
 | New Albany-Plain | `new-albany` | single-campus | No internal zones; `new-albany.html` redirects to `?d=new-albany` |
 
-The remaining outlined districts show district lines only, and an address lookup says when zones aren't loaded yet. Each district's caveats are in its `note` in `data/sources.json` and shown in the app.
+Single-campus (one school per grade band, no internal zones; inferred from each district's school list, so confirm grade spans with the district): Amanda-Clearcreek, Berne Union, Bloom-Carroll, Canal Winchester, Circleville, Fairbanks, Granville, Hamilton, Heath, Jefferson, Johnstown-Monroe, Lakewood, Liberty Union-Thurston, Licking Valley, Logan Elm, London, Madison-Plains, North Union, Northridge, Walnut Township and Westfall.
+
+The remaining outlined districts (Bexley, Big Walnut, Buckeye Valley, Delaware, Fairfield Union, Groveport Madison, Jonathan Alder, Lancaster, Marysville, Newark, North Fork, Whitehall) have attendance zones but no public GIS layer, so they show district lines only, and an address lookup says when zones aren't loaded yet. Each district's caveats are in its `note` in `data/sources.json` and shown in the app.
 
 ## Data sources
 
@@ -43,10 +49,10 @@ Address lookup uses the U.S. Census Bureau geocoder (called via JSONP, since it 
 
 | Data | Publisher | Terms |
 | --- | --- | --- |
-| District zone boundaries (Westerville, South-Western) | Cropper GIS, for the districts | Published by the districts; no explicit license found. Contact the district for reuse beyond this site. |
+| District zone boundaries (Westerville, South-Western, Teays Valley) | Cropper GIS, for the districts | Published by the districts; no explicit license found. Contact the district for reuse beyond this site. |
 | District zone boundaries (Dublin, Upper Arlington) | City of Dublin, City of Upper Arlington (ArcGIS Online) | Published by the cities; no explicit license found. |
-| District zone boundaries (Reynoldsburg, Gahanna-Jefferson, Worthington, Pickerington, Hilliard, Columbus) | District or consultant-hosted ArcGIS Online layers | No explicit license found. Contact the publisher for reuse. |
-| District outlines, Grandview Heights, New Albany-Plain | U.S. Census Bureau TIGERweb | U.S. government work, public domain |
+| District zone boundaries (Reynoldsburg, Gahanna-Jefferson, Worthington, Pickerington, Hilliard, Columbus, Olentangy, Licking Heights, Southwest Licking) | District or consultant-hosted ArcGIS Online layers | No explicit license found. Contact the publisher for reuse. |
+| District outlines and single-campus districts | U.S. Census Bureau TIGERweb | U.S. government work, public domain |
 | Address search | U.S. Census Bureau geocoder; OpenStreetMap Nominatim | Census: public domain. Nominatim: [usage policy](https://operations.osmfoundation.org/policies/nominatim/), data © OpenStreetMap contributors (ODbL) |
 | Basemaps | OpenStreetMap; CARTO; Esri World Imagery | © OpenStreetMap contributors (ODbL); © CARTO; Imagery © Esri. Each used under its provider's terms |
 
