@@ -180,6 +180,20 @@ if(zoned){
   }
   const all = L.featureGroup(entries.map(e => e.layer));
   fit(all.getBounds());
+  // legend: line style per level, only for levels currently drawn on the map
+  const legend = L.control({position:'bottomright'});
+  legend.onAdd = () => { const d = L.DomUtil.create('div','legend'); d.setAttribute('aria-label','Line style by school level'); return d; };
+  legend.addTo(map);
+  const drawLegend = () => {
+    const shown = LEVELS.filter(lv => entries.some(e => e.lv === lv && map.hasLayer(e.layer)));
+    const el = legend.getContainer();
+    el.hidden = !shown.length;
+    el.innerHTML = shown.map(lv => {
+      const d = lv.dash ? ' stroke-dasharray="'+lv.dash+'"' : '';
+      return '<div><svg width="38" height="10" aria-hidden="true"><line x1="2" y1="5" x2="36" y2="5" stroke="currentColor" stroke-width="'+lv.weight+'"'+d+' stroke-linecap="'+(lv.bs==='dotted'?'round':'butt')+'"/></svg>'+esc(lv.name.replace(/ \(.*\)/,''))+'</div>';
+    }).join('');
+  };
+  map.on('layeradd layerremove', drawLegend); drawLegend();
   $('labels').addEventListener('change', ev => entries.forEach(e => ev.target.checked ? e.layer.bindTooltip(e.f.properties.school,{sticky:true,className:'zl'}) : e.layer.unbindTooltip()));
 } else if(region){
   const REGION_COLORS = ['#0b4f8a','#c1121f','#2a9d3a','#7b2cbf','#e76f51','#118ab2','#9c6644','#5c7c0e','#ef476f'];
