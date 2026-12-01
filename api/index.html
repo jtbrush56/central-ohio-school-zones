@@ -9,11 +9,40 @@
   body { margin: 0; }
   .site-bar { padding: 10px 16px; font: 14px/1.4 system-ui, sans-serif; border-bottom: 1px solid #ddd; }
   .site-bar a { color: #1a5fb4; }
+  .try { max-width: 1460px; margin: 0 auto; padding: 16px 20px 0; font: 14px/1.5 system-ui, sans-serif; box-sizing: border-box; }
+  .try h2 { margin: 0 0 4px; font-size: 20px; }
+  .try p { margin: 4px 0 10px; color: #444; }
+  .try form { display: flex; gap: 8px; flex-wrap: wrap; }
+  .try input { flex: 1 1 280px; min-width: 0; font: inherit; padding: 8px 10px; border: 1px solid #999; border-radius: 4px; }
+  .try button { font: inherit; padding: 8px 16px; border: 0; border-radius: 4px; background: #4990e2; color: #fff; cursor: pointer; }
+  .try button:disabled { opacity: .6; cursor: default; }
+  .try pre { margin: 10px 0 0; padding: 12px; background: #333; color: #eee; border-radius: 4px; overflow: auto; max-height: 360px; font-size: 12px; }
+  .try pre.err { background: #5a1d1d; }
 </style>
 </head>
 <body>
 <div class="site-bar"><a href="../">&larr; Back to the map</a> &middot; <a href="openapi.json">openapi.json</a></div>
+<section class="try">
+  <h2>Look up an address</h2>
+  <p>Runs in your browser with <code>lookup.js</code>: it geocodes the address, then checks it against the zone files below. Use it from your own page with <code>import { lookup } from '/api/lookup.js'</code>.</p>
+  <form id="f">
+    <input id="addr" type="text" autocomplete="off" placeholder="8235 Manitou Dr, Westerville, OH 43081" aria-label="Address">
+    <button id="go">Look up</button>
+  </form>
+  <pre id="out" hidden></pre>
+</section>
 <div id="swagger-ui"></div>
+<script type="module">
+  import { lookup } from './lookup.js';
+  const f = document.getElementById('f'), addr = document.getElementById('addr'), go = document.getElementById('go'), out = document.getElementById('out');
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    go.disabled = true; out.hidden = false; out.className = ''; out.textContent = 'Looking up...';
+    try { out.textContent = JSON.stringify(await lookup(addr.value), null, 1); }
+    catch (err) { out.className = 'err'; out.textContent = (err.code ? err.code + ': ' : '') + err.message; }
+    go.disabled = false;
+  });
+</script>
 <script src="swagger-ui/swagger-ui-bundle.js"></script>
 <script>
   SwaggerUIBundle({

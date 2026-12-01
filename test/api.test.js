@@ -47,7 +47,6 @@ test('OpenAPI paths each resolve to generated files', () => {
   const spec = get('api/openapi.json');
   assert.equal(spec.openapi, '3.1.0');
   for (const [path, item] of Object.entries(spec.paths)) {
-    if (path === '/lookup') continue; // dynamic; covered by test/lookup.test.js
     const params = item.get.parameters ?? [];
     const slugs = params.length ? params[0].schema.enum : [null];
     assert.ok(slugs.length, path);

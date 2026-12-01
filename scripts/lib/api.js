@@ -2,7 +2,7 @@
 // Pure with respect to the data: no timestamps, no network, so output is byte-identical until the data changes.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { lookupPoint, NEAR_BOUNDARY_M } from '../../lookup/handler.js';
+import { DISCLAIMER as LOOKUP_DISCLAIMER } from '../../lib/lookup.js';
 
 export const API_VERSION = '1.0.0';
 export const BASE = '/api/v1';
@@ -18,7 +18,7 @@ export const LEVELS = [
 ];
 const levelRank = c => { const i = LEVELS.findIndex(l => l[0] === c); return i < 0 ? LEVELS.length : i; };
 
-export const DISCLAIMER = 'Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district\'s own maps.';
+export const DISCLAIMER = LOOKUP_DISCLAIMER; // one text, shared with the lookup
 
 const json = v => JSON.stringify(v, null, 1) + '\n';
 const text = html => html ? html.replace(/<[^>]+>/g, '').replace(/&ndash;/g, '-').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim() : null;
@@ -112,7 +112,7 @@ export async function buildApi(root) {
     name: 'Central Ohio school zones API',
     version: API_VERSION,
     docs: '/api/',
-    lookup: `${BASE}/lookup`,
+    lookup: '/api/lookup.js',
     openapi: '/api/openapi.json',
     districts: `${BASE}/districts.json`,
     outlines: `${BASE}/outlines.geojson`,
@@ -121,11 +121,7 @@ export async function buildApi(root) {
     disclaimer: DISCLAIMER,
   }));
 
-  // Example response for /lookup: the real handler run on a point inside the first zoned district.
-  const exPt = [40.126644, -82.872935];
-  const exResult = await lookupPoint(exPt, async p => JSON.parse(out.get(`api/v1/${p}`)));
-  const lookupCfg = JSON.parse(read('lookup/config.json'));
-  out.set('api/openapi.json', json(buildSpec(manifest, details, { exResult, exPt, lookupBase: lookupCfg.public_base_url })));
+  out.set('api/openapi.json', json(buildSpec(manifest, details)));
   return out;
 }
 
@@ -134,7 +130,7 @@ const jsonOk = (description, schema, example) => ({ description, content: { 'app
 const geoOk = (description, example) => ({ description, content: { 'application/geo+json': { schema: ref('FeatureCollection'), ...(example ? { example } : {}) } } });
 const notFound = { description: 'No such file (unknown slug, or the district has no zones).' };
 
-function buildSpec(manifest, details, lk) {
+function buildSpec(manifest, details) {
   const slugs = manifest.districts.map(d => d.slug);
   const zonedSlugs = details.filter(x => x.zonesRaw).map(x => x.d.slug);
   const ex = details.find(x => x.zonesRaw);
@@ -158,7 +154,7 @@ function buildSpec(manifest, details, lk) {
         '',
         'This is a **static API**: every endpoint is a pre-built file served by GitHub Pages, so URLs end in `.json` or `.geojson`, there are no query parameters, and responses are served with `Access-Control-Allow-Origin: *`. Files are rebuilt with the boundary data (`make data`) and never change between releases.',
         '',
-        '`/lookup` is the one dynamic endpoint: give it an address or a latitude/longitude and it returns the district and schools. It is served by a separate small service (see "Lookup service" in the README), so it is available only where that service is deployed. Without it, download a district\'s `zones.geojson` and run a point-in-polygon test (see `lib/geo.js` in the repository).',
+        '**Lookup by address** has no endpoint, because a static site cannot run code per request. Instead the site serves a JavaScript module that does it in the visitor\'s browser: `import { lookup } from \'/api/lookup.js\'`, then `await lookup(\'8235 Manitou Dr, Westerville, OH 43081\')` or `await lookup({ lat, lng })`. It geocodes with the U.S. Census geocoder (falling back to OpenStreetMap Nominatim), loads the files below and returns the district, schools by level, and a `near_boundary` flag for points within 25 m of a boundary line. Use the form at the top of this page to try it. From a script, geocode yourself and run a point-in-polygon test on `zones.geojson` (see `lib/geo.js`).',
         '',
         `**${DISCLAIMER}**`,
         '',
@@ -169,7 +165,6 @@ function buildSpec(manifest, details, lk) {
     tags: [
       { name: 'Districts', description: 'District list and metadata' },
       { name: 'Schools and zones', description: 'Schools and attendance-zone geometry for zoned districts' },
-      { name: 'Lookup', description: 'Address or coordinates to district and schools (dynamic)' },
       { name: 'Meta', description: 'Index and data freshness' },
     ],
     paths: {
@@ -200,28 +195,6 @@ function buildSpec(manifest, details, lk) {
         tags: ['Districts'], operationId: 'getOutlines', summary: 'District outlines',
         description: 'Simplified district boundaries for all 49 districts (about 3 m tolerance). `district_id` is the NCES id.',
         responses: { 200: geoOk('Outlines') },
-      } },
-      '/lookup': { get: {
-        tags: ['Lookup'], operationId: 'lookup', summary: 'Find the district and schools for an address or point',
-        description: [
-          'Pass **either** `address` **or** both `lat` and `lng`. Addresses are geocoded server-side with the U.S. Census geocoder, falling back to OpenStreetMap Nominatim.',
-          '',
-          `\`near_boundary\` is true when the point is within ${NEAR_BOUNDARY_M} m of a district or zone line. Zones are simplified to about 2 m, so treat those results as uncertain. \`boundary_distance_m\` is the distance to the nearest line, and each school also carries its own distance.`,
-          '',
-          'A point outside the 49 covered districts is not an error: the response is 200 with `in_coverage: false`. Level keys in `schools` are the level codes; a level is absent when no zone of that level contains the point.',
-        ].join('\n'),
-        servers: [{ url: lk.lookupBase, description: 'Lookup service' }],
-        parameters: [
-          { name: 'address', in: 'query', required: false, description: `Street address, at most ${200} characters. Mutually exclusive with lat/lng.`, schema: { type: 'string', maxLength: 200 }, example: '8235 Manitou Dr, Westerville, OH 43081' },
-          { name: 'lat', in: 'query', required: false, description: 'Latitude, WGS84. Use with lng.', schema: { type: 'number', minimum: -90, maximum: 90 }, example: lk.exPt[0] },
-          { name: 'lng', in: 'query', required: false, description: 'Longitude, WGS84. Use with lat.', schema: { type: 'number', minimum: -180, maximum: 180 }, example: lk.exPt[1] },
-        ],
-        responses: {
-          200: jsonOk('Lookup result', ref('LookupResult'), { query: { lat: lk.exPt[0], lng: lk.exPt[1] }, geocode: null, ...lk.exResult, disclaimer: DISCLAIMER }),
-          400: { description: 'Missing, conflicting or invalid parameters.', content: { 'application/json': { schema: ref('Error') } } },
-          404: { description: '`address_not_found`: no geocoder matched the address.', content: { 'application/json': { schema: ref('Error') } } },
-          502: { description: '`geocoder_unavailable` or `data_unavailable`: an upstream service failed; try again.', content: { 'application/json': { schema: ref('Error') } } },
-        },
       } },
       '/status.json': { get: { tags: ['Meta'], operationId: 'getStatus', summary: 'Data freshness', description: 'When each source was last changed (`pulled`) and last re-checked (`last_checked`).', responses: { 200: jsonOk('Freshness', ref('Status')) } } },
     },
@@ -272,20 +245,6 @@ function buildSpec(manifest, details, lk) {
             } } },
           },
         },
-        Error: { type: 'object', required: ['error'], properties: { error: { type: 'object', required: ['code', 'message'], properties: { code: { type: 'string', example: 'bad_request' }, message: { type: 'string' } } } } },
-        LookupSchool: { type: 'object', required: ['name', 'boundary_distance_m'], properties: { name: { type: 'string' }, address: { type: ['string', 'null'] }, url: { type: ['string', 'null'] }, boundary_distance_m: { type: 'integer', description: 'Metres from the point to the edge of this school\'s zone' } } },
-        LookupResult: { type: 'object', required: ['query', 'in_coverage', 'district', 'schools', 'near_boundary', 'warnings', 'disclaimer'], properties: {
-          query: { type: 'object', description: 'The point used. With `address`, lat/lng are the geocoded location.', properties: { address: { type: 'string' }, lat: { type: 'number' }, lng: { type: 'number' } } },
-          geocode: { type: ['object', 'null'], description: 'Present only for address queries', properties: { label: { type: 'string', description: 'The address the geocoder matched' }, source: { type: 'string', enum: ['Census', 'OpenStreetMap'] } } },
-          in_coverage: { type: 'boolean' },
-          district: { oneOf: [{ type: 'null' }, { type: 'object', properties: { id: { type: 'string' }, slug: { type: ['string', 'null'] }, name: { type: 'string' }, zone_type: ref('ZoneType'), levels: { type: 'array', items: ref('Level') }, pulled: { type: 'string', format: 'date' }, last_checked: { type: 'string', format: 'date' }, note: { type: ['string', 'null'] } } }] },
-          other_districts: { type: 'array', items: { type: 'string' }, description: 'NCES ids of any other outline containing the point (normally empty)' },
-          schools: { type: 'object', description: 'Schools by level code', propertyNames: ref('Level'), additionalProperties: { type: 'array', items: ref('LookupSchool') } },
-          near_boundary: { type: 'boolean' },
-          boundary_distance_m: { type: ['integer', 'null'] },
-          warnings: { type: 'array', items: { type: 'string' } },
-          disclaimer: { type: 'string' },
-        } },
         Status: { type: 'object', properties: {
           outlines: { type: 'object', properties: { pulled: { type: 'string', format: 'date' }, last_checked: { type: 'string', format: 'date' }, source: { type: 'string' } } },
           oldest_last_checked: { type: 'string', format: 'date' },
