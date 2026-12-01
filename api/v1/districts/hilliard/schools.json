@@ -1,0 +1,131 @@
+{
+ "district": {
+  "id": "3904701",
+  "slug": "hilliard",
+  "name": "Hilliard City School District"
+ },
+ "count": 20,
+ "schools": [
+  {
+   "name": "Alton Darby Creek Campus, Alton Darby Building",
+   "level": "PR",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Britton-Norwich Learning Center, Britton Building",
+   "level": "PR",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Avery Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Beacon Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Brown Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Hilliard Crossing Elementary",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Hilliard Horizon Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Hoffman Trails Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "J. W. Reason Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Ridgewood Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Scioto Darby Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Washington Elementary School",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Hilliard Station Sixth Grade School",
+   "level": "IN",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Hilliard Tharp Sixth Grade School",
+   "level": "IN",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Hilliard Heritage Middle School",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Hilliard Memorial Middle School",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Hilliard Weaver Middle School",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Hilliard Bradley High School",
+   "level": "HS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Hilliard Darby High School",
+   "level": "HS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Hilliard Davidson High School",
+   "level": "HS",
+   "address": null,
+   "url": null
+  }
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

@@ -1,0 +1,137 @@
+{
+ "district": {
+  "id": "3904480",
+  "slug": "south-western",
+  "name": "South-Western City School District"
+ },
+ "count": 21,
+ "schools": [
+  {
+   "name": "Alton Hall ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Bolton Crossing ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Buckeye Woods ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Darby Woods ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Darbydale ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "East Franklin ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Finland ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Harmon ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Highland Park ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Monterey ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Prairie Lincoln ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Prairie Norton ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Richard Ave ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Sommer ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Stiles ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "West Franklin ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Beulah Park MS",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Finland MS",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Jackson MS",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Norton MS",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Pleasant View MS",
+   "level": "MS",
+   "address": null,
+   "url": null
+  }
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

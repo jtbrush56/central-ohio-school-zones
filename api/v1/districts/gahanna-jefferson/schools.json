@@ -1,0 +1,71 @@
+{
+ "district": {
+  "id": "3904696",
+  "slug": "gahanna-jefferson",
+  "name": "Gahanna-Jefferson City School District"
+ },
+ "count": 10,
+ "schools": [
+  {
+   "name": "Blacklick ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Chapelfield ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Goshen Lane ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "High Point ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Jefferson ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Lincoln ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Royal Manor ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "East MS",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "South MS",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "West MS",
+   "level": "MS",
+   "address": null,
+   "url": null
+  }
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

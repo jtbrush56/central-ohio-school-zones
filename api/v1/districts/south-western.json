@@ -1,0 +1,30 @@
+{
+ "id": "3904480",
+ "slug": "south-western",
+ "name": "South-Western City School District",
+ "short": "South-Western",
+ "county": "Franklin",
+ "zone_type": "zoned",
+ "levels": [
+  "ES",
+  "MS"
+ ],
+ "school_count": 21,
+ "pulled": "2026-11-30",
+ "last_checked": "2026-11-30",
+ "links": {
+  "self": "/api/v1/districts/south-western.json",
+  "schools": "/api/v1/districts/south-western/schools.json",
+  "zones": "/api/v1/districts/south-western/zones.geojson"
+ },
+ "note": "Elementary (K-4) and middle school (7-8) zones only, and they are the 2024-25 boundaries. The district's own map shows current zones, but only as images, so they could not be loaded. Intermediate (5-6) and high school zones are not loaded. Confirm assignments with the district's address lookup before relying on this.",
+ "note_html": "<b>Elementary (K-4) and middle school (7-8) zones only, and they are the 2024-25 boundaries.</b> The district's own map shows current zones, but only as images, so they could not be loaded. Intermediate (5-6) and high school zones are not loaded. Confirm assignments with the district's address lookup before relying on this.",
+ "source": {
+  "name": "South-Western City Schools zone map (Cropper GIS, planning-block query layer)",
+  "url": "https://www.croppermap.com/swcsohiov2/",
+  "layer": "SWCS_Query/MapServer/1 (SWCS_PBS planning blocks), fields ES2425 and MS2425; the district's current-year map is image tiles only"
+ },
+ "tolerance_m": 2,
+ "neighbors": [],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

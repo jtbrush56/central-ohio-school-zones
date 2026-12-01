@@ -1,0 +1,31 @@
+{
+ "id": "3904504",
+ "slug": "westerville",
+ "name": "Westerville City School District",
+ "short": "Westerville",
+ "county": "Franklin",
+ "zone_type": "zoned",
+ "levels": [
+  "ES",
+  "MS",
+  "HS"
+ ],
+ "school_count": 21,
+ "pulled": "2026-11-30",
+ "last_checked": "2026-11-30",
+ "links": {
+  "self": "/api/v1/districts/westerville.json",
+  "schools": "/api/v1/districts/westerville/schools.json",
+  "zones": "/api/v1/districts/westerville/zones.geojson"
+ },
+ "note": null,
+ "note_html": null,
+ "source": {
+  "name": "Westerville City Schools attendance areas (Cropper GIS)",
+  "url": "https://www.croppermap.com/westerville/",
+  "layer": "WSD_Query/MapServer/1 (Current Attendance Zones)"
+ },
+ "tolerance_m": 2,
+ "neighbors": [],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

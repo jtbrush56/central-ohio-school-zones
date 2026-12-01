@@ -1,0 +1,32 @@
+{
+ "id": "3904689",
+ "slug": "pickerington",
+ "name": "Pickerington Local School District",
+ "short": "Pickerington",
+ "county": "Fairfield",
+ "zone_type": "zoned",
+ "levels": [
+  "ES",
+  "IN",
+  "MS",
+  "HS"
+ ],
+ "school_count": 14,
+ "pulled": "2026-11-30",
+ "last_checked": "2026-11-30",
+ "links": {
+  "self": "/api/v1/districts/pickerington.json",
+  "schools": "/api/v1/districts/pickerington/schools.json",
+  "zones": "/api/v1/districts/pickerington/zones.geojson"
+ },
+ "note": "How Pickerington splits its grades: elementary is K-5, 6th grade goes to a middle school (listed here under Intermediate), 7th and 8th grade go to a junior high (listed here under Middle schools), and high school is 9-12. Zones are the 2025-26 boundaries from the district's locator; confirm 2026-27 assignments with the district.",
+ "note_html": "How Pickerington splits its grades: <b>elementary</b> is K-5, <b>6th grade</b> goes to a middle school (listed here under Intermediate), <b>7th and 8th grade</b> go to a junior high (listed here under Middle schools), and <b>high school</b> is 9-12. Zones are the 2025-26 boundaries from the district's locator; confirm 2026-27 assignments with the district.",
+ "source": {
+  "name": "Pickerington Local School District Attendance Boundaries locator (Woolpert-hosted ArcGIS Online, \"PLSD_UpdatedBoundaryLocator\")",
+  "url": "https://woolpertinc.maps.arcgis.com/apps/webappviewer/index.html?id=e20f874b4c444780bfdde5644e79fe9a",
+  "layer": "PLSD_UpdatedBoundaryLocator_WFL1/FeatureServer layers 5 (2025-26 elementary), 3 (2025-26 middle), 4 (junior high and high school); data edited 2025-08-16"
+ },
+ "tolerance_m": 2,
+ "neighbors": [],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

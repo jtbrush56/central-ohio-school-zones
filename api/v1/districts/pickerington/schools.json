@@ -1,0 +1,95 @@
+{
+ "district": {
+  "id": "3904689",
+  "slug": "pickerington",
+  "name": "Pickerington Local School District"
+ },
+ "count": 14,
+ "schools": [
+  {
+   "name": "Fairfield ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Heritage ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Pickerington ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Sycamore Creek ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Toll Gate ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Tussing ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Violet ES",
+   "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Diley Middle",
+   "level": "IN",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Harmon Middle",
+   "level": "IN",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Toll Gate Middle",
+   "level": "IN",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Lakeview Junior High",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Ridgeview Junior High",
+   "level": "MS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Pickerington High School Central",
+   "level": "HS",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Pickerington High School North",
+   "level": "HS",
+   "address": null,
+   "url": null
+  }
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

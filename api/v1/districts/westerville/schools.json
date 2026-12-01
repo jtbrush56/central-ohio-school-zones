@@ -1,0 +1,137 @@
+{
+ "district": {
+  "id": "3904504",
+  "slug": "westerville",
+  "name": "Westerville City School District"
+ },
+ "count": 21,
+ "schools": [
+  {
+   "name": "Alcott ES",
+   "level": "ES",
+   "address": "7117 Mount Royal Ave, 43082",
+   "url": "https://www.Alcott.westerville.k12.oh.us"
+  },
+  {
+   "name": "Annehurst ES",
+   "level": "ES",
+   "address": "925 W. Main St, 43081",
+   "url": "https://www.Annehurst.westerville.k12.oh.us"
+  },
+  {
+   "name": "Cherrington ES",
+   "level": "ES",
+   "address": "522 Cherrington Rd, 43081",
+   "url": "https://www.Cherrington.westerville.k12.oh.us/"
+  },
+  {
+   "name": "Fouse ES",
+   "level": "ES",
+   "address": "5800 S. Old 3C Highway, 43082",
+   "url": "https://www.fouse.westerville.k12.oh.us"
+  },
+  {
+   "name": "Frost ES",
+   "level": "ES",
+   "address": "270 N. Spring Rd, 43082",
+   "url": "https://www.frost.westerville.k12.oh.us"
+  },
+  {
+   "name": "Hawthorne ES",
+   "level": "ES",
+   "address": "5001 Far-View Dr, 43231",
+   "url": "https://www.hawthorne.westerville.k12.oh.us"
+  },
+  {
+   "name": "Huber Ridge ES",
+   "level": "ES",
+   "address": "5757 Buenos Aires Blvd, 43081",
+   "url": "https://www.huberridge.westerville.k12.oh.us"
+  },
+  {
+   "name": "Mark Twain ES",
+   "level": "ES",
+   "address": "799 E. Walnut St, 43081",
+   "url": "https://www.marktwain.westerville.k12.oh.us"
+  },
+  {
+   "name": "McVay ES",
+   "level": "ES",
+   "address": "270 S. Hempstead Rd, 43081",
+   "url": "https://www.mcvay.westerville.k12.oh.us"
+  },
+  {
+   "name": "Minerva France ES",
+   "level": "ES",
+   "address": "4990 Farview Rd, 43231",
+   "url": "https://www.minervafrance.westerville.k12.oh.us"
+  },
+  {
+   "name": "Pointview ES",
+   "level": "ES",
+   "address": "720 Pointview Dr, 43081",
+   "url": "https://www.pointview.westerville.k12.oh.us"
+  },
+  {
+   "name": "Whittier ES",
+   "level": "ES",
+   "address": "130 E. Walnut St, 43081",
+   "url": "https://www.whittier.westerville.k12.oh.us"
+  },
+  {
+   "name": "Wilder ES",
+   "level": "ES",
+   "address": "6375 Goldfinch Dr, 43081",
+   "url": "https://www.wilder.westerville.k12.oh.us/24/home"
+  },
+  {
+   "name": "Blendon MS",
+   "level": "MS",
+   "address": "223 S. Otterbein Ave, 43081",
+   "url": "https://www.blendon.westerville.k12.oh.us"
+  },
+  {
+   "name": "Genoa MS",
+   "level": "MS",
+   "address": "5948 Old 3C Highway, 43082",
+   "url": "https://www.genoa.westerville.k12.oh.us"
+  },
+  {
+   "name": "Heritage MS",
+   "level": "MS",
+   "address": "390 N. Spring Rd, 43082",
+   "url": "https://www.heritage.westerville.k12.oh.us"
+  },
+  {
+   "name": "Minerva Park MS",
+   "level": "MS",
+   "address": "5002 Farview Rd, 43231",
+   "url": "https://www.minervapark.westerville.k12.oh.us"
+  },
+  {
+   "name": "Walnut Springs MS",
+   "level": "MS",
+   "address": "888 E. Walnut St., 43081",
+   "url": "https://www.walnutsprings.westerville.k12.oh.us"
+  },
+  {
+   "name": "Central HS",
+   "level": "HS",
+   "address": "7118 Mount Royal Ave, 43082",
+   "url": "https://www.wchs.westerville.k12.oh.us"
+  },
+  {
+   "name": "North HS",
+   "level": "HS",
+   "address": "950 County Line Rd, 43081",
+   "url": "https://www.wnhs.westerville.k12.oh.us"
+  },
+  {
+   "name": "South HS",
+   "level": "HS",
+   "address": "303 S. Otterbein Ave, 43081",
+   "url": "https://www.wshs.westerville.k12.oh.us"
+  }
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

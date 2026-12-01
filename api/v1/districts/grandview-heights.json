@@ -1,0 +1,28 @@
+{
+ "id": "3904407",
+ "slug": "grandview-heights",
+ "name": "Grandview Heights City School District",
+ "short": "Grandview Heights",
+ "county": "Franklin",
+ "zone_type": "single-campus",
+ "levels": [],
+ "school_count": 0,
+ "pulled": "2026-11-30",
+ "last_checked": "2026-11-30",
+ "links": {
+  "self": "/api/v1/districts/grandview-heights.json"
+ },
+ "note": "No attendance zones inside Grandview Heights. Every home in the district attends the same schools, by grade: Stevenson Elementary (preschool-3), Larson Middle School (4-8) and Grandview Heights High School (9-12). A \"Columbus\" mailing address does not guarantee the district.",
+ "note_html": "<b>No attendance zones inside Grandview Heights.</b> Every home in the district attends the same schools, by grade: Stevenson Elementary (preschool&ndash;3), Larson Middle School (4&ndash;8) and Grandview Heights High School (9&ndash;12). A \"Columbus\" mailing address does not guarantee the district.",
+ "source": {
+  "name": "U.S. Census Bureau TIGERweb, Unified School Districts",
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer",
+  "layer": "TIGERweb/School/MapServer/0"
+ },
+ "tolerance_m": 0,
+ "neighbors": [
+  "3904380",
+  "3904493"
+ ],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

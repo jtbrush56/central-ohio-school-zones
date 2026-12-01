@@ -1,0 +1,723 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "Central Ohio school zones API",
+  "version": "1.0.0",
+  "description": "Read-only JSON and GeoJSON for the school attendance zones behind the [Central Ohio school zones map](/).\n\nThis is a **static API**: every endpoint is a pre-built file served by GitHub Pages, so URLs end in `.json` or `.geojson`, there are no query parameters, and responses are served with `Access-Control-Allow-Origin: *`. Files are rebuilt with the boundary data (`make data`) and never change between releases.\n\nThere is no address lookup endpoint. To find the school for a point, download `zones.geojson` for the district and run a point-in-polygon test (see `lib/geo.js` in the repository).\n\n**Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps.**\n\nZone boundaries come from each district's own or consultant-hosted ArcGIS layers; district outlines come from U.S. Census Bureau TIGERweb. Source and pull dates are in each district's detail file."
+ },
+ "servers": [
+  {
+   "url": "/api/v1",
+   "description": "This site"
+  }
+ ],
+ "tags": [
+  {
+   "name": "Districts",
+   "description": "District list and metadata"
+  },
+  {
+   "name": "Schools and zones",
+   "description": "Schools and attendance-zone geometry for zoned districts"
+  },
+  {
+   "name": "Meta",
+   "description": "Index and data freshness"
+  }
+ ],
+ "paths": {
+  "/index.json": {
+   "get": {
+    "tags": [
+     "Meta"
+    ],
+    "operationId": "getIndex",
+    "summary": "API index",
+    "responses": {
+     "200": {
+      "description": "Links and level codes",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Index"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/districts.json": {
+   "get": {
+    "tags": [
+     "Districts"
+    ],
+    "operationId": "listDistricts",
+    "summary": "List all districts",
+    "description": "All 49 outlined districts. Districts without loaded zones have `zone_type: \"outline-only\"` and a null `slug`.",
+    "responses": {
+     "200": {
+      "description": "District list",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/DistrictList"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/districts/{slug}.json": {
+   "get": {
+    "tags": [
+     "Districts"
+    ],
+    "operationId": "getDistrict",
+    "summary": "One district",
+    "parameters": [
+     {
+      "name": "slug",
+      "in": "path",
+      "required": true,
+      "description": "District slug, the same one used by `?d=` in the map. Only the districts listed in `/districts.json` with a slug have detail files.",
+      "schema": {
+       "type": "string",
+       "enum": [
+        "westerville",
+        "dublin",
+        "upper-arlington",
+        "reynoldsburg",
+        "gahanna-jefferson",
+        "worthington",
+        "pickerington",
+        "hilliard",
+        "columbus",
+        "south-western",
+        "grandview-heights",
+        "new-albany"
+       ]
+      },
+      "example": "westerville"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "District detail",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/DistrictDetail"
+        },
+        "example": {
+         "id": "3904504",
+         "slug": "westerville",
+         "name": "Westerville City School District",
+         "short": "Westerville",
+         "county": "Franklin",
+         "zone_type": "zoned",
+         "levels": [
+          "ES",
+          "MS",
+          "HS"
+         ],
+         "school_count": 21,
+         "pulled": "2026-11-30",
+         "last_checked": "2026-11-30",
+         "links": {
+          "self": "/api/v1/districts/westerville.json",
+          "schools": "/api/v1/districts/westerville/schools.json",
+          "zones": "/api/v1/districts/westerville/zones.geojson"
+         },
+         "note": null,
+         "note_html": null,
+         "source": {
+          "name": "Westerville City Schools attendance areas (Cropper GIS)",
+          "url": "https://www.croppermap.com/westerville/",
+          "layer": "WSD_Query/MapServer/1 (Current Attendance Zones)"
+         },
+         "tolerance_m": 2,
+         "neighbors": [],
+         "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No such file (unknown slug, or the district has no zones)."
+     }
+    }
+   }
+  },
+  "/districts/{slug}/schools.json": {
+   "get": {
+    "tags": [
+     "Schools and zones"
+    ],
+    "operationId": "listSchools",
+    "summary": "Schools with an attendance zone",
+    "description": "Only zoned districts have this file. Single-campus districts (see `zone_type`) have no zones; read their `note` instead.",
+    "parameters": [
+     {
+      "name": "slug",
+      "in": "path",
+      "required": true,
+      "description": "District slug, the same one used by `?d=` in the map. Only the districts listed in `/districts.json` with a slug have detail files.",
+      "schema": {
+       "type": "string",
+       "enum": [
+        "westerville",
+        "dublin",
+        "upper-arlington",
+        "reynoldsburg",
+        "gahanna-jefferson",
+        "worthington",
+        "pickerington",
+        "hilliard",
+        "columbus",
+        "south-western"
+       ]
+      },
+      "example": "westerville"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Schools, ordered by level then name",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/SchoolList"
+        },
+        "example": {
+         "district": {
+          "id": "3904504",
+          "slug": "westerville",
+          "name": "Westerville City School District"
+         },
+         "count": 21,
+         "schools": [
+          {
+           "name": "Alcott ES",
+           "level": "ES",
+           "address": "7117 Mount Royal Ave, 43082",
+           "url": "https://www.Alcott.westerville.k12.oh.us"
+          },
+          {
+           "name": "Annehurst ES",
+           "level": "ES",
+           "address": "925 W. Main St, 43081",
+           "url": "https://www.Annehurst.westerville.k12.oh.us"
+          }
+         ],
+         "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No such file (unknown slug, or the district has no zones)."
+     }
+    }
+   }
+  },
+  "/districts/{slug}/zones.geojson": {
+   "get": {
+    "tags": [
+     "Schools and zones"
+    ],
+    "operationId": "getZones",
+    "summary": "Attendance-zone polygons",
+    "description": "FeatureCollection with one Polygon or MultiPolygon feature per school. Coordinates are `[lng, lat]` in WGS84. The example shows one feature cut down to a few vertices.",
+    "parameters": [
+     {
+      "name": "slug",
+      "in": "path",
+      "required": true,
+      "description": "District slug, the same one used by `?d=` in the map. Only the districts listed in `/districts.json` with a slug have detail files.",
+      "schema": {
+       "type": "string",
+       "enum": [
+        "westerville",
+        "dublin",
+        "upper-arlington",
+        "reynoldsburg",
+        "gahanna-jefferson",
+        "worthington",
+        "pickerington",
+        "hilliard",
+        "columbus",
+        "south-western"
+       ]
+      },
+      "example": "westerville"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Zones",
+      "content": {
+       "application/geo+json": {
+        "schema": {
+         "$ref": "#/components/schemas/FeatureCollection"
+        },
+        "example": {
+         "type": "FeatureCollection",
+         "features": [
+          {
+           "type": "Feature",
+           "properties": {
+            "district_id": "3904504",
+            "level": "ES",
+            "school": "Alcott ES",
+            "school_address": "7117 Mount Royal Ave, 43082",
+            "school_url": "https://www.Alcott.westerville.k12.oh.us"
+           },
+           "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+             [
+              [
+               -82.93392,
+               40.09474
+              ],
+              [
+               -82.93371,
+               40.09486
+              ],
+              [
+               -82.93362,
+               40.09601
+              ],
+              [
+               -82.93529,
+               40.09607
+              ],
+              [
+               -82.93392,
+               40.09474
+              ]
+             ]
+            ]
+           }
+          }
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No such file (unknown slug, or the district has no zones)."
+     }
+    }
+   }
+  },
+  "/outlines.geojson": {
+   "get": {
+    "tags": [
+     "Districts"
+    ],
+    "operationId": "getOutlines",
+    "summary": "District outlines",
+    "description": "Simplified district boundaries for all 49 districts (about 3 m tolerance). `district_id` is the NCES id.",
+    "responses": {
+     "200": {
+      "description": "Outlines",
+      "content": {
+       "application/geo+json": {
+        "schema": {
+         "$ref": "#/components/schemas/FeatureCollection"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/status.json": {
+   "get": {
+    "tags": [
+     "Meta"
+    ],
+    "operationId": "getStatus",
+    "summary": "Data freshness",
+    "description": "When each source was last changed (`pulled`) and last re-checked (`last_checked`).",
+    "responses": {
+     "200": {
+      "description": "Freshness",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Status"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "Level": {
+    "type": "string",
+    "enum": [
+     "PR",
+     "ES",
+     "K8",
+     "IN",
+     "MS",
+     "HS"
+    ],
+    "description": "`PR` Primary (early grades, where a district splits elementary); `ES` Elementary; `K8` Kindergarten through grade 8; `IN` Intermediate (for example grade 6); `MS` Middle school; `HS` High school"
+   },
+   "ZoneType": {
+    "type": "string",
+    "enum": [
+     "zoned",
+     "single-campus",
+     "outline-only"
+    ],
+    "description": "`zoned`: attendance zones loaded. `single-campus`: no internal zones, every home attends the same schools. `outline-only`: only the district outline is loaded."
+   },
+   "DistrictSummary": {
+    "type": "object",
+    "required": [
+     "id",
+     "slug",
+     "name",
+     "zone_type",
+     "levels",
+     "school_count",
+     "links"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "NCES district id",
+      "example": "3904504"
+     },
+     "slug": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "example": "westerville"
+     },
+     "name": {
+      "type": "string",
+      "example": "Westerville City School District"
+     },
+     "short": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "example": "Westerville"
+     },
+     "county": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "example": "Franklin"
+     },
+     "zone_type": {
+      "$ref": "#/components/schemas/ZoneType"
+     },
+     "levels": {
+      "type": "array",
+      "items": {
+       "$ref": "#/components/schemas/Level"
+      },
+      "description": "Levels that have zones loaded"
+     },
+     "school_count": {
+      "type": "integer"
+     },
+     "pulled": {
+      "type": "string",
+      "format": "date",
+      "description": "When the data last changed"
+     },
+     "last_checked": {
+      "type": "string",
+      "format": "date",
+      "description": "When the source was last re-pulled and found sound"
+     },
+     "links": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "string"
+      }
+     }
+    }
+   },
+   "DistrictDetail": {
+    "allOf": [
+     {
+      "$ref": "#/components/schemas/DistrictSummary"
+     },
+     {
+      "type": "object",
+      "properties": {
+       "note": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "Caveats for this district, plain text"
+       },
+       "note_html": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "Same note with the HTML the map shows"
+       },
+       "source": {
+        "type": "object",
+        "properties": {
+         "name": {
+          "type": "string"
+         },
+         "url": {
+          "type": "string"
+         },
+         "layer": {
+          "type": "string"
+         }
+        }
+       },
+       "tolerance_m": {
+        "type": "number",
+        "description": "Simplification tolerance in metres"
+       },
+       "neighbors": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        },
+        "description": "NCES ids of neighboring districts"
+       },
+       "disclaimer": {
+        "type": "string"
+       }
+      }
+     }
+    ]
+   },
+   "DistrictList": {
+    "type": "object",
+    "properties": {
+     "count": {
+      "type": "integer"
+     },
+     "districts": {
+      "type": "array",
+      "items": {
+       "$ref": "#/components/schemas/DistrictSummary"
+      }
+     },
+     "disclaimer": {
+      "type": "string"
+     }
+    }
+   },
+   "School": {
+    "type": "object",
+    "required": [
+     "name",
+     "level"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "level": {
+      "$ref": "#/components/schemas/Level"
+     },
+     "address": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "url": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    }
+   },
+   "SchoolList": {
+    "type": "object",
+    "properties": {
+     "district": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "slug": {
+        "type": "string"
+       },
+       "name": {
+        "type": "string"
+       }
+      }
+     },
+     "count": {
+      "type": "integer"
+     },
+     "schools": {
+      "type": "array",
+      "items": {
+       "$ref": "#/components/schemas/School"
+      }
+     },
+     "disclaimer": {
+      "type": "string"
+     }
+    }
+   },
+   "FeatureCollection": {
+    "type": "object",
+    "required": [
+     "type",
+     "features"
+    ],
+    "properties": {
+     "type": {
+      "const": "FeatureCollection"
+     },
+     "features": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "type",
+        "properties",
+        "geometry"
+       ],
+       "properties": {
+        "type": {
+         "const": "Feature"
+        },
+        "properties": {
+         "type": "object",
+         "description": "Zones: `district_id`, `level`, `school`, `school_address`, `school_url`. Outlines: `district_id`, `name`."
+        },
+        "geometry": {
+         "type": "object",
+         "required": [
+          "type",
+          "coordinates"
+         ],
+         "properties": {
+          "type": {
+           "enum": [
+            "Polygon",
+            "MultiPolygon"
+           ]
+          },
+          "coordinates": {
+           "type": "array"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "Status": {
+    "type": "object",
+    "properties": {
+     "outlines": {
+      "type": "object",
+      "properties": {
+       "pulled": {
+        "type": "string",
+        "format": "date"
+       },
+       "last_checked": {
+        "type": "string",
+        "format": "date"
+       },
+       "source": {
+        "type": "string"
+       }
+      }
+     },
+     "oldest_last_checked": {
+      "type": "string",
+      "format": "date"
+     },
+     "districts": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "slug": {
+         "type": "string"
+        },
+        "zone_type": {
+         "$ref": "#/components/schemas/ZoneType"
+        },
+        "pulled": {
+         "type": "string",
+         "format": "date"
+        },
+        "last_checked": {
+         "type": "string",
+         "format": "date"
+        }
+       }
+      }
+     }
+    }
+   },
+   "Index": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "version": {
+      "type": "string"
+     },
+     "docs": {
+      "type": "string"
+     },
+     "openapi": {
+      "type": "string"
+     },
+     "districts": {
+      "type": "string"
+     },
+     "outlines": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string"
+     },
+     "levels": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "string"
+      }
+     },
+     "disclaimer": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

@@ -52,6 +52,11 @@ jobs:
         if: steps.check.outputs.changed != '0' || steps.check.outputs.broken != '0'
         run: gh label create data --color 0e8a16 --description "Boundary data and sources" 2>/dev/null || true
 
+      # The static API (api/) is generated from data/, so rebuild it before the PR is opened.
+      - name: Rebuild static API
+        if: steps.check.outputs.changed != '0'
+        run: node scripts/build-api.js
+
       # Data files, the manifest dates and reports/boundary-check/<date>/ (summary.md plus a
       # before/after SVG per changed district) are committed on the PR branch; the PR body links the SVGs.
       - name: Open pull request for changed boundaries
@@ -61,6 +66,7 @@ jobs:
           branch: ${{ steps.check.outputs.branch }}
           add-paths: |
             data
+            api
             reports
           commit-message: 'Data: boundary changes found on ${{ steps.check.outputs.date }}'
           title: 'Boundary changes found ${{ steps.check.outputs.date }}'

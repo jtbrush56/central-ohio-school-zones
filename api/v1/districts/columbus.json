@@ -1,0 +1,34 @@
+{
+ "id": "3904380",
+ "slug": "columbus",
+ "name": "Columbus City School District",
+ "short": "Columbus",
+ "county": "Franklin",
+ "zone_type": "zoned",
+ "levels": [
+  "PR",
+  "ES",
+  "K8",
+  "IN",
+  "MS",
+  "HS"
+ ],
+ "school_count": 90,
+ "pulled": "2026-11-30",
+ "last_checked": "2026-11-30",
+ "links": {
+  "self": "/api/v1/districts/columbus.json",
+  "schools": "/api/v1/districts/columbus/schools.json",
+  "zones": "/api/v1/districts/columbus/zones.geojson"
+ },
+ "note": "Zones are the attendance boundaries in the district's own School Finder (layer \"boundarySchool2027\", edited July 2026). Grade bands vary: K-3 schools show as Primary, 4-5 and 6th-grade-only schools as Intermediate, and combined 7-12 schools as high schools. Magnet, alternative and choice programs may admit students outside these zones.",
+ "note_html": "Zones are the attendance boundaries in the district's own School Finder (layer \"boundarySchool2027\", edited July 2026). Grade bands vary: K-3 schools show as Primary, 4-5 and 6th-grade-only schools as Intermediate, and combined 7-12 schools as high schools. Magnet, alternative and choice programs may admit students outside these zones.",
+ "source": {
+  "name": "Columbus City Schools School Finder (district ArcGIS Online, Experience \"CCS School Finder\")",
+  "url": "https://experience.arcgis.com/experience/02bc59380f9244ae86fd8c9a656e9183",
+  "layer": "Boundary_School_View/FeatureServer/1 (boundarySchool2027); data last edited 2026-07-23"
+ },
+ "tolerance_m": 2,
+ "neighbors": [],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

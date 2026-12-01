@@ -1,0 +1,94 @@
+{
+ "outlines": {
+  "pulled": "2026-11-30",
+  "last_checked": "2026-11-30",
+  "source": "U.S. Census Bureau TIGERweb, Unified School Districts"
+ },
+ "oldest_last_checked": "2026-11-30",
+ "districts": [
+  {
+   "id": "3904504",
+   "slug": "westerville",
+   "zone_type": "zoned",
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "id": "3904702",
+   "slug": "dublin",
+   "zone_type": "zoned",
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "id": "3904493",
+   "slug": "upper-arlington",
+   "zone_type": "zoned",
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "id": "3904700",
+   "slug": "reynoldsburg",
+   "zone_type": "zoned",
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "id": "3904696",
+   "slug": "gahanna-jefferson",
+   "zone_type": "zoned",
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "id": "3904513",
+   "slug": "worthington",
+   "zone_type": "zoned",
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "id": "3904689",
+   "slug": "pickerington",
+   "zone_type": "zoned",
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "id": "3904701",
+   "slug": "hilliard",
+   "zone_type": "zoned",
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "id": "3904380",
+   "slug": "columbus",
+   "zone_type": "zoned",
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "id": "3904480",
+   "slug": "south-western",
+   "zone_type": "zoned",
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "id": "3904407",
+   "slug": "grandview-heights",
+   "zone_type": "single-campus",
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "id": "3904699",
+   "slug": "new-albany",
+   "zone_type": "single-campus",
+   "pulled": "2026-11-30",
+   "last_checked": "2026-11-30"
+  }
+ ]
+}
