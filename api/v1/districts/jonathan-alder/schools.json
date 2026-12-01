@@ -4,7 +4,7 @@
   "slug": "jonathan-alder",
   "name": "Jonathan Alder Local School District"
  },
- "count": 2,
+ "count": 3,
  "schools": [
   {
    "name": "Monroe ES",
@@ -16,6 +16,12 @@
    "name": "Plain City ES",
    "level": "ES",
    "address": null,
+   "url": null
+  },
+  {
+   "name": "Jonathan Alder High School",
+   "level": "HS",
+   "address": "9200 US Route 42 S, Plain City, OH 43064",
    "url": null
   }
  ],

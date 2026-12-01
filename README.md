@@ -14,21 +14,21 @@ With no `?d=`, the page shows all 49 district outlines in Franklin, Delaware, Li
 |---|---|---|---|
 | Westerville | `westerville` | zoned | ES, MS, HS from the district's Cropper GIS map |
 | Dublin | `dublin` | zoned | ES, MS, HS |
-| Upper Arlington | `upper-arlington` | zoned | Elementary only (city layer last updated 2023) |
+| Upper Arlington | `upper-arlington` | zoned | Elementary only (city layer last updated 2023); the one high school is drawn as the whole district |
 | Reynoldsburg | `reynoldsburg` | zoned | Elementary only |
-| Gahanna-Jefferson | `gahanna-jefferson` | zoned | ES, MS; one high school, so no HS zones |
+| Gahanna-Jefferson | `gahanna-jefferson` | zoned | ES, MS; the one high school is drawn as the whole district |
 | Worthington | `worthington` | zoned | ES, MS, HS from a 2021 facility master plan map; check with the district |
 | Pickerington | `pickerington` | zoned | ES, Intermediate (6th), MS (7-8), HS |
 | Hilliard | `hilliard` | zoned | PR, ES, IN, MS, HS from a 2023 test copy; check with the district |
 | Columbus | `columbus` | zoned | All levels, from the district's School Finder (edited July 2026) |
 | South-Western | `south-western` | zoned | ES and MS only, 2024-25 boundaries |
 | Olentangy | `olentangy` | zoned | ES, MS, HS from the district's locator (2026-27); 2027-28 boundaries are announced Dec 10, 2026, so `boundary-check` also runs Dec 11 and 18 |
-| Teays Valley | `teays-valley` | zoned | ES and MS from the district's Cropper GIS map ("final recommendation" fields); confirm currency with the district |
-| Licking Heights | `licking-heights` | zoned | Elementary (K-4) only, 2026-27 locator; intermediate, middle and high are district-wide |
-| Southwest Licking | `southwest-licking` | zoned | Elementary (K-3) only, 2026-27 locator; later grades are district-wide |
-| Big Walnut | `big-walnut` | zoned | Elementary only (2025-26), converted from the district's Google My Maps file (`data/static/`); does not refresh automatically |
-| Jonathan Alder | `jonathan-alder` | zoned | Elementary only (Monroe / Plain City), traced from the district's May 2025 boundary-map PDF (about 5 m on roads); confirm with the district |
-| Newark | `newark` | zoned | ES and MS traced from the district's Aug 2024 attendance-map PDFs (about 5-10 m); static, confirm with the district |
+| Teays Valley | `teays-valley` | zoned | ES and MS from the district's Cropper GIS map ("final recommendation" fields); the one high school is drawn as the whole district; confirm currency with the district |
+| Licking Heights | `licking-heights` | zoned | Elementary (K-4) only, 2026-27 locator; intermediate and middle are district-wide; the high school is drawn as the whole district |
+| Southwest Licking | `southwest-licking` | zoned | Elementary (K-3) only, 2026-27 locator; later grades are district-wide; the high school is drawn as the whole district |
+| Big Walnut | `big-walnut` | zoned | Elementary only (2025-26), converted from the district's Google My Maps file (`data/static/`); the one high school is drawn as the whole district; does not refresh automatically |
+| Jonathan Alder | `jonathan-alder` | zoned | Elementary only (Monroe / Plain City), traced from the district's May 2025 boundary-map PDF (about 5 m on roads); the one high school is drawn as the whole district; confirm with the district |
+| Newark | `newark` | zoned | ES and MS traced from the district's Aug 2024 attendance-map PDFs (about 5-10 m); the one high school is drawn as the whole district; static, confirm with the district |
 | Grandview Heights | `grandview-heights` | single-campus | No internal zones; every home attends the same schools |
 | New Albany-Plain | `new-albany` | single-campus | No internal zones; `new-albany.html` redirects to `?d=new-albany` |
 
@@ -137,6 +137,7 @@ Manifest keys the pipeline reads (the app ignores them):
 - `district.source.query`: `service_url` (layer URL), `where`, `order_by`, `page_size`.
 - `district.source.fields`: target to source field map. A value is a field name or a list joined with `, ` (the address is `["Street", "ZIP"]`).
 - `district.source.levels`: allowed level codes. Optional `level_map` renames source values, `min_schools` / `min_features` set a floor.
+- `district.source.district_wide`: `[{level, school, school_address?, school_url?}]` for a level with one school (e.g. a single high school) in a zoned district. The district outline is added as that school's zone so the level shows on the map and in lookups; `level` must also be in `levels`.
 - `district.source.known_overlaps`: `{level, schools: [a, b], max_area_m2}` for overlaps that exist in the source. Westerville's layer overlaps Heritage MS and Minerva Park MS by about 13 acres; it is allowed up to 60,000 m^2 and fails if it grows.
 - `outlines.query`: `service_url`, `id_field`, `name_field`. The district ids requested are every manifest district plus its `neighbors`.
 - `pulled` is when the data last changed; `last_checked` is when the source was last re-pulled and found sound. `make data` does not touch either; `scripts/check-updates.js --apply` sets them (see Boundary check).

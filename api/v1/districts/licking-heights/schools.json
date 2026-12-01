@@ -4,7 +4,7 @@
   "slug": "licking-heights",
   "name": "Licking Heights Local School District"
  },
- "count": 3,
+ "count": 4,
  "schools": [
   {
    "name": "Broad Peak ES",
@@ -22,6 +22,12 @@
    "name": "Lima Ridge ES",
    "level": "ES",
    "address": null,
+   "url": null
+  },
+  {
+   "name": "Licking Heights High School",
+   "level": "HS",
+   "address": "4101 Summit Rd, Pataskala, OH 43062",
    "url": null
   }
  ],

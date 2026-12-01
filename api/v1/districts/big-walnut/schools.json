@@ -4,7 +4,7 @@
   "slug": "big-walnut",
   "name": "Big Walnut Local School District"
  },
- "count": 4,
+ "count": 5,
  "schools": [
   {
    "name": "Big Walnut ES",
@@ -27,6 +27,12 @@
   {
    "name": "Prairie Run ES",
    "level": "ES",
+   "address": null,
+   "url": null
+  },
+  {
+   "name": "Big Walnut High School",
+   "level": "HS",
    "address": null,
    "url": null
   }

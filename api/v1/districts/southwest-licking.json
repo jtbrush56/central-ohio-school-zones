@@ -6,9 +6,10 @@
  "county": "Licking",
  "zone_type": "zoned",
  "levels": [
-  "ES"
+  "ES",
+  "HS"
  ],
- "school_count": 3,
+ "school_count": 4,
  "pulled": "2026-12-01",
  "last_checked": "2026-12-01",
  "links": {
@@ -16,8 +17,8 @@
   "schools": "/api/v1/districts/southwest-licking/schools.json",
   "zones": "/api/v1/districts/southwest-licking/zones.geojson"
  },
- "note": "Only elementary (K-3) has attendance zones. Every home attends the same schools after that: Watkins Intermediate (4-5), Watkins Middle School (6-8) and Watkins Memorial High School (9-12), so no zones are drawn for them. Zones are the 2026-27 boundaries from the district's Attendance Boundary Locator; confirm with the district.",
- "note_html": "Only <b>elementary</b> (K&ndash;3) has attendance zones. Every home attends the same schools after that: Watkins Intermediate (4&ndash;5), Watkins Middle School (6&ndash;8) and Watkins Memorial High School (9&ndash;12), so no zones are drawn for them. Zones are the 2026-27 boundaries from the district's Attendance Boundary Locator; confirm with the district.",
+ "note": "Only elementary (K-3) has attendance zones. Every home attends the same schools after that: Watkins Intermediate (4-5), Watkins Middle School (6-8) and Watkins Memorial High School (9-12), so no zones are drawn for them (the high school is shown as the whole district). Zones are the 2026-27 boundaries from the district's Attendance Boundary Locator; confirm with the district.",
+ "note_html": "Only <b>elementary</b> (K&ndash;3) has attendance zones. Every home attends the same schools after that: Watkins Intermediate (4&ndash;5), Watkins Middle School (6&ndash;8) and Watkins Memorial High School (9&ndash;12), so no zones are drawn for them (the high school is shown as the whole district). Zones are the 2026-27 boundaries from the district's Attendance Boundary Locator; confirm with the district.",
  "source": {
   "name": "Southwest Licking Local Schools Attendance Boundary Locator (Woolpert-hosted ArcGIS Online, web map \"SWL_ProposedBnds_Locator1\", layer \"2026-27 Elementary Boundaries\")",
   "url": "https://woolpertinc.maps.arcgis.com/apps/instant/lookup/index.html?appid=ff587fec4b724f328039afac5fdb2209",

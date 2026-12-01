@@ -10,6 +10,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchAllFeatures, fetchLayerInfo } from './lib/arcgis.js';
+import { toPolygons } from './lib/geo.js';
 import {
   checkSchema, normalizeFeatures, mergeBySchool, dissolveRows, simplifyRows, assertNoOverlaps,
   toFeatureCollection, buildOutlines, ValidationError,
@@ -55,6 +56,22 @@ export async function buildZones(manifest, d) {
       districtId: d.id, fieldMap: part.fields, levelMap: part.level_map, levelDefault: part.level_default, schoolMap: part.school_map,
       levels: src.levels, label: plabel,
     }));
+  }
+  // District-wide schools (src.district_wide: [{level, school, school_address?, school_url?}]): a level with a single
+  // school (e.g. one high school) has no zones to draw, so the whole district outline stands in for it.
+  if (src.district_wide?.length) {
+    const outlines = JSON.parse(await readFile(join(root, manifest.outlines.file), 'utf8'));
+    const outline = outlines.features.find(f => f.properties.district_id === d.id);
+    if (!outline) throw new ValidationError(`${label}: no outline for district ${d.id}, needed by district_wide`);
+    for (const w of src.district_wide) {
+      if (!w.level || !w.school) throw new ValidationError(`${label}: district_wide entries need "level" and "school"`);
+      if (src.levels && !src.levels.includes(w.level)) throw new ValidationError(`${label}: district_wide level "${w.level}" is not in source.levels`);
+      rows.push({
+        district_id: d.id, level: w.level, school: w.school,
+        school_address: w.school_address ?? '', school_url: w.school_url ?? '',
+        polygons: toPolygons(outline.geometry),
+      });
+    }
   }
   const merged = src.dissolve ? dissolveRows(mergeBySchool(rows)) : mergeBySchool(rows);
   if (src.min_schools && merged.length < src.min_schools) {
