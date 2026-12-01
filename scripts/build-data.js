@@ -31,12 +31,23 @@ export async function buildZones(manifest, d) {
   for (const [i, part] of parts.entries()) {
     const q = part.query;
     const plabel = parts.length > 1 ? `${label} (layer ${i + 1})` : label;
-    if (!q || !part.fields) throw new ValidationError(`${d.id}: manifest source needs "query" and "fields"`);
-    const info = await fetchLayerInfo(q.service_url);
-    checkSchema(info.fields, part.fields, plabel);
-    const orderBy = q.order_by || info.fields.find(f => f.type === 'esriFieldTypeOID')?.name;
-    const pageSize = Math.min(q.page_size ?? 1000, info.maxRecordCount ?? 1000);
-    const features = await fetchAllFeatures(q.service_url, { where: q.where ?? '1=1', orderBy, pageSize });
+    let features;
+    if (part.static_file) {
+      // Committed GeoJSON for districts that publish zones only as a map file or PDF (no ArcGIS layer).
+      // Same normalize / simplify / overlap pipeline; nothing is fetched, so it never changes on its own.
+      if (!part.fields) throw new ValidationError(`${d.id}: manifest source needs "fields"`);
+      const fc = JSON.parse(await readFile(join(root, part.static_file), 'utf8'));
+      if (fc.type !== 'FeatureCollection') throw new ValidationError(`${plabel}: ${part.static_file} is not a FeatureCollection`);
+      features = fc.features;
+      checkSchema(Object.keys(features[0]?.properties ?? {}).map(name => ({ name })), part.fields, plabel);
+    } else {
+      if (!q || !part.fields) throw new ValidationError(`${d.id}: manifest source needs "query" and "fields"`);
+      const info = await fetchLayerInfo(q.service_url);
+      checkSchema(info.fields, part.fields, plabel);
+      const orderBy = q.order_by || info.fields.find(f => f.type === 'esriFieldTypeOID')?.name;
+      const pageSize = Math.min(q.page_size ?? 1000, info.maxRecordCount ?? 1000);
+      features = await fetchAllFeatures(q.service_url, { where: q.where ?? '1=1', orderBy, pageSize });
+    }
     if (part.min_features && features.length < part.min_features) {
       throw new ValidationError(`${plabel}: got ${features.length} features, expected at least ${part.min_features}`);
     }

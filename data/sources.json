@@ -1374,6 +1374,61 @@
         "3904827",
         "3904909"
       ]
+    },
+    {
+      "id": "3904674",
+      "slug": "big-walnut",
+      "name": "Big Walnut Local School District",
+      "short": "Big Walnut",
+      "county": "Delaware",
+      "zone_type": "zoned",
+      "zones_file": "data/zones/3904674.geojson",
+      "note": "<b>Elementary zones only.</b> The district's Elementary Boundary Map (effective 2025-26) is a Google My Maps file, not a live GIS layer, so these zones were converted from it by hand and do not refresh automatically. Intermediate, middle and high school have no zones. The district advises families on or near a boundary line to contact the central office (740-965-3010).",
+      "source": {
+        "name": "Big Walnut Local Schools Elementary Boundary Map, 2025-26 (Google My Maps)",
+        "url": "https://www.google.com/maps/d/viewer?mid=1QNI7gOshaTCQav1vFTgD0oANhzIJk3k",
+        "layer": "KML export converted to GeoJSON (data/static/3904674.source.geojson; original in data/static/3904674.source.kml)",
+        "type": "static",
+        "static_file": "data/static/3904674.source.geojson",
+        "fields": {
+          "school": "school",
+          "level": "level"
+        },
+        "school_map": {
+          "Big Walnut Elementary": "Big Walnut ES",
+          "General Rosecrans Elementary": "General Rosecrans ES",
+          "Hylen Souders Elementary": "Hylen Souders ES",
+          "Prairie Run Elementary": "Prairie Run ES"
+        },
+        "levels": [
+          "ES"
+        ],
+        "min_schools": 4,
+        "known_overlaps": [
+          {
+            "level": "ES",
+            "schools": [
+              "Big Walnut ES",
+              "Hylen Souders ES"
+            ],
+            "max_area_m2": 9000,
+            "note": "Thin sliver (about 5 m wide) where the hand-drawn My Maps polygons meet."
+          },
+          {
+            "level": "ES",
+            "schools": [
+              "Big Walnut ES",
+              "Prairie Run ES"
+            ],
+            "max_area_m2": 7000,
+            "note": "Thin sliver (about 7 m wide) where the hand-drawn My Maps polygons meet."
+          }
+        ]
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 2,
+      "neighbors": []
     }
   ],
   "outlines": {

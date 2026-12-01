@@ -1,0 +1,29 @@
+{
+ "id": "3904674",
+ "slug": "big-walnut",
+ "name": "Big Walnut Local School District",
+ "short": "Big Walnut",
+ "county": "Delaware",
+ "zone_type": "zoned",
+ "levels": [
+  "ES"
+ ],
+ "school_count": 4,
+ "pulled": "2026-12-01",
+ "last_checked": "2026-12-01",
+ "links": {
+  "self": "/api/v1/districts/big-walnut.json",
+  "schools": "/api/v1/districts/big-walnut/schools.json",
+  "zones": "/api/v1/districts/big-walnut/zones.geojson"
+ },
+ "note": "Elementary zones only. The district's Elementary Boundary Map (effective 2025-26) is a Google My Maps file, not a live GIS layer, so these zones were converted from it by hand and do not refresh automatically. Intermediate, middle and high school have no zones. The district advises families on or near a boundary line to contact the central office (740-965-3010).",
+ "note_html": "<b>Elementary zones only.</b> The district's Elementary Boundary Map (effective 2025-26) is a Google My Maps file, not a live GIS layer, so these zones were converted from it by hand and do not refresh automatically. Intermediate, middle and high school have no zones. The district advises families on or near a boundary line to contact the central office (740-965-3010).",
+ "source": {
+  "name": "Big Walnut Local Schools Elementary Boundary Map, 2025-26 (Google My Maps)",
+  "url": "https://www.google.com/maps/d/viewer?mid=1QNI7gOshaTCQav1vFTgD0oANhzIJk3k",
+  "layer": "KML export converted to GeoJSON (data/static/3904674.source.geojson; original in data/static/3904674.source.kml)"
+ },
+ "tolerance_m": 2,
+ "neighbors": [],
+ "disclaimer": "Confirm school placement with the district before enrolling. Boundaries are simplified to about 2 m and can lag the district's own maps."
+}

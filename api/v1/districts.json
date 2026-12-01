@@ -46,16 +46,22 @@
   },
   {
    "id": "3904674",
-   "slug": null,
+   "slug": "big-walnut",
    "name": "Big Walnut Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
-   "levels": [],
-   "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "short": "Big Walnut",
+   "county": "Delaware",
+   "zone_type": "zoned",
+   "levels": [
+    "ES"
+   ],
+   "school_count": 4,
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/big-walnut.json",
+    "schools": "/api/v1/districts/big-walnut/schools.json",
+    "zones": "/api/v1/districts/big-walnut/zones.geojson"
+   }
   },
   {
    "id": "3904686",

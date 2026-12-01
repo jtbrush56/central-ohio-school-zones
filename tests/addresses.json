@@ -237,8 +237,15 @@
       "lat": 40.242921,
       "lng": -82.856853,
       "verified": false,
-      "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-11-30",
-      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30"
+      "source": "District's own 2025-26 Elementary Boundary Map (Google My Maps, the same file the zones were converted from); the district has no independent lookup",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-11-30",
+      "schools": {
+        "ES": [
+          "Prairie Run ES"
+        ]
+      },
+      "edge": true,
+      "note": "About 8 m north of the Big Walnut / Prairie Run line on Cherry St, 2026-12-01 check."
     },
     {
       "id": "neighbor-johnstown-monroe",
@@ -2106,6 +2113,71 @@
       "source": "TIGERweb School/MapServer/0 point query agrees (federal boundary file, not a district lookup), 2026-12-01",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
       "note": "Westfall High School campus."
+    },
+    {
+      "id": "big-walnut-bwes",
+      "district_id": "3904674",
+      "address": "940 S Old 3C Hwy, Sunbury, OH 43074",
+      "lat": 40.231316,
+      "lng": -82.866078,
+      "schools": {
+        "ES": [
+          "Big Walnut ES"
+        ]
+      },
+      "verified": false,
+      "source": "District's own 2025-26 Elementary Boundary Map (Google My Maps, the same file the zones were converted from); the district has no independent lookup",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Big Walnut Elementary's own building."
+    },
+    {
+      "id": "big-walnut-hylen-souders",
+      "district_id": "3904674",
+      "address": "4121 Miller-Paul Rd, Galena, OH 43021",
+      "lat": 40.169016,
+      "lng": -82.826146,
+      "schools": {
+        "ES": [
+          "Hylen Souders ES"
+        ]
+      },
+      "verified": false,
+      "source": "District's own 2025-26 Elementary Boundary Map (Google My Maps, the same file the zones were converted from); the district has no independent lookup",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Hylen Souders Elementary's own building."
+    },
+    {
+      "id": "big-walnut-prairie-run",
+      "district_id": "3904674",
+      "address": "701 Kintner Pkwy, Sunbury, OH 43074",
+      "lat": 40.258168,
+      "lng": -82.872385,
+      "schools": {
+        "ES": [
+          "Prairie Run ES"
+        ]
+      },
+      "verified": false,
+      "source": "District's own 2025-26 Elementary Boundary Map (Google My Maps, the same file the zones were converted from); the district has no independent lookup",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Prairie Run Elementary's own building."
+    },
+    {
+      "id": "big-walnut-edge-vernon",
+      "district_id": "3904674",
+      "address": "34 Vernon St, Sunbury, OH 43074",
+      "lat": 40.24212,
+      "lng": -82.858297,
+      "schools": {
+        "ES": [
+          "Big Walnut ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "District's own 2025-26 Elementary Boundary Map (Google My Maps, the same file the zones were converted from); the district has no independent lookup",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "About 14 m from the Big Walnut / Prairie Run line (SR 37 / Cherry St corridor); district advises families near a line to call the central office."
     }
   ]
 }

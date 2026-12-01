@@ -121,7 +121,8 @@
         "southwest-licking",
         "teays-valley",
         "walnut-township",
-        "westfall"
+        "westfall",
+        "big-walnut"
        ]
       },
       "example": "westerville"
@@ -205,7 +206,8 @@
         "licking-heights",
         "olentangy",
         "southwest-licking",
-        "teays-valley"
+        "teays-valley",
+        "big-walnut"
        ]
       },
       "example": "westerville"
@@ -281,7 +283,8 @@
         "licking-heights",
         "olentangy",
         "southwest-licking",
-        "teays-valley"
+        "teays-valley",
+        "big-walnut"
        ]
       },
       "example": "westerville"

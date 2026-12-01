@@ -264,6 +264,13 @@
    "zone_type": "single-campus",
    "pulled": "2026-12-01",
    "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904674",
+   "slug": "big-walnut",
+   "zone_type": "zoned",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
   }
  ]
 }

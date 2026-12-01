@@ -22,16 +22,17 @@ With no `?d=`, the page shows all 49 district outlines in Franklin, Delaware, Li
 | Hilliard | `hilliard` | zoned | PR, ES, IN, MS, HS from a 2023 test copy; check with the district |
 | Columbus | `columbus` | zoned | All levels, from the district's School Finder (edited July 2026) |
 | South-Western | `south-western` | zoned | ES and MS only, 2024-25 boundaries |
-| Olentangy | `olentangy` | zoned | ES, MS, HS from the district's locator (2026-27); 2027-28 boundaries are announced Dec 10, 2026, so re-pull then |
+| Olentangy | `olentangy` | zoned | ES, MS, HS from the district's locator (2026-27); 2027-28 boundaries are announced Dec 10, 2026, so `boundary-check` also runs Dec 11 and 18 |
 | Teays Valley | `teays-valley` | zoned | ES and MS from the district's Cropper GIS map ("final recommendation" fields); confirm currency with the district |
 | Licking Heights | `licking-heights` | zoned | Elementary (K-4) only, 2026-27 locator; intermediate, middle and high are district-wide |
 | Southwest Licking | `southwest-licking` | zoned | Elementary (K-3) only, 2026-27 locator; later grades are district-wide |
+| Big Walnut | `big-walnut` | zoned | Elementary only (2025-26), converted from the district's Google My Maps file (`data/static/`); does not refresh automatically |
 | Grandview Heights | `grandview-heights` | single-campus | No internal zones; every home attends the same schools |
 | New Albany-Plain | `new-albany` | single-campus | No internal zones; `new-albany.html` redirects to `?d=new-albany` |
 
 Single-campus (one school per grade band, no internal zones; inferred from each district's school list, so confirm grade spans with the district): Amanda-Clearcreek, Berne Union, Bloom-Carroll, Canal Winchester, Circleville, Fairbanks, Granville, Hamilton, Heath, Jefferson, Johnstown-Monroe, Lakewood, Liberty Union-Thurston, Licking Valley, Logan Elm, London, Madison-Plains, North Union, Northridge, Walnut Township and Westfall.
 
-The remaining outlined districts (Bexley, Big Walnut, Buckeye Valley, Delaware, Fairfield Union, Groveport Madison, Jonathan Alder, Lancaster, Marysville, Newark, North Fork, Whitehall) have attendance zones but no public GIS layer, so they show district lines only, and an address lookup says when zones aren't loaded yet. Each district's caveats are in its `note` in `data/sources.json` and shown in the app.
+The remaining outlined districts (Bexley, Buckeye Valley, Delaware, Fairfield Union, Groveport Madison, Jonathan Alder, Lancaster, Marysville, Newark, North Fork, Whitehall) have attendance zones but no public GIS layer, so they show district lines only, and an address lookup says when zones aren't loaded yet. Each district's caveats are in its `note` in `data/sources.json` and shown in the app.
 
 ## Data sources
 
@@ -137,6 +138,8 @@ Manifest keys the pipeline reads (the app ignores them):
 - `outlines.query`: `service_url`, `id_field`, `name_field`. The district ids requested are every manifest district plus its `neighbors`.
 - `pulled` is when the data last changed; `last_checked` is when the source was last re-pulled and found sound. `make data` does not touch either; `scripts/check-updates.js --apply` sets them (see Boundary check).
 - `check` (optional, top level): thresholds for the boundary check, `area_change_pct`, `symdiff_pct`, `min_area_m2`.
+
+A district that publishes zones only as a map file can use `source.type: "static"` with `source.static_file` (committed GeoJSON under `data/static/`, same `fields`/`level_map`/`school_map` options, no fetch; see `big-walnut`). Such a source never changes on its own, so the boundary check cannot detect rezoning.
 
 To add a zoned district: add an entry with `zone_type: "zoned"`, `zones_file`, `source.query` and `source.fields`, then `make data`.
 
