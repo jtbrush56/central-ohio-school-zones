@@ -271,6 +271,13 @@
    "zone_type": "zoned",
    "pulled": "2026-12-01",
    "last_checked": "2026-12-01"
+  },
+  {
+   "id": "3904826",
+   "slug": "jonathan-alder",
+   "zone_type": "zoned",
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01"
   }
  ]
 }

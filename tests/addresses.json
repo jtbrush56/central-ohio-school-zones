@@ -2178,6 +2178,244 @@
       "source": "District's own 2025-26 Elementary Boundary Map (Google My Maps, the same file the zones were converted from); the district has no independent lookup",
       "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
       "note": "About 14 m from the Big Walnut / Prairie Run line (SR 37 / Cherry St corridor); district advises families near a line to call the central office."
+    },
+    {
+      "id": "jonathan-alder-monroe-elementary",
+      "district_id": "3904826",
+      "address": "5000 State Route 38 NW, London, OH 43140",
+      "lat": 40.009042,
+      "lng": -83.416762,
+      "schools": {
+        "ES": [
+          "Monroe ES"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 9234 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Monroe Elementary; London mailing address inside Jonathan Alder."
+    },
+    {
+      "id": "jonathan-alder-sr38-london",
+      "district_id": "3904826",
+      "address": "5200 State Route 38 NW, London, OH 43140",
+      "lat": 40.012404,
+      "lng": -83.41692,
+      "schools": {
+        "ES": [
+          "Monroe ES"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 9005 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "London mailing address in the southwest, well inside the Monroe zone."
+    },
+    {
+      "id": "jonathan-alder-aw-wilson",
+      "district_id": "3904826",
+      "address": "5800 A W Wilson Rd, Plain City, OH 43064",
+      "lat": 40.021874,
+      "lng": -83.312474,
+      "schools": {
+        "ES": [
+          "Monroe ES"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 4610 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Interior, south-central; Monroe zone."
+    },
+    {
+      "id": "jonathan-alder-price-hilliards",
+      "district_id": "3904826",
+      "address": "5500 Price-Hilliards Rd, Plain City, OH 43064",
+      "lat": 40.045615,
+      "lng": -83.321554,
+      "schools": {
+        "ES": [
+          "Monroe ES"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 2020 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Interior, about 2 km south of the Kilbury Huber boundary; Monroe zone."
+    },
+    {
+      "id": "jonathan-alder-main-st-100",
+      "district_id": "3904826",
+      "address": "100 W Main St, Plain City, OH 43064",
+      "lat": 40.10799,
+      "lng": -83.267089,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 3630 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Downtown Plain City; Plain City zone."
+    },
+    {
+      "id": "jonathan-alder-main-st-200",
+      "district_id": "3904826",
+      "address": "200 W Main St, Plain City, OH 43064",
+      "lat": 40.108076,
+      "lng": -83.268233,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 3628 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Downtown Plain City; Plain City zone."
+    },
+    {
+      "id": "jonathan-alder-pcg-rd-9500",
+      "district_id": "3904826",
+      "address": "9500 Plain City Georgesville Rd NE, Plain City, OH 43064",
+      "lat": 40.082789,
+      "lng": -83.253174,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": false,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 1185 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "East side of the district, north of the Amity Pike line; Plain City zone."
+    },
+    {
+      "id": "jonathan-alder-edge-amity-8800",
+      "district_id": "3904826",
+      "address": "8800 Amity Pike, Plain City, OH 43064",
+      "lat": 40.071321,
+      "lng": -83.245715,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 19 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "About 19 m from the traced line near the Darby Creek end; the line follows the creek here, the least certain stretch."
+    },
+    {
+      "id": "jonathan-alder-edge-amity-7285",
+      "district_id": "3904826",
+      "address": "7285 Amity Pike, Plain City, OH 43064",
+      "lat": 40.075525,
+      "lng": -83.272771,
+      "schools": {
+        "ES": [
+          "Monroe ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 7 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Boundary road: the line runs along Amity Pike, about 7 m from this geocoded point (south side, Monroe)."
+    },
+    {
+      "id": "jonathan-alder-edge-amity-7350",
+      "district_id": "3904826",
+      "address": "7350 Amity Pike, Plain City, OH 43064",
+      "lat": 40.075827,
+      "lng": -83.274977,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 6 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Opposite side of Amity Pike from 7285 (north side, Plain City); both are within a few metres of the traced line, so the geocoder's side matters."
+    },
+    {
+      "id": "jonathan-alder-edge-kilbury-5020",
+      "district_id": "3904826",
+      "address": "5020 Killbury-Huber Rd, Plain City, OH 43064",
+      "lat": 40.063656,
+      "lng": -83.316938,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 7 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "On the Kilbury Huber Rd boundary (north side, Plain City); about 7 m from the traced line."
+    },
+    {
+      "id": "jonathan-alder-edge-kaufman-4525",
+      "district_id": "3904826",
+      "address": "4525 Kaufman Rd, Plain City, OH 43064",
+      "lat": 40.076151,
+      "lng": -83.333376,
+      "schools": {
+        "ES": [
+          "Monroe ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 6 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "On the Kaufman Rd boundary stretch; about 6 m from the traced line (south side, Monroe)."
+    },
+    {
+      "id": "jonathan-alder-edge-guy-3200",
+      "district_id": "3904826",
+      "address": "3200 Guy Ave, Plain City, OH 43064",
+      "lat": 40.078221,
+      "lng": -83.351829,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 10 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "On the Guy Ave boundary stretch; about 10 m from the traced line (north side, Plain City)."
+    },
+    {
+      "id": "jonathan-alder-high-school",
+      "district_id": "3904826",
+      "address": "9200 US Route 42 S, Plain City, OH 43064",
+      "lat": 40.077048,
+      "lng": -83.286767,
+      "schools": {
+        "ES": [
+          "Plain City ES"
+        ]
+      },
+      "edge": true,
+      "verified": false,
+      "source": "Side of the Monroe / Plain City elementary line traced from the May 2025 Mapping Solutions boundary map PDF (not checked with the district's own lookup); geocoder point 10 m from the traced line",
+      "geocoder": "U.S. Census geocoder (Public_AR_Current), 2026-12-01",
+      "note": "Jonathan Alder High School, about 10 m from the traced line near Amity Pike and US 42."
     }
   ]
 }

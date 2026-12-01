@@ -1429,6 +1429,39 @@
       "last_checked": "2026-12-01",
       "tolerance_m": 2,
       "neighbors": []
+    },
+    {
+      "id": "3904826",
+      "slug": "jonathan-alder",
+      "name": "Jonathan Alder Local School District",
+      "short": "Jonathan Alder",
+      "county": "Madison",
+      "zone_type": "zoned",
+      "zones_file": "data/zones/3904826.geojson",
+      "note": "<b>Elementary zones only, traced from a PDF.</b> Jonathan Alder publishes its Monroe Elementary / Plain City Elementary split only as a printed boundary map (a May 2025 Mapping Solutions PDF, no live GIS layer). These zones were traced from the district boundary lines drawn on that PDF (the lines follow Guy Ave, Kaufman Rd, Kilbury Huber Rd, Amity Pike and Big Darby Creek) and do not refresh automatically. Accuracy is about 5 m where the line runs along a road and looser along the creek; addresses on either side of a boundary road, or near the line, can be on the wrong side, so confirm with the district. Canaan Middle, Jonathan Alder Junior High and Jonathan Alder High School are one building each, so they have no zones.",
+      "source": {
+        "name": "Jonathan Alder Local Schools Boundary Map, May 2025 (Mapping Solutions PDF)",
+        "url": "https://drive.google.com/file/d/1WXtcbeFji1ymUNOOsjllrQu1czYyQQj-/view",
+        "layer": "Georeferenced vector PDF; Monroe / Plain City elementary boundary lines traced and used to split the district outline (data/static/3904826.source.geojson)",
+        "type": "static",
+        "static_file": "data/static/3904826.source.geojson",
+        "fields": {
+          "school": "school",
+          "level": "level"
+        },
+        "school_map": {
+          "Monroe Elementary": "Monroe ES",
+          "Plain City Elementary": "Plain City ES"
+        },
+        "levels": [
+          "ES"
+        ],
+        "min_schools": 2
+      },
+      "pulled": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "tolerance_m": 2,
+      "neighbors": []
     }
   ],
   "outlines": {

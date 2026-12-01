@@ -355,16 +355,22 @@
   },
   {
    "id": "3904826",
-   "slug": null,
+   "slug": "jonathan-alder",
    "name": "Jonathan Alder Local School District",
-   "short": null,
-   "county": null,
-   "zone_type": "outline-only",
-   "levels": [],
-   "school_count": 0,
-   "pulled": "2026-11-30",
-   "last_checked": "2026-11-30",
-   "links": {}
+   "short": "Jonathan Alder",
+   "county": "Madison",
+   "zone_type": "zoned",
+   "levels": [
+    "ES"
+   ],
+   "school_count": 2,
+   "pulled": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "links": {
+    "self": "/api/v1/districts/jonathan-alder.json",
+    "schools": "/api/v1/districts/jonathan-alder/schools.json",
+    "zones": "/api/v1/districts/jonathan-alder/zones.geojson"
+   }
   },
   {
    "id": "3904799",
