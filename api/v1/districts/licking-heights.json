@@ -11,7 +11,7 @@
  ],
  "school_count": 4,
  "pulled": "2026-12-01",
- "last_checked": "2026-12-01",
+ "last_checked": "2026-12-12",
  "links": {
   "self": "/api/v1/districts/licking-heights.json",
   "schools": "/api/v1/districts/licking-heights/schools.json",

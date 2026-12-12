@@ -12,7 +12,7 @@
  ],
  "school_count": 7,
  "pulled": "2026-12-01",
- "last_checked": "2026-12-01",
+ "last_checked": "2026-12-12",
  "links": {
   "self": "/api/v1/districts/teays-valley.json",
   "schools": "/api/v1/districts/teays-valley/schools.json",

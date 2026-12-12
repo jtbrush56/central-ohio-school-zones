@@ -11,7 +11,7 @@
  ],
  "school_count": 21,
  "pulled": "2026-11-30",
- "last_checked": "2026-11-30",
+ "last_checked": "2026-12-12",
  "links": {
   "self": "/api/v1/districts/south-western.json",
   "schools": "/api/v1/districts/south-western/schools.json",
