@@ -12,7 +12,7 @@
  ],
  "school_count": 27,
  "pulled": "2026-12-01",
- "last_checked": "2026-12-01",
+ "last_checked": "2026-12-18",
  "links": {
   "self": "/api/v1/districts/olentangy.json",
   "schools": "/api/v1/districts/olentangy/schools.json",

@@ -14,8 +14,8 @@
   "HS"
  ],
  "school_count": 90,
- "pulled": "2026-11-30",
- "last_checked": "2026-11-30",
+ "pulled": "2026-12-18",
+ "last_checked": "2026-12-18",
  "links": {
   "self": "/api/v1/districts/columbus.json",
   "schools": "/api/v1/districts/columbus/schools.json",
