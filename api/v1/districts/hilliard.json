@@ -14,7 +14,7 @@
  ],
  "school_count": 20,
  "pulled": "2026-11-30",
- "last_checked": "2026-11-30",
+ "last_checked": "2027-01-01",
  "links": {
   "self": "/api/v1/districts/hilliard.json",
   "schools": "/api/v1/districts/hilliard/schools.json",

@@ -50,7 +50,7 @@
         ]
       },
       "pulled": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": []
     },
@@ -90,7 +90,7 @@
         "min_schools": 21
       },
       "pulled": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": []
     },
@@ -131,7 +131,7 @@
         ]
       },
       "pulled": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": []
     },
@@ -176,7 +176,7 @@
         ]
       },
       "pulled": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": []
     },
@@ -237,7 +237,7 @@
         ]
       },
       "pulled": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": []
     },
@@ -304,7 +304,7 @@
         "min_schools": 15
       },
       "pulled": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": []
     },
@@ -385,7 +385,7 @@
         "min_schools": 14
       },
       "pulled": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": []
     },
@@ -471,7 +471,7 @@
         "min_schools": 19
       },
       "pulled": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": []
     },
@@ -541,8 +541,8 @@
           }
         ]
       },
-      "pulled": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "pulled": "2027-01-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": []
     },
@@ -596,7 +596,7 @@
         "min_schools": 20
       },
       "pulled": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": []
     },
@@ -615,7 +615,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904380",
@@ -636,8 +636,8 @@
         "layer": "TIGERweb/School/MapServer/0",
         "type": "tigerweb"
       },
-      "pulled": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "pulled": "2027-01-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904504",
@@ -664,7 +664,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904420",
@@ -689,7 +689,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904420",
@@ -712,7 +712,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904420",
@@ -739,7 +739,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904380",
@@ -764,7 +764,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904908",
@@ -787,7 +787,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904547",
@@ -810,8 +810,8 @@
         "layer": "TIGERweb/School/MapServer/0",
         "type": "tigerweb"
       },
-      "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "pulled": "2027-01-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904411",
@@ -836,8 +836,8 @@
         "layer": "TIGERweb/School/MapServer/0",
         "type": "tigerweb"
       },
-      "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "pulled": "2027-01-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904380",
@@ -860,8 +860,8 @@
         "layer": "TIGERweb/School/MapServer/0",
         "type": "tigerweb"
       },
-      "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "pulled": "2027-01-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904445",
@@ -885,7 +885,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904425",
@@ -909,8 +909,8 @@
         "layer": "TIGERweb/School/MapServer/0",
         "type": "tigerweb"
       },
-      "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "pulled": "2027-01-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904674",
@@ -933,8 +933,8 @@
         "layer": "TIGERweb/School/MapServer/0",
         "type": "tigerweb"
       },
-      "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "pulled": "2027-01-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904411",
@@ -959,7 +959,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904686",
@@ -1012,7 +1012,7 @@
         ]
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": [
         "3904380",
@@ -1039,7 +1039,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904411",
@@ -1063,7 +1063,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904376",
@@ -1086,7 +1086,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904825",
@@ -1109,7 +1109,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904425",
@@ -1133,7 +1133,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904547",
@@ -1154,8 +1154,8 @@
         "layer": "TIGERweb/School/MapServer/0",
         "type": "tigerweb"
       },
-      "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "pulled": "2027-01-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904539",
@@ -1229,7 +1229,7 @@
         "min_schools": 27
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": [
         "3904380",
@@ -1278,7 +1278,7 @@
         ]
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": [
         "3904539",
@@ -1351,7 +1351,7 @@
         ]
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": [
         "3904376",
@@ -1380,7 +1380,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904687",
@@ -1404,7 +1404,7 @@
         "type": "tigerweb"
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 0,
       "neighbors": [
         "3904376",
@@ -1471,7 +1471,7 @@
         ]
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": []
     },
@@ -1512,7 +1512,7 @@
         ]
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": []
     },
@@ -1551,7 +1551,7 @@
         ]
       },
       "pulled": "2026-12-01",
-      "last_checked": "2026-12-01",
+      "last_checked": "2027-01-01",
       "tolerance_m": 2,
       "neighbors": [
         "3904411"
@@ -1629,8 +1629,8 @@
       "layer": "TIGERweb/School/MapServer/0",
       "type": "tigerweb"
     },
-    "pulled": "2026-11-30",
-    "last_checked": "2026-11-30",
+    "pulled": "2027-01-01",
+    "last_checked": "2027-01-01",
     "tolerance_m": 3,
     "query": {
       "service_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer/0",
